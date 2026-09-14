@@ -2,8 +2,8 @@
 import Base from '@/layouts/Base.astro';
 import { CONTACT_EMAIL_HREF } from '@/config';
 
-const title = "L'agence : Ingénierie de production événementielle | Epicentre Séminaires";
-const description = "12 ans de production événementielle. Cabinet d'ingénierie basé à Meximieux : modélisation 3D, production scénique complète, de 5 à 5 000 personnes. Plaine de l'Ain, PIPA, CEPA.";
+const title = "L'agence : conseil et production événementielle | Epicentre Séminaires";
+const description = "Agence événementielle basée à Meximieux, Plaine de l'Ain. Conseil et orientation vers les bons prestataires, modélisation 3D et production scénique sur les projets qui le demandent.";
 
 const cover = 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=2400&q=85&auto=format&fit=crop';
 ---
@@ -17,10 +17,10 @@ const cover = 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=24
     <div class="relative z-10 h-full container-wide flex flex-col justify-end pb-20 text-bone">
       <p class="eyebrow text-bone/65 mb-5">L'agence</p>
       <h1 class="h1-hero-lg max-w-4xl text-bone leading-[0.98]">
-        Ingénierie de production<br />événementielle.
+        On conseille d'abord.<br />On produit ensuite.
       </h1>
       <p class="mt-6 text-bone/70 text-lg max-w-xl leading-relaxed">
-        12 ans de production. Basés à Meximieux, Plaine de l'Ain. De 5 à 5 000 personnes.
+        Basés à Meximieux, Plaine de l'Ain. La plupart des demandes se règlent par un bon contact. Les autres demandent une production, et c'est aussi notre métier.
       </p>
     </div>
   </section>
@@ -213,15 +213,18 @@ const cover = 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=24
   <section class="bg-bone py-24 md:py-28">
     <div class="container-wide text-center max-w-3xl mx-auto">
       <h2 class="h2-cta">
-        Enclenchez votre<br /><span class="text-gradient">étude technique.</span>
+        Commencez par<br /><span class="text-gradient">la question.</span>
       </h2>
       <p class="mt-8 text-lg text-ink/65 max-w-xl mx-auto leading-relaxed">
-        Nos équipes modélisent vos flux, vos volumes et vos options scénographiques. Vous validez avant que la production démarre.
+        Un contact à trouver, un devis à relire, un format à cadrer : écrivez-nous, c'est souvent tout ce qu'il faut. Si le projet demande une étude technique et une production, on vous le dira.
       </p>
       <div class="mt-10 flex flex-wrap justify-center gap-4">
-        <a href="/construire-mon-projet/" class="btn-accent text-base px-8 py-4">
-          Enclencher l'étude technique
+        <a href="/contact/" class="btn-accent text-base px-8 py-4">
+          Poser ma question
           <span aria-hidden="true">→</span>
+        </a>
+        <a href="/construire-mon-projet/" class="btn-outline">
+          Décrire un projet complet
         </a>
         <a href={CONTACT_EMAIL_HREF} class="btn-outline">
           Nous écrire par mail

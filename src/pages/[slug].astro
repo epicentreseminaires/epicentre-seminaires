@@ -5,6 +5,8 @@ import Prose from '@/components/Prose.astro';
 import PageFaq from '@/components/PageFaq.astro';
 import NearbyLinks from '@/components/NearbyLinks.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
+import CarnetIcon from '@/components/CarnetIcon.astro';
+import { carnet } from '@/data/carnet';
 
 export async function getStaticPaths() {
   const lieux = await getCollection('lieux', (l) => l.data.zone === 'plaine');
@@ -86,6 +88,37 @@ const localBusinessJsonLd = {
       </div>
     </section>
 
+    <!-- ORIENTATION : entrée principale du site, présente sur chaque page lieu -->
+    <section class="bg-bone-soft py-16 md:py-20 border-t border-ink/10">
+      <div class="container-wide">
+        <div class="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+          <div>
+            <p class="eyebrow">Le carnet d'adresses</p>
+            <h2 class="h2-section-sm mt-6">
+              Vous cherchez juste un contact à {lieu.data.ville} ?
+            </h2>
+            <p class="mt-6 text-base text-ink/65 leading-relaxed">
+              Un lieu, un traiteur, du son, un décor, un photobooth, du mobilier : vous n'avez pas besoin d'une agence pour ça, vous avez besoin du bon nom. Écrivez-nous, on vous l'envoie. Douze catégories couvertes, avec les critères et les questions à poser.
+            </p>
+            <a href="/conseiller/" class="mt-8 inline-flex items-center gap-2 text-sm text-accent font-medium hover:gap-3 transition-all">
+              Consulter le carnet d'adresses
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            {carnet.slice(0, 6).map((cat) => (
+              <a href={`/conseiller/${cat.slug}/`} class="group bg-bone border border-ink/8 hover:border-ink/20 p-4 flex flex-col gap-2 transition-colors">
+                <CarnetIcon name={cat.iconKey} class="text-accent" size={22} />
+                <p class="text-xs font-medium text-ink/75 leading-snug group-hover:text-ink transition-colors">{cat.cardLabel}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
     {lieu.data.faq && lieu.data.faq.length > 0 && (
       <PageFaq items={lieu.data.faq} heading={`Vos questions sur un séminaire à ${lieu.data.ville}.`} />
     )}
@@ -103,12 +136,17 @@ const localBusinessJsonLd = {
           Parlons de votre projet à {lieu.data.ville}.
         </h2>
         <p class="mt-6 text-bone/70">
-          Décrivez votre format, votre jauge et vos enjeux : nous revenons vers vous.
+          Une question simple, un contact à trouver, ou une production complète à confier : décrivez en quelques lignes, on répond par écrit.
         </p>
-        <a href="/contact/" class="btn-bone mt-10 inline-flex">
-          Demander un devis
-          <span aria-hidden="true">→</span>
-        </a>
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+          <a href="/contact/" class="btn-bone inline-flex">
+            Poser ma question
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="/construire-mon-projet/" class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">
+            Décrire un projet complet
+          </a>
+        </div>
       </div>
     </section>
   </article>

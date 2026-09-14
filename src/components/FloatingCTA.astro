@@ -1,19 +1,19 @@
 ---
 // Onglet flottant desktop : visible uniquement quand l'utilisateur a scrollé.
-// Donne un accès rapide au questionnaire « Construire mon projet ».
+// Donne un accès rapide à la prise de contact écrite.
 // Sur mobile, le CTA est déjà dans le header.
 ---
 <a
-  href="/construire-mon-projet/"
+  href="/contact/"
   id="floatingCTA"
   class="hidden lg:flex fixed bottom-8 right-8 z-40 items-center gap-3 px-5 py-4 bg-forest-gradient text-bone rounded-full shadow-2xl shadow-ink/20 opacity-0 translate-y-4 pointer-events-none transition-all duration-500 hover:bg-forest hover:scale-[1.02]"
-  aria-label="Construire mon projet"
+  aria-label="Poser ma question"
 >
   <span class="relative flex h-2 w-2">
     <span class="absolute inline-flex h-full w-full rounded-full bg-accent opacity-75 animate-ping"></span>
     <span class="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
   </span>
-  <span class="text-sm font-medium">Construire mon projet</span>
+  <span class="text-sm font-medium">Poser ma question</span>
   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
     <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
   </svg>

@@ -12,16 +12,17 @@ export interface Props {
 }
 const { zone = 'brand', theme = 'dark', transparentTop = false } = Astro.props;
 
-// Navigation unifiée. Productions et Carnet ouvrent des mega-menus.
+// Navigation unifiée. Carnet et Productions ouvrent des mega-menus.
+// Le carnet d'adresses passe en tête : c'est l'entrée principale du site.
 const nav = [
-  { label: 'Productions', href: '/productions/', mega: 'productions' as const },
-  { label: 'Méthode', href: '/process/' },
+  { label: "Carnet d'adresses", href: '/conseiller/', mega: 'carnet' as const },
   { label: "L'agence", href: '/agence/' },
-  { label: 'Carnet', href: '/conseiller/', mega: 'carnet' as const },
+  { label: 'Méthode', href: '/process/' },
+  { label: 'Productions', href: '/productions/', mega: 'productions' as const },
 ];
 
-const ctaHref = '/construire-mon-projet/';
-const ctaLabel = 'Construire mon projet';
+const ctaHref = '/contact/';
+const ctaLabel = 'Poser ma question';
 const zoneTag = zone === 'plaine' ? "Plaine de l'Ain" : null;
 
 const mail = CONTACT_EMAIL;
@@ -39,7 +40,6 @@ const textBase = isLight ? 'text-ink/85' : 'text-bone/85';
 const textHover = isLight ? 'hover:text-ink' : 'hover:text-bone';
 const textZoneTag = isLight ? 'text-ink/55' : 'text-bone/60';
 const borderZoneTag = isLight ? 'border-ink/15' : 'border-bone/20';
-const mailText = isLight ? 'text-ink hover:text-ink/70' : 'text-bone hover:text-bone/80';
 const ctaClass = isLight ? 'btn-accent' : 'btn-bone';
 const burgerColor = isLight ? 'text-ink' : 'text-bone';
 const mobileMenuBg = isLight ? 'bg-bone border-ink/10' : 'bg-forest-gradient border-bone/10';
@@ -97,13 +97,6 @@ const mobileTextColor = isLight ? 'text-ink/80' : 'text-bone/80';
         </svg>
         <span class={`text-xs ${isLight ? 'text-ink/55 group-hover:text-ink/75' : 'text-bone/55 group-hover:text-bone/75'} pr-2`}>Rechercher</span>
       </button>
-      <a href={mailHref} class={`${mailText} header-mail text-sm font-semibold flex items-center gap-2 transition-colors`}>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
-          <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-        <span>Nous écrire</span>
-      </a>
       <a href={ctaHref} class={`${ctaClass} header-cta text-sm py-2.5 px-5`}>
         {ctaLabel}
       </a>
@@ -131,7 +124,7 @@ const mobileTextColor = isLight ? 'text-ink/80' : 'text-bone/80';
       <div class="grid lg:grid-cols-12 gap-8 lg:gap-12">
         <!-- Liste formats (gauche, dense) -->
         <div class="lg:col-span-8">
-          <p class="eyebrow text-ink/55 mb-5">Show d'entreprise</p>
+          <p class="eyebrow text-ink/55 mb-5">Quand on prend la main : show d'entreprise</p>
           <div class="grid grid-cols-2 gap-x-6 gap-y-2 mb-7">
             {formatsOnFait.filter((f) => f.slug !== 'reunion-strategique' && f.slug !== 'evenement-sur-mesure').map((f) => (
               <a href={`/productions/${f.slug}/`} class="group flex items-center gap-3 py-2 pr-2 -mx-2 px-2 rounded-sm hover:bg-bone-soft transition-colors">
@@ -418,8 +411,7 @@ const mobileTextColor = isLight ? 'text-ink/80' : 'text-bone/80';
     border-color: rgba(245, 241, 234, 0.7) !important;
   }
   /* Boutons et CTA se resserrent aussi pour que la row diminue vraiment */
-  #siteHeader .header-cta,
-  #siteHeader .header-mail {
+  #siteHeader .header-cta {
     transition: padding 0.3s cubic-bezier(0.22, 1, 0.36, 1), font-size 0.3s ease;
   }
   #siteHeader[data-scrolled="true"] [data-search-trigger] {
