@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb.astro';
 import CarnetIcon from '@/components/CarnetIcon.astro';
 import { formatsOnFait, getFormatBySlug } from '@/data/formats';
 import { carnet } from '@/data/carnet';
-import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from '@/config';
+import { CONTACT_EMAIL_HREF } from '@/config';
 
 export async function getStaticPaths() {
   return formatsOnFait.map((f) => ({ params: { slug: f.slug } }));
@@ -66,11 +66,12 @@ const description = f.metaDescription;
             Construire mon projet
             <span aria-hidden="true">→</span>
           </a>
-          <a href={CONTACT_PHONE_HREF} class="text-bone/85 hover:text-bone text-sm font-semibold flex items-center gap-2 transition-colors">
+          <a href={CONTACT_EMAIL_HREF} class="text-bone/85 hover:text-bone text-sm font-semibold flex items-center gap-2 transition-colors">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.72 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
+            <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
-            <span>{CONTACT_PHONE_DISPLAY}</span>
+            <span>Nous écrire</span>
           </a>
         </div>
       </div>
@@ -127,11 +128,12 @@ const description = f.metaDescription;
             Construire mon projet
             <span aria-hidden="true">→</span>
           </a>
-          <a href={CONTACT_PHONE_HREF} class="text-ink/85 hover:text-ink text-sm font-semibold flex items-center gap-2 transition-colors">
+          <a href={CONTACT_EMAIL_HREF} class="text-ink/85 hover:text-ink text-sm font-semibold flex items-center gap-2 transition-colors">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.72 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
+            <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
-            <span>{CONTACT_PHONE_DISPLAY}</span>
+            <span>Nous écrire</span>
           </a>
         </div>
       </div>

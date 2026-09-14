@@ -4,8 +4,8 @@
 // Wording impératif : « on vous conseille », jamais « partenaires ». Pas de
 // noms de prestataires nommés sur le site (règle légale absolue) : chaque
 // fiche détaille les critères, les questions à se poser et les moments où
-// appeler Epicentre. Les recommandations nominatives sont transmises par
-// téléphone ou intégrées au devis après cadrage.
+// écrire à Epicentre. Les recommandations nominatives sont transmises par
+// mail ou intégrées au devis après cadrage.
 
 export type CarnetCategory = {
   slug: string;

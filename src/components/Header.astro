@@ -1,7 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import CarnetIcon from './CarnetIcon.astro';
-import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from '@/config';
+import { CONTACT_EMAIL, CONTACT_EMAIL_HREF } from '@/config';
 import { formatsOnFait } from '@/data/formats';
 import { carnet } from '@/data/carnet';
 
@@ -24,8 +24,8 @@ const ctaHref = '/construire-mon-projet/';
 const ctaLabel = 'Construire mon projet';
 const zoneTag = zone === 'plaine' ? "Plaine de l'Ain" : null;
 
-const phone = CONTACT_PHONE_DISPLAY;
-const phoneHref = CONTACT_PHONE_HREF;
+const mail = CONTACT_EMAIL;
+const mailHref = CONTACT_EMAIL_HREF;
 
 // Theme adaptable : light pour fond clair (home premium), dark pour heros sombres
 const isLight = theme === 'light';
@@ -39,7 +39,7 @@ const textBase = isLight ? 'text-ink/85' : 'text-bone/85';
 const textHover = isLight ? 'hover:text-ink' : 'hover:text-bone';
 const textZoneTag = isLight ? 'text-ink/55' : 'text-bone/60';
 const borderZoneTag = isLight ? 'border-ink/15' : 'border-bone/20';
-const phoneText = isLight ? 'text-ink hover:text-ink/70' : 'text-bone hover:text-bone/80';
+const mailText = isLight ? 'text-ink hover:text-ink/70' : 'text-bone hover:text-bone/80';
 const ctaClass = isLight ? 'btn-accent' : 'btn-bone';
 const burgerColor = isLight ? 'text-ink' : 'text-bone';
 const mobileMenuBg = isLight ? 'bg-bone border-ink/10' : 'bg-forest-gradient border-bone/10';
@@ -97,11 +97,12 @@ const mobileTextColor = isLight ? 'text-ink/80' : 'text-bone/80';
         </svg>
         <span class={`text-xs ${isLight ? 'text-ink/55 group-hover:text-ink/75' : 'text-bone/55 group-hover:text-bone/75'} pr-2`}>Rechercher</span>
       </button>
-      <a href={phoneHref} class={`${phoneText} text-sm font-semibold flex items-center gap-2 transition-colors`}>
+      <a href={mailHref} class={`${mailText} header-mail text-sm font-semibold flex items-center gap-2 transition-colors`}>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.72 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
-        <span>{phone}</span>
+        <span>Nous écrire</span>
       </a>
       <a href={ctaHref} class={`${ctaClass} header-cta text-sm py-2.5 px-5`}>
         {ctaLabel}
@@ -264,17 +265,18 @@ const mobileTextColor = isLight ? 'text-ink/80' : 'text-bone/80';
       </div>
     </nav>
 
-    <!-- Footer drawer : phone + CTA -->
+    <!-- Footer drawer : mail + CTA -->
     <div class="px-6 py-6 border-t border-bone/10 bg-forest-deep/30 space-y-4">
-      <a href={phoneHref} class="flex items-center gap-3 text-bone hover:text-bone/85 transition-colors">
+      <a href={mailHref} class="flex items-center gap-3 text-bone hover:text-bone/85 transition-colors">
         <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-bone/10">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.72 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
+            <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </span>
-        <span>
-          <p class="text-[0.65rem] uppercase tracking-[0.18em] text-bone/55 font-medium">Direct</p>
-          <p class="text-base font-semibold">{phone}</p>
+        <span class="min-w-0">
+          <p class="text-[0.65rem] uppercase tracking-[0.18em] text-bone/55 font-medium">Par mail</p>
+          <p class="text-sm font-semibold break-all">{mail}</p>
         </span>
       </a>
       <a href={ctaHref} class="btn-bone w-full justify-center text-sm py-3.5">
@@ -417,7 +419,7 @@ const mobileTextColor = isLight ? 'text-ink/80' : 'text-bone/80';
   }
   /* Boutons et CTA se resserrent aussi pour que la row diminue vraiment */
   #siteHeader .header-cta,
-  #siteHeader .header-phone {
+  #siteHeader .header-mail {
     transition: padding 0.3s cubic-bezier(0.22, 1, 0.36, 1), font-size 0.3s ease;
   }
   #siteHeader[data-scrolled="true"] [data-search-trigger] {

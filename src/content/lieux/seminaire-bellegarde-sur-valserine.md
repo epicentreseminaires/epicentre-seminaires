@@ -76,4 +76,4 @@ Nous sommes basés dans l'Ain. Notre réseau de prestataires (traiteurs, transpo
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise de Bellegarde ou du secteur frontalier Ain/Suisse et vous préparez un événement ? [Décrivez votre projet ou appelez-nous](/contact/). Premier échange sans engagement, devis sous 72 h après cadrage.
+Vous êtes une entreprise de Bellegarde ou du secteur frontalier Ain/Suisse et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement, devis sous 72 h après cadrage.

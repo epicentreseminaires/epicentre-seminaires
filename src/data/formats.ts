@@ -324,7 +324,7 @@ export const formats: FormatEntry[] = [
     metaDescription: 'Location de matériel événementiel sec (son, lumière, scène, mobilier) : on n\'est pas loueur, on conseille les bons interlocuteurs.',
     intro: 'On n\'est pas loueur de matériel. Notre métier est la production : on conçoit, on coordonne, on pilote. Quand un client cherche une location sèche (sans pilotage technique, sans ingénieur sur place), on oriente vers les loueurs spécialisés du bassin.',
     whyNotUs: 'La valeur d\'Epicentre est dans le pilotage et la coordination. Une location sèche a sa logique économique : un loueur amortit son parc sur des centaines de locations annuelles, ses tarifs sont plus serrés que ceux d\'une agence. Vous payeriez notre marge sans bénéficier de notre apport.',
-    bestApproach: 'Préciser si vous voulez vraiment du matériel sec (auquel cas un loueur direct est plus rentable), ou si vous cherchez un dispositif technique avec ingénieur de scène / sondier (auquel cas c\'est notre métier). La frontière n\'est pas évidente : on aide à la clarifier au téléphone.',
+    bestApproach: 'Préciser si vous voulez vraiment du matériel sec (auquel cas un loueur direct est plus rentable), ou si vous cherchez un dispositif technique avec ingénieur de scène / sondier (auquel cas c\'est notre métier). La frontière n\'est pas évidente : on aide à la clarifier en deux lignes par mail.',
     whoToCall: 'Loueurs régionaux pro (LOC4VENT, ABC Events, prestataires audiovisuels du bassin lyonnais). Pour un dispositif technique avec pilotage humain (ce qu\'on appelle souvent « location avec ingénieur »), parlez-nous : on regarde si ça relève de notre périmètre ou si on oriente.',
   },
 ];

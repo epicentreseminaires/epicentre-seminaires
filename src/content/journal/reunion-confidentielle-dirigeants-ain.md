@@ -73,6 +73,6 @@ Nous sommes basés à Meximieux, au coeur du bassin. Ce n'est pas de la familiar
 
 Ce type de demande ne se fait pas via un formulaire public.
 
-Appelez-nous directement au **07 44 98 00 15** ou décrivez votre besoin de manière générale via [notre formulaire de contact](/construire-mon-projet/). Nous prenons contact dans les 4 heures ouvrées.
+Décrivez votre besoin de manière générale via [notre formulaire de contact](/construire-mon-projet/). Nous répondons par mail, sous 24 heures ouvrées.
 
 Vos informations ne sont transmises à aucun tiers, conservées dans aucun CRM partagé, et ne servent à aucune communication.

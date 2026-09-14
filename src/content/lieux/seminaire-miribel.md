@@ -28,7 +28,7 @@ faq:
   - q: "À partir de combien de participants intervenez-vous ?"
     a: "Nos productions mobilisent une infrastructure technique (scène, son, lumière, captation) qui n'est pertinente qu'à partir d'environ 80 à 100 participants. En dessous, d'autres prestataires du secteur sont mieux adaptés, et nous pouvons vous en recommander."
   - q: "Combien de temps avant l'événement faut-il vous contacter ?"
-    a: "Idéalement 3 à 6 mois pour une plénière avec scénographie complète. Nous gérons aussi des productions en mode accéléré (4 à 8 semaines) pour des formats plus contenus : AG, inauguration institutionnelle, convention direction. L'important est de ne pas nous appeler trois semaines avant : la qualité de production exige du temps de préparation."
+    a: "Idéalement 3 à 6 mois pour une plénière avec scénographie complète. Nous gérons aussi des productions en mode accéléré (4 à 8 semaines) pour des formats plus contenus : AG, inauguration institutionnelle, convention direction. L'important est de ne pas nous écrire trois semaines avant : la qualité de production exige du temps de préparation."
   - q: "Vous gérez la captation vidéo et la retransmission live ?"
     a: "Oui, c'est l'un de nos services courants. Captation multicam, régie vidéo, streaming live vers des sites distants, livrables post-événement montés. Pour les entreprises avec des équipes réparties sur plusieurs sites (fréquent pour les entreprises du secteur Miribel/Lyon-nord), la captation est souvent l'élément qui change la portée de l'événement."
 ---
@@ -83,4 +83,4 @@ Nous **ne produisons pas** : team building gadget, salons, animations ludiques p
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise de Miribel ou du secteur nord-est de Lyon et vous préparez un événement ? [Appelez-nous ou décrivez votre projet](/contact/). Premier échange sans engagement, devis sous 72 h après cadrage.
+Vous êtes une entreprise de Miribel ou du secteur nord-est de Lyon et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement, devis sous 72 h après cadrage.

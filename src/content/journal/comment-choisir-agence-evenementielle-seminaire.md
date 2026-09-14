@@ -49,12 +49,14 @@ Les agences qui prétendent tout faire (animation team building + catering + sc�
 
 Préférez **une agence avec une expertise identifiée** (production technique, scéno, captation), qui assume ses limites et travaille avec un réseau de partenaires fiables sur le reste.
 
-## 5. Le test du téléphone
+## 5. Le test du premier échange
 
-Appelez l'agence à 11h du matin et demandez à parler à la personne qui pilotera votre projet.
+Envoyez votre besoin en dix lignes et regardez ce qui revient.
 
-- Si vous l'avez en 30 secondes : bon signe.
-- Si on vous met en relation avec un commercial qui n'est pas l'opérationnel : la chaîne de décision est trop longue, vous perdrez du temps à chaque arbitrage.
+- Si la réponse pose deux ou trois questions précises (jauge réelle, contraintes du lieu, heure de fin souhaitée) : vous avez en face un opérationnel, il a déjà commencé à produire votre événement dans sa tête.
+- Si la réponse est une plaquette et une proposition de rendez-vous commercial : la chaîne de décision est trop longue, vous perdrez du temps à chaque arbitrage.
+
+Un interlocuteur qui écrit mal un mail de cadrage écrira mal une fiche technique.
 
 ## 6. Demandez des références sous NDA
 
@@ -78,7 +80,7 @@ La bonne agence événementielle pour votre séminaire d'entreprise, c'est celle
 1. **Pilote elle-même la technique** (pas un sous-traitant anonyme).
 2. **Détaille son devis** ligne à ligne, sans flou.
 3. **A déjà fait** un format équivalent récemment.
-4. **Met l'opérationnel** au téléphone, pas un commercial.
+4. **Met l'opérationnel** en face de vous, pas un commercial.
 5. **Connaît le terrain** local.
 
 C'est rare. Mais ça existe.

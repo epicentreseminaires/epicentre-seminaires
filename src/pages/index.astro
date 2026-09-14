@@ -3,7 +3,7 @@ import Base from '@/layouts/Base.astro';
 import TrustStrip from '@/components/TrustStrip.astro';
 import CarnetIcon from '@/components/CarnetIcon.astro';
 import { carnet } from '@/data/carnet';
-import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from '@/config';
+import { CONTACT_EMAIL_HREF } from '@/config';
 
 const title = "Agence événementielle Plaine de l'Ain | Epicentre Séminaires";
 const description = "Agence événementielle à Meximieux, Plaine de l'Ain. Modélisation 3D, production complète : plénière, inauguration PIPA, gala, convention. CEPA, Amblamex, Ain.";
@@ -501,7 +501,7 @@ const heroImg = 'https://enjoylife.b-cdn.net/Epicentre/epicentre_hero.jpg';
             Pas le bon nom en tête ?<br />On vous oriente.
           </h2>
           <p class="mt-6 text-base text-ink/65 leading-relaxed">
-            Pour chaque catégorie (lieu, traiteur, son, scène, captation, sécurité…) : les critères qui comptent, les questions à poser et les signaux d'alerte. Vous nous appelez, on vous donne le bon contact.
+            Pour chaque catégorie (lieu, traiteur, son, scène, captation, sécurité…) : les critères qui comptent, les questions à poser et les signaux d'alerte. Vous nous écrivez, on vous donne le bon contact.
           </p>
           <a href="/conseiller/" class="mt-8 inline-flex items-center gap-2 text-sm text-accent font-medium hover:gap-3 transition-all">
             Consulter le carnet d'adresses
@@ -580,8 +580,8 @@ const heroImg = 'https://enjoylife.b-cdn.net/Epicentre/epicentre_hero.jpg';
         <a href="/contact/" class="btn-outline">
           Décrire en libre
         </a>
-        <a href={CONTACT_PHONE_HREF} class="btn-outline">
-          {CONTACT_PHONE_DISPLAY}
+        <a href={CONTACT_EMAIL_HREF} class="btn-outline">
+          Nous écrire par mail
         </a>
       </div>
     </div>

@@ -43,7 +43,7 @@ Epicentre est une agence de production événementielle locale. Nous accompagnon
 
 ## Trois façons de travailler avec nous
 
-Vous nous appelez pour l'une de ces trois raisons, parfois les trois.
+Vous nous écrivez pour l'une de ces trois raisons, parfois les trois.
 
 ### 1. Renseignement
 Vous voulez parler de votre projet à quelqu'un qui connaît le sujet. Quel format pour quelle ambition ? Quel budget réaliste ? Quels prestataires fiables sur le bassin ? Quels lieux disponibles ? On répond, sans engagement.
@@ -98,4 +98,4 @@ Si Lyon, Genève, ou ailleurs fait sens pour votre format : on prend en charge. 
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise de Lagnieu et vous préparez un événement ? [Appelez-nous ou décrivez-nous votre projet](/contact/) : réponse sous 24 h, devis détaillé sous 72 h après cadrage. Premier échange sans engagement.
+Vous êtes une entreprise de Lagnieu et vous préparez un événement ? [Décrivez-nous votre projet](/contact/) : réponse sous 24 h, devis détaillé sous 72 h après cadrage. Premier échange sans engagement.

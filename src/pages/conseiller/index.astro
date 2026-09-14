@@ -3,7 +3,7 @@ import Base from '@/layouts/Base.astro';
 import CarnetIcon from '@/components/CarnetIcon.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import { carnet } from '@/data/carnet';
-import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from '@/config';
+import { CONTACT_EMAIL_HREF } from '@/config';
 
 const title = "Carnet d'adresses événementiel | Epicentre Séminaires";
 const description = "Carnet d'adresses curaté : 12 catégories de prestataires événementiels (lieu, traiteur, son, scène, captation). On vous conseille les bons interlocuteurs.";
@@ -76,7 +76,7 @@ const description = "Carnet d'adresses curaté : 12 catégories de prestataires 
           <p class="text-accent font-display text-2xl">02</p>
           <h3 class="text-xl mt-4 leading-tight font-semibold">On vous conseille</h3>
           <p class="mt-4 text-ink/65 leading-relaxed text-sm">
-            Vous nous appelez ou vous nous écrivez. On vous oriente vers les bons interlocuteurs sur la catégorie demandée, sans engagement.
+            Vous nous écrivez, en deux lignes suffisantes. On vous oriente vers les bons interlocuteurs sur la catégorie demandée, sans engagement.
           </p>
         </div>
         <div class="bg-bone p-8">
@@ -106,7 +106,7 @@ const description = "Carnet d'adresses curaté : 12 catégories de prestataires 
       </p>
       <div class="mt-10 flex flex-wrap justify-center gap-4">
         <a href="/contact/" class="btn-bone">Demander une recommandation</a>
-        <a href={CONTACT_PHONE_HREF} class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">{CONTACT_PHONE_DISPLAY}</a>
+        <a href={CONTACT_EMAIL_HREF} class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">Nous écrire par mail</a>
       </div>
     </div>
   </section>

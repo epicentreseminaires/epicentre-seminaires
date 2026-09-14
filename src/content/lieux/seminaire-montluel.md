@@ -91,4 +91,4 @@ Mais souvent, les entreprises de Montluel partent à Lyon par habitude, sans cal
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise de Montluel et vous préparez un événement ? [Décrivez-nous votre projet ou appelez-nous](/contact/) : réponse sous 24 h, devis détaillé sous 72 h après cadrage.
+Vous êtes une entreprise de Montluel et vous préparez un événement ? [Décrivez-nous votre projet](/contact/) : réponse sous 24 h, devis détaillé sous 72 h après cadrage.

@@ -48,7 +48,7 @@ Epicentre est une agence de production événementielle ancrée dans la **Plaine
 
 ## Trois façons de travailler avec nous
 
-Vous nous appelez pour l'une de ces trois raisons, parfois les trois en même temps.
+Vous nous écrivez pour l'une de ces trois raisons, parfois les trois en même temps.
 
 ### 1. Renseignement
 Vous vous posez des questions sur votre projet et vous voulez en parler à quelqu'un qui connaît le sujet. Quel format pour quelle ambition ? Quel budget réaliste ? Quels prestataires fiables ? Quels lieux disponibles à votre date ? On répond, on partage notre expérience, on cadre votre vision. **Sans engagement.**
@@ -96,4 +96,4 @@ Quatre arguments concrets :
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise d'Ambérieu-en-Bugey et vous préparez un événement ? [Appelez-nous ou décrivez-nous votre projet](/contact/). Premier échange sans engagement.
+Vous êtes une entreprise d'Ambérieu-en-Bugey et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement.

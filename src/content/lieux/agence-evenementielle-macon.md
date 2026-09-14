@@ -74,7 +74,7 @@ C'est un cadre. Adapté à votre format précis et à votre jauge réelle.
 
 ## Le carnet d'adresses mâconnais
 
-Notre [carnet d'adresses](/conseiller/) couvre 12 catégories de prestataires. Pour Mâcon, nous orientons vers des prestataires soit du bassin mâconnais directement, soit Plaine de l'Ain proches selon votre format. Recommandations gratuites, sans contrepartie : les noms de prestataires recommandés sont transmis par téléphone ou intégrés au devis après cadrage.
+Notre [carnet d'adresses](/conseiller/) couvre 12 catégories de prestataires. Pour Mâcon, nous orientons vers des prestataires soit du bassin mâconnais directement, soit Plaine de l'Ain proches selon votre format. Recommandations gratuites, sans contrepartie : les noms de prestataires recommandés sont transmis par mail ou intégrés au devis après cadrage.
 
 ## Au-delà de Mâcon : la coordination avec notre lieu d'Épinac
 

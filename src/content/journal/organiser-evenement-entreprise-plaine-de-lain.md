@@ -100,7 +100,7 @@ Pour en savoir plus, lisez notre article sur [combien coûte une plénière d'en
 - **Inauguration de site industriel** : 8 à 12 semaines (souvent contraint par la livraison du bâtiment).
 - **AG d'actionnaires avec retransmission live** : 6 à 10 semaines.
 
-Nous gérons aussi des productions en mode accéléré (3 à 6 semaines) pour des formats contenus, mais la qualité de production exige du temps de préparation. Mieux vaut nous appeler tôt.
+Nous gérons aussi des productions en mode accéléré (3 à 6 semaines) pour des formats contenus, mais la qualité de production exige du temps de préparation. Mieux vaut nous écrire tôt.
 
 ## Votre entreprise est dans la Plaine de l'Ain : par où commencer ?
 

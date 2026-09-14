@@ -92,6 +92,6 @@ La **CCPA** (Communauté de Communes de la Plaine de l'Ain) et ses partenaires i
 
 Ce type de demande ne passe pas par un formulaire public.
 
-Appelez-nous directement au **07 44 98 00 15** ou décrivez votre besoin via [notre formulaire](/construire-mon-projet/) : nombre de participants, format de travail, date cible, contraintes spécifiques. Nous identifions l'espace et vous soumettons une première configuration sous forme de proposition structurée.
+Décrivez votre besoin via [notre formulaire](/construire-mon-projet/) : nombre de participants, format de travail, date cible, contraintes spécifiques. Nous identifions l'espace et vous soumettons une première configuration sous forme de proposition structurée.
 
 Vos informations ne sont transmises à aucun tiers.

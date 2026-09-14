@@ -19,7 +19,13 @@
 export const CONTACT_EMAIL = 'contact@epicentre-seminaires.fr';
 export const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/${CONTACT_EMAIL}`;
 
-// Téléphone affiché et utilisé pour les liens tel:
+// Lien mailto : canal de contact principal du site.
+export const CONTACT_EMAIL_HREF = `mailto:${CONTACT_EMAIL}`;
+
+// Téléphone : NE PAS afficher sur les pages du site.
+// Conservé uniquement pour les mentions légales, où la LCEN impose des
+// coordonnées permettant de joindre l'éditeur. Tout le reste du parcours
+// passe par le formulaire ou par mail.
 export const CONTACT_PHONE_DISPLAY = '07 44 98 00 15';
 export const CONTACT_PHONE_HREF = 'tel:+33744980015';
 
