@@ -3,12 +3,48 @@ import Base from '@/layouts/Base.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import BeforeAfter3D from '@/components/BeforeAfter3D.astro';
 
-const title = "Notre process | Epicentre Séminaires";
-const description = "Comment Epicentre pilote vos événements : brief, modélisation 3D, devis, production, livraison. Une méthode structurée pour des productions sans dérive.";
+const title = "Notre méthode et notre périmètre technique | Epicentre Séminaires";
+const description = "Comment Epicentre pilote vos événements : brief, modélisation 3D, devis, production, livraison. Périmètre couvert : scène, son, lumière, vidéo, captation, régie, conformité ERP et CTS.";
 
 const breadcrumb = [
   { name: 'Accueil', url: '/' },
-  { name: 'Notre process' },
+  { name: 'Notre méthode' },
+];
+
+// Périmètre technique, absorbé de l'ancienne page /equipement/ lors de
+// l'épurement de septembre 2026 : c'est la preuve qu'on sait répondre,
+// elle a plus de sens ici, au contact de la méthode, que sur une page isolée.
+const perimetre = [
+  {
+    title: 'Bureau d\'études',
+    desc: "Modélisation 3D des dispositifs (scène, parcours, implantations), plans techniques 2D pour les prestataires, plans d'agencement et de masse, dossiers de sécurité ERP/CTS pour les événements recevant du public.",
+    items: ['Modélisation 3D immersive', 'Plans techniques 2D', 'Dossiers ERP/CTS', 'Plans de prévention industriels'],
+  },
+  {
+    title: 'Production scénique',
+    desc: "Conception et pilotage du dispositif : scène, structure, scénographie, mise en lumière, son, vidéo, écrans, intercom. Capacités calibrées pour des plénières de 100 à plus de 1 000 personnes.",
+    items: ['Scène et structures', 'Sonorisation et intercom', 'Mise en lumière scénique', 'Écrans et vidéo'],
+  },
+  {
+    title: 'Captation vidéo',
+    desc: "Captation multicam pour archive corporate, diffusion live ou contenus post-événement. Régie son et lumière intégrée. Streaming sécurisé pour les événements à diffusion interne ou externe.",
+    items: ['Captation multicam HD/4K', 'Régie de réalisation', 'Streaming live sécurisé', 'Montage et livrables'],
+  },
+  {
+    title: 'Coordination terrain',
+    desc: "Pilotage opérationnel sur site : régisseur général, équipe technique, coordination des prestataires, gestion des aléas en temps réel. Un seul interlocuteur, des décisions prises sur le terrain.",
+    items: ['Régie générale', 'Coordination prestataires', 'Gestion des aléas en direct', 'Sécurité et accessibilité'],
+  },
+  {
+    title: 'Conformité réglementaire',
+    desc: "Maîtrise des cadres réglementaires des établissements recevant du public (ERP) et des chapiteaux, tentes et structures (CTS). Sécurité incendie, accessibilité PMR, plan de prévention.",
+    items: ['Cadre ERP', 'Cadre CTS', 'Sécurité incendie', 'Accessibilité PMR'],
+  },
+  {
+    title: 'Architecture budgétaire',
+    desc: "Cadrage et suivi du budget événement : architecture des postes, sourcing négocié, optimisation, reporting. Capacité de structuration de mécénat et de sponsoring sur certaines opérations.",
+    items: ['Cadrage budgétaire', 'Sourcing prestataires', 'Sponsoring et mécénat', 'Suivi de production'],
+  },
 ];
 
 const steps = [
@@ -128,6 +164,40 @@ const steps = [
           </div>
         ))}
       </div>
+    </div>
+  </section>
+
+  <!-- PÉRIMÈTRE TECHNIQUE : ce qu'on sait couvrir (absorbé de /equipement/) -->
+  <section class="bg-bone-soft py-24 md:py-32 border-t border-ink/10">
+    <div class="container-wide">
+      <div class="max-w-3xl mb-12 md:mb-16">
+        <p class="eyebrow">Ce qu'on couvre</p>
+        <h2 class="h2-section mt-6">
+          Le périmètre technique.
+        </h2>
+        <p class="mt-8 text-base md:text-lg leading-relaxed text-ink/70">
+          Ce qu'Epicentre maîtrise en propre, et ce qui se mobilise via les prestataires du bassin : local par défaut, top niveau quand le projet l'exige. Si votre demande sort de ce cadre, on vous le dit et on vous oriente.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-ink/10">
+        {perimetre.map((block) => (
+          <div class="bg-bone p-8 flex flex-col gap-4">
+            <h3 class="h3-card leading-tight">{block.title}</h3>
+            <p class="text-sm text-ink/65 leading-relaxed">{block.desc}</p>
+            <ul class="mt-2 space-y-1.5">
+              {block.items.map((item) => (
+                <li class="text-xs text-ink/50 flex items-start gap-2">
+                  <span class="text-accent mt-0.5">·</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p class="mt-10 text-sm text-ink/55 leading-relaxed max-w-2xl">
+        Epicentre n'est pas un loueur de matériel. Les marques et les configurations exactes se choisissent à partir de votre brief, de votre lieu et de votre jauge réelle. Pas de package préfabriqué.
+      </p>
     </div>
   </section>
 

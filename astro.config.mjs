@@ -12,6 +12,11 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://epicentre-seminaires.fr',
   redirects: {
+    // Pages fusionnées lors de l'épurement de septembre 2026 : moins de concepts,
+    // le contenu est absorbé dans la page qui reste.
+    '/a-propos/': '/agence/',
+    '/equipement/': '/process/',
+    '/orienter/': '/conseiller/',
     // Slugs production fusionnés ou retirés (mai 2026)
     '/productions/convention-entreprise/': '/productions/pleniere-entreprise/',
     '/productions/captation-multicam/': '/productions/',

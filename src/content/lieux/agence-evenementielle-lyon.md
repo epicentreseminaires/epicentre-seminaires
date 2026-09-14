@@ -80,7 +80,7 @@ Nous ne sommes pas le bon interlocuteur sur :
 - Les **stands et salons commerciaux** : standistes lyonnais spécialisés (Eurexpo, Cité Internationale) sont mieux dimensionnés.
 - Les **team buildings ludiques** : agences Lyon spécialisées font ça mieux que nous.
 
-Sur ces formats, nous orientons vers des confrères. [Voir notre logique d'orientation](/orienter/).
+Sur ces formats, nous orientons vers des confrères. [Voir le carnet d'adresses](/conseiller/).
 
 ## Échangeons sur votre projet à Lyon
 
