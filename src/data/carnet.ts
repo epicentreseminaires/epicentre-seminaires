@@ -1,11 +1,21 @@
 // Carnet d'adresses : 12 catégories de prestataires sur lesquels Epicentre
 // conseille les entreprises de la Plaine de l'Ain.
 //
-// Wording impératif : « on vous conseille », jamais « partenaires ». Pas de
-// noms de prestataires nommés sur le site (règle légale absolue) : chaque
-// fiche détaille les critères, les questions à se poser et les moments où
-// écrire à Epicentre. Les recommandations nominatives sont transmises par
-// mail ou intégrées au devis après cadrage.
+// Wording impératif : « on vous conseille », jamais « partenaires ».
+//
+// Aucun prestataire n'est nommé sur le site. Ce n'est PAS une interdiction
+// légale : publier le nom et les coordonnées professionnelles d'une
+// entreprise est licite. C'est un choix assumé, pour deux raisons :
+//   1. Maintenance. Un annuaire public non tenu à jour (fermetures, tarifs
+//      périmés) détruit la crédibilité de référence locale. Arbitré le
+//      2026-09-14 : pas le temps de le maintenir.
+//   2. Captation. La valeur n'est pas la liste, c'est le jugement sur qui
+//      convient à quel format. Ce jugement ne peut de toute façon pas être
+//      publié sans risque de dénigrement.
+//
+// Chaque fiche détaille donc les critères, les questions à se poser et les
+// moments où écrire à Epicentre. Les recommandations nominatives sont
+// transmises par mail ou intégrées au devis après cadrage.
 
 export type CarnetCategory = {
   slug: string;
