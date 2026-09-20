@@ -5,10 +5,9 @@ import sitemap from '@astrojs/sitemap';
 // Site déployé via GitHub Pages avec custom domain epicentre-seminaires.fr.
 // Le CNAME dans /public/ assure le bon domaine ; le site Astro est servi à la racine.
 //
-// Architecture : le domaine racine = agence Plaine de l'Ain. Le Domaine d'Épinac
-// est déployé séparément sur le sous-domaine epinac.epicentre-seminaires.fr
-// (repo distinct). Les anciennes URLs /plaine-de-lain/* (structure historique)
-// et /epinac/* (avant migration sous-domaine) sont redirigées pour préserver le SEO.
+// Architecture : un seul site, l'agence Plaine de l'Ain. Le sous-site du lieu
+// d'Épinac a été dépublié en septembre 2026 ; ses anciennes URLs et celles de
+// la structure historique /plaine-de-lain/* sont redirigées pour préserver le SEO.
 export default defineConfig({
   site: 'https://epicentre-seminaires.fr',
   redirects: {
@@ -31,19 +30,20 @@ export default defineConfig({
     '/plaine-de-lain/seminaire-meximieux/': '/seminaire-meximieux/',
     '/plaine-de-lain/seminaire-saint-vulbas/': '/seminaire-saint-vulbas/',
     '/plaine-de-lain/seminaire-perouges/': '/seminaire-perouges/',
-    // Anciennes URLs /epinac/* → sous-domaine dédié
-    '/epinac/': 'https://epinac.epicentre-seminaires.fr/',
-    '/epinac/le-domaine/': 'https://epinac.epicentre-seminaires.fr/le-domaine/',
-    '/epinac/productions/': 'https://epinac.epicentre-seminaires.fr/productions/',
-    '/epinac/contact/': 'https://epinac.epicentre-seminaires.fr/contact/',
-    '/epinac/seminaire-autun/': 'https://epinac.epicentre-seminaires.fr/seminaire-autun/',
-    '/epinac/seminaire-beaune/': 'https://epinac.epicentre-seminaires.fr/seminaire-beaune/',
-    '/epinac/seminaire-le-creusot/': 'https://epinac.epicentre-seminaires.fr/seminaire-le-creusot/',
-    '/epinac/seminaire-depuis-dijon/': 'https://epinac.epicentre-seminaires.fr/seminaire-depuis-dijon/',
-    '/epinac/seminaire-depuis-geneve/': 'https://epinac.epicentre-seminaires.fr/seminaire-depuis-geneve/',
-    '/epinac/seminaire-depuis-lyon/': 'https://epinac.epicentre-seminaires.fr/seminaire-depuis-lyon/',
-    '/epinac/seminaire-depuis-macon/': 'https://epinac.epicentre-seminaires.fr/seminaire-depuis-macon/',
-    '/epinac/seminaire-depuis-paris/': 'https://epinac.epicentre-seminaires.fr/seminaire-depuis-paris/',
+    // Sous-site d'Épinac dépublié en septembre 2026 : les anciennes URLs
+    // retombent sur l'accueil plutôt que sur un domaine mort.
+    '/epinac/': '/',
+    '/epinac/le-domaine/': '/',
+    '/epinac/productions/': '/',
+    '/epinac/contact/': '/',
+    '/epinac/seminaire-autun/': '/',
+    '/epinac/seminaire-beaune/': '/',
+    '/epinac/seminaire-le-creusot/': '/',
+    '/epinac/seminaire-depuis-dijon/': '/',
+    '/epinac/seminaire-depuis-geneve/': '/',
+    '/epinac/seminaire-depuis-lyon/': '/',
+    '/epinac/seminaire-depuis-macon/': '/',
+    '/epinac/seminaire-depuis-paris/': '/',
   },
   integrations: [
     tailwind(),
@@ -72,15 +72,12 @@ export default defineConfig({
         else if (url.match(/\/conseiller\/[a-z-]+\/$/)) item.priority = 0.8;
         // Pages production formats
         else if (url.match(/\/productions\/[a-z-]+\/$/)) item.priority = 0.8;
-        // Pages lieux Épinac depuis grandes villes
-        else if (/\/epinac\/seminaire-depuis-(lyon|paris|geneve|dijon)/.test(url)) item.priority = 0.85;
-        else if (url.includes('/epinac/seminaire-')) item.priority = 0.8;
         // Articles journal stratégiques : piliers GEO et longue traîne institutionnelle
         else if (/\/journal\/(modelisation-3d|inauguration-industrielle-pipa|evenement-groupama|reunion-confidentielle|evenement-entre-lyon-geneve|pleniere-gala-evenement|lieux-seminaire-evenement|convention-ekinox|valexpo-oyonnax|business-center-dirigeants)/.test(url)) item.priority = 0.85;
         // Articles journal : porteurs de longue traîne
         else if (url.includes('/journal/') && !url.endsWith('/journal/')) item.priority = 0.75;
         // Pages structurantes (process, equipement, agence, productions, realisations)
-        else if (/\/(agence|productions|realisations|process|equipement|a-propos|journal)\/$/.test(url)) item.priority = 0.7;
+        else if (/\/(agence|productions|realisations|process|conseiller|journal)\/$/.test(url)) item.priority = 0.7;
         // Pages contact : moins prioritaires (transactionnelles)
         else if (url.includes('/contact/')) item.priority = 0.5;
         else item.priority = 0.7;

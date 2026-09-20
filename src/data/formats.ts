@@ -312,7 +312,7 @@ export const formats: FormatEntry[] = [
     intro: 'Les événements privés (mariage, anniversaire, fête de famille) ont leur propre écosystème de prestataires : wedding planners, traiteurs spécialisés, photographes, DJ. Notre niche est le B2B à enjeu scénique : on n\'est pas le bon interlocuteur pour produire un mariage de A à Z.',
     whyNotUs: 'Le mariage demande une intelligence émotionnelle et une connaissance des codes privés que les wedding planners maîtrisent mieux que nous. Notre approche est dimensionnée pour des événements d\'entreprise à enjeu communication : c\'est une autre logique.',
     bestApproach: 'Si vous cherchez un mariage en grande jauge avec dispositif technique poussé (groupe live, scénographie scénique, captation pro), on peut intervenir sur la partie production technique uniquement, en collaboration avec votre wedding planner. Pour un événement privé classique, mieux vaut s\'adresser directement aux spécialistes du secteur.',
-    whoToCall: 'Wedding planners reconnus, traiteurs mariage spécialisés, lieux privatisables avec coordination interne. Pour le périmètre B2C élargi, le Domaine d\'Épinac (epinac.epicentre-seminaires.fr) accueille les événements privés sur son lieu propre, c\'est une démarche distincte.',
+    whoToCall: 'Wedding planners reconnus, traiteurs mariage spécialisés, lieux privatisables avec coordination interne. Sur ce périmètre B2C, nous ne produisons pas : on vous oriente vers les bons interlocuteurs et vous traitez en direct.',
   },
   {
     slug: 'location-materiel-sec',

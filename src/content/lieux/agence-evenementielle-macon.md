@@ -31,7 +31,7 @@ faq:
   - q: "Vous gérez les conventions agroalimentaires et viticoles ?"
     a: "Oui. Le bassin mâconnais concentre un tissu agroalimentaire et viticole dense. Pour les conventions sectorielles, AG d'interprofessions, lancements produits agroalimentaires, le format dîner gala en domaine + plénière scénographiée fait partie de nos productions courantes."
   - q: "Quel est votre périmètre exact entre Plaine de l'Ain et Mâcon ?"
-    a: "Nous couvrons l'axe Plaine de l'Ain → Mâcon par Bourg-en-Bresse (40 min) puis Mâcon (1h). Au-delà de Mâcon vers le nord (Beaune, Dijon), c'est la zone d'intervention naturelle de notre lieu d'Épinac (epinac.epicentre-seminaires.fr) qui prend le relai."
+    a: "Nous couvrons l'axe Plaine de l'Ain → Mâcon par Bourg-en-Bresse (40 min) puis Mâcon (1h). Au-delà de Mâcon vers le nord (Beaune, Dijon), nous sortons de notre zone : écrivez-nous quand même, on vous oriente vers un confrère mieux placé."
 ---
 
 Vous cherchez une **agence événementielle pour un événement à Mâcon** ou dans le bassin mâconnais. Vous êtes une entreprise du secteur viticole, agroalimentaire, industriel ou de services, et vous préparez une convention, un gala ou un lancement.
@@ -80,7 +80,7 @@ Notre [carnet d'adresses](/conseiller/) couvre 12 catégories de prestataires. P
 
 Mâcon est notre limite nord d'intervention naturelle depuis la Plaine. Au-delà (Beaune, Dijon), nous opérons depuis notre lieu d'Épinac en Bourgogne (entre Autun et Beaune). Cette double implantation permet de couvrir tout l'axe Lyon ↔ Bourgogne avec une logique géographique cohérente.
 
-Pour un événement Mâcon stricto sensu, c'est l'agence Plaine de l'Ain qui prend la main. Pour un événement plus au nord, le lieu d'Épinac (epinac.epicentre-seminaires.fr) est l'option à considérer.
+Pour un événement Mâcon stricto sensu, c'est l'agence Plaine de l'Ain qui prend la main. Plus au nord, nous préférons vous orienter que produire de loin.
 
 ## Échangeons sur votre projet à Mâcon
 
