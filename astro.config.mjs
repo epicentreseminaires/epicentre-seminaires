@@ -15,7 +15,26 @@ export default defineConfig({
     // le contenu est absorbé dans la page qui reste.
     '/a-propos/': '/agence/',
     '/equipement/': '/process/',
-    '/orienter/': '/conseiller/',
+    '/orienter/': '/productions/',
+    // Carnet d'adresses et pages « on vous oriente » retirés (décembre 2026) :
+    // pages sans contenu actionnable, retirées par souci d'épure.
+    '/conseiller/': '/',
+    '/conseiller/lieu/': '/',
+    '/conseiller/traiteur/': '/',
+    '/conseiller/son-lumiere/': '/',
+    '/conseiller/scene/': '/',
+    '/conseiller/captation/': '/',
+    '/conseiller/photobooth/': '/',
+    '/conseiller/mobilier/': '/',
+    '/conseiller/animation/': '/',
+    '/conseiller/securite/': '/',
+    '/conseiller/hotesses/': '/',
+    '/conseiller/communication/': '/',
+    '/conseiller/logistique/': '/',
+    '/orienter/team-building/': '/productions/',
+    '/orienter/salon-stand/': '/productions/',
+    '/orienter/evenement-prive/': '/productions/',
+    '/orienter/location-materiel-sec/': '/productions/',
     // Slugs production fusionnés ou retirés (mai 2026)
     '/productions/convention-entreprise/': '/productions/pleniere-entreprise/',
     '/productions/captation-multicam/': '/productions/',
@@ -68,8 +87,6 @@ export default defineConfig({
         else if (/\/agence-evenementielle-(lyon|bourg|geneve|macon|oyonnax|grenoble|annecy)/.test(url)) item.priority = 0.85;
         // Pages catégorie lexique (15 pages SEO porteuses pour glossaire)
         else if (url.match(/\/lexique\/[a-z]+\/$/)) item.priority = 0.8;
-        // Pages catégorie carnet d'adresses
-        else if (url.match(/\/conseiller\/[a-z-]+\/$/)) item.priority = 0.8;
         // Pages production formats
         else if (url.match(/\/productions\/[a-z-]+\/$/)) item.priority = 0.8;
         // Articles journal stratégiques : piliers GEO et longue traîne institutionnelle
@@ -77,7 +94,7 @@ export default defineConfig({
         // Articles journal : porteurs de longue traîne
         else if (url.includes('/journal/') && !url.endsWith('/journal/')) item.priority = 0.75;
         // Pages structurantes (process, equipement, agence, productions, realisations)
-        else if (/\/(agence|productions|realisations|process|conseiller|journal)\/$/.test(url)) item.priority = 0.7;
+        else if (/\/(agence|productions|realisations|process|journal)\/$/.test(url)) item.priority = 0.7;
         // Pages contact : moins prioritaires (transactionnelles)
         else if (url.includes('/contact/')) item.priority = 0.5;
         else item.priority = 0.7;

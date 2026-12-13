@@ -50,7 +50,7 @@ Vous nous confiez la production complète : scénographie, scène, son, lumière
 
 Un cadre naturel peut servir deux types d'événements.
 
-Le **team building en plein air** (sport, animations, jeux collectifs) est un métier à part, avec ses prestataires. Ce n'est pas le nôtre : [notre page d'orientation](/orienter/team-building/) vous indique vers qui vous tourner.
+Le **team building en plein air** (sport, animations, jeux collectifs) est un métier à part, avec ses prestataires. Ce n'est pas le nôtre.
 
 La **production scénique en extérieur** est notre métier : une plénière de direction sous les arbres, un dîner de gala face à un étang, un lancement de produit dans un parc privatisé. Les Dombes s'y prêtent, à condition de produire correctement.
 

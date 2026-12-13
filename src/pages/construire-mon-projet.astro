@@ -2,353 +2,90 @@
 import Base from '@/layouts/Base.astro';
 import { SITE_URL } from '@/config';
 
-const title = "Construire mon projet | Epicentre Séminaires";
-const description = "Décrivez votre événement d'entreprise en sept questions : format, jauge, échéance, lieu, besoin, budget. Epicentre Séminaires, Plaine de l'Ain.";
+const title = "Décrire mon projet | Epicentre Séminaires";
+const description = "Décrivez votre événement d'entreprise : format, jauge, échéance, lieu, budget. Epicentre Séminaires, agence événementielle de la Plaine de l'Ain.";
+
+const selects = [
+  {
+    name: 'format',
+    label: 'Format',
+    options: ['Plénière, convention', 'Gala, dîner', 'Lancement de produit', 'Inauguration', 'Réunion de direction', 'Autre'],
+  },
+  {
+    name: 'jauge',
+    label: 'Nombre de personnes',
+    options: ['Moins de 100', '100 à 300', '300 à 600', '600 à 1 000', 'Plus de 1 000', 'À définir'],
+  },
+  {
+    name: 'echeance',
+    label: 'Échéance',
+    options: ['Moins de 2 mois', '2 à 4 mois', '4 à 8 mois', 'Plus de 8 mois', 'À définir'],
+  },
+  {
+    name: 'budget',
+    label: 'Budget',
+    options: ['Moins de 10 000 €', '10 000 à 30 000 €', '30 000 à 80 000 €', '80 000 à 150 000 €', 'Plus de 150 000 €'],
+  },
+];
+
+const field = 'mt-2 w-full bg-transparent border-b border-ink/20 py-3 text-ink focus:outline-none focus:border-ink transition-colors';
+const label = 'text-sm text-ink/60';
 ---
 <Base title={title} description={description} zone="plaine" theme="light">
-  <section class="min-h-screen bg-bone flex flex-col pt-32 md:pt-40">
-
-    <!-- Barre de progression -->
-    <div class="container-wide pt-6 pb-6">
-      <div class="flex items-center justify-between mb-3">
-        <h1 class="text-sm text-ink/60">Décrire mon projet</h1>
-        <p class="text-xs text-ink/55 tabular-nums" id="qStepLabel">Étape 1 / 7</p>
-      </div>
-      <div class="h-px bg-ink/10 relative overflow-hidden">
-        <div class="absolute inset-y-0 left-0 bg-ink" id="qProgress" style="width: 14.3%"></div>
-      </div>
+  <section class="container-wide pt-40 md:pt-48 pb-24 md:pb-32 grid lg:grid-cols-12 gap-16">
+    <div class="lg:col-span-5">
+      <h1 class="h1-hero">Décrire mon projet</h1>
     </div>
 
-    <form
-      data-formsubmit
-      method="POST"
-      id="qForm"
-      class="container-wide flex-1 flex items-center justify-center py-12 md:py-16"
-    >
-      <input type="hidden" name="_subject" value="Nouveau projet - Construire mon projet" />
+    <form data-formsubmit method="POST" class="lg:col-span-6 lg:col-start-7 space-y-8">
+      <input type="hidden" name="_subject" value="Projet - Epicentre" />
       <input type="hidden" name="_next" value={`${SITE_URL}/merci/`} />
       <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="canal" value="construire-mon-projet" />
+      <input type="hidden" name="canal" value="Décrire mon projet" />
       <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
 
-      <div class="w-full max-w-3xl">
-        <!-- ÉTAPE 1 : Format -->
-        <fieldset class="qStep" data-step="1">
-          <legend class="block">
-            <p class="text-sm text-ink/45">Question 1 sur 7</p>
-            <h2 class="text-3xl md:text-4xl font-medium mt-3 leading-tight tracking-tight text-ink">
-              Quel est le format de l'événement ?
-            </h2>
-          </legend>
-          <div class="mt-10 grid sm:grid-cols-2 gap-3">
-            {[
-              'Plénière, convention',
-              'Gala, dîner assis',
-              'Lancement de produit',
-              'Inauguration, AG',
-              'Captation vidéo',
-              'Je ne sais pas encore',
-            ].map((opt) => (
-              <label class="qOption block group cursor-pointer">
-                <input type="radio" name="format" value={opt} class="peer sr-only" required />
-                <div class="px-6 py-5 border border-ink/15 peer-checked:border-ink peer-checked:bg-bone-soft transition-colors hover:border-ink/40 flex items-center justify-between">
-                  <span class="text-base md:text-lg text-ink/85 peer-checked:text-ink">{opt}</span>
-                </div>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+      <div class="grid sm:grid-cols-2 gap-8">
+        {selects.map((s) => (
+          <label class="block">
+            <span class={label}>{s.label}</span>
+            <select name={s.name} required class={`${field} appearance-none rounded-none cursor-pointer invalid:text-ink/35`}>
+              <option value="" selected disabled>Choisir</option>
+              {s.options.map((o) => <option value={o}>{o}</option>)}
+            </select>
+          </label>
+        ))}
+      </div>
 
-        <!-- ÉTAPE 2 : Jauge -->
-        <fieldset class="qStep hidden" data-step="2">
-          <legend class="block">
-            <p class="text-sm text-ink/45">Question 2 sur 7</p>
-            <h2 class="text-3xl md:text-4xl font-medium mt-3 leading-tight tracking-tight text-ink">
-              Combien de personnes attendues ?
-            </h2>
-          </legend>
-          <div class="mt-10 grid sm:grid-cols-2 gap-3">
-            {[
-              'Moins de 100 personnes',
-              '100 à 300 personnes',
-              '300 à 600 personnes',
-              '600 à 1 000 personnes',
-              'Plus de 1 000 personnes',
-              'Pas encore arbitré',
-            ].map((opt) => (
-              <label class="qOption block group cursor-pointer">
-                <input type="radio" name="jauge" value={opt} class="peer sr-only" required />
-                <div class="px-6 py-5 border border-ink/15 peer-checked:border-ink peer-checked:bg-bone-soft transition-colors hover:border-ink/40 flex items-center justify-between">
-                  <span class="text-base md:text-lg text-ink/85 peer-checked:text-ink">{opt}</span>
-                </div>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+      <label class="block">
+        <span class={label}>Lieu envisagé</span>
+        <input type="text" name="lieu" class={field} />
+      </label>
 
-        <!-- ÉTAPE 3 : Date -->
-        <fieldset class="qStep hidden" data-step="3">
-          <legend class="block">
-            <p class="text-sm text-ink/45">Question 3 sur 7</p>
-            <h2 class="text-3xl md:text-4xl font-medium mt-3 leading-tight tracking-tight text-ink">
-              À quelle échéance ?
-            </h2>
-          </legend>
-          <div class="mt-10 grid sm:grid-cols-2 gap-3">
-            {[
-              'Dans moins de 2 mois',
-              '2 à 4 mois',
-              '4 à 8 mois',
-              '8 à 12 mois',
-              'Plus de 12 mois',
-              'Date à définir',
-            ].map((opt) => (
-              <label class="qOption block group cursor-pointer">
-                <input type="radio" name="echeance" value={opt} class="peer sr-only" required />
-                <div class="px-6 py-5 border border-ink/15 peer-checked:border-ink peer-checked:bg-bone-soft transition-colors hover:border-ink/40 flex items-center justify-between">
-                  <span class="text-base md:text-lg text-ink/85 peer-checked:text-ink">{opt}</span>
-                </div>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+      <div class="grid sm:grid-cols-2 gap-8">
+        <label class="block">
+          <span class={label}>Nom</span>
+          <input type="text" name="nom" required class={field} />
+        </label>
+        <label class="block">
+          <span class={label}>Entreprise</span>
+          <input type="text" name="entreprise" required class={field} />
+        </label>
+      </div>
 
-        <!-- ÉTAPE 4 : Lieu -->
-        <fieldset class="qStep hidden" data-step="4">
-          <legend class="block">
-            <p class="text-sm text-ink/45">Question 4 sur 7</p>
-            <h2 class="text-3xl md:text-4xl font-medium mt-3 leading-tight tracking-tight text-ink">
-              Le lieu, c'est où ?
-            </h2>
-          </legend>
-          <div class="mt-10 grid sm:grid-cols-2 gap-3">
-            {[
-              'Sur notre site (entreprise)',
-              'À la Plaine de l\'Ain',
-              'À Lyon ou Lyon est',
-              'Genève, Pays de Gex',
-              'Pas encore arbitré',
-              'Autre',
-            ].map((opt) => (
-              <label class="qOption block group cursor-pointer">
-                <input type="radio" name="lieu" value={opt} class="peer sr-only" required />
-                <div class="px-6 py-5 border border-ink/15 peer-checked:border-ink peer-checked:bg-bone-soft transition-colors hover:border-ink/40 flex items-center justify-between">
-                  <span class="text-base md:text-lg text-ink/85 peer-checked:text-ink">{opt}</span>
-                </div>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+      <label class="block">
+        <span class={label}>Email</span>
+        <input type="email" name="email" required class={field} />
+      </label>
 
-        <!-- ÉTAPE 5 : Ce que vous cherchez -->
-        <fieldset class="qStep hidden" data-step="5">
-          <legend class="block">
-            <p class="text-sm text-ink/45">Question 5 sur 7</p>
-            <h2 class="text-3xl md:text-4xl font-medium mt-3 leading-tight tracking-tight text-ink">
-              Vous cherchez quoi exactement ?
-            </h2>
-          </legend>
-          <div class="mt-10 grid gap-3">
-            {[
-              { v: 'production-complete', t: 'Production intégrale', d: 'Conception de l\'espace, direction technique, coordination prestataires, régie jour J.' },
-              { v: 'prestataire', t: 'La recommandation d\'un prestataire', d: 'Vous gérez le projet, vous voulez juste le bon contact dans une catégorie.' },
-              { v: 'conseil', t: 'Un conseil ou un avis', d: 'Vous voulez parler de votre projet à quelqu\'un qui connaît le métier, sans engagement.' },
-              { v: 'devis-multiples', t: 'Plusieurs devis comparés', d: 'Vous avez déjà des propositions et vous voulez qu\'on aide à les lire.' },
-            ].map((opt) => (
-              <label class="qOption block group cursor-pointer">
-                <input type="radio" name="besoin" value={opt.v} class="peer sr-only" required />
-                <div class="px-6 py-5 border border-ink/15 peer-checked:border-ink peer-checked:bg-bone-soft transition-colors hover:border-ink/40">
-                  <div class="flex items-start justify-between gap-4">
-                    <div class="flex-1">
-                      <p class="text-base md:text-lg text-ink/85 peer-checked:text-ink font-medium">{opt.t}</p>
-                      <p class="text-sm text-ink/55 mt-1.5 leading-snug">{opt.d}</p>
-                    </div>
-                  </div>
-                </div>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+      <label class="block">
+        <span class={label}>Le projet en quelques lignes</span>
+        <textarea name="message" rows="4" class={`${field} resize-none`}></textarea>
+      </label>
 
-        <!-- ÉTAPE 6 : Budget -->
-        <fieldset class="qStep hidden" data-step="6">
-          <legend class="block">
-            <p class="text-sm text-ink/45">Question 6 sur 7</p>
-            <h2 class="text-3xl md:text-4xl font-medium mt-3 leading-tight tracking-tight text-ink">
-              Une enveloppe en tête ?
-            </h2>
-            <p class="mt-5 text-base text-ink/55 leading-relaxed max-w-xl">
-              Indication utile pour calibrer la proposition. Sans engagement.
-            </p>
-          </legend>
-          <div class="mt-10 grid sm:grid-cols-2 gap-3">
-            {[
-              'Moins de 10 000 €',
-              '10 000 à 30 000 €',
-              '30 000 à 80 000 €',
-              '80 000 à 150 000 €',
-              'Plus de 150 000 €',
-              'À cadrer ensemble',
-            ].map((opt) => (
-              <label class="qOption block group cursor-pointer">
-                <input type="radio" name="budget" value={opt} class="peer sr-only" required />
-                <div class="px-6 py-5 border border-ink/15 peer-checked:border-ink peer-checked:bg-bone-soft transition-colors hover:border-ink/40 flex items-center justify-between">
-                  <span class="text-base md:text-lg text-ink/85 peer-checked:text-ink">{opt}</span>
-                </div>
-              </label>
-            ))}
-          </div>
-        </fieldset>
-
-        <!-- ÉTAPE 7 : Coordonnées -->
-        <fieldset class="qStep hidden" data-step="7">
-          <legend class="block">
-            <p class="text-sm text-ink/45">Question 7 sur 7</p>
-            <h2 class="text-3xl md:text-4xl font-medium mt-3 leading-tight tracking-tight text-ink">
-              Comment vous joindre ?
-            </h2>
-          </legend>
-
-          <div class="mt-10 grid gap-6">
-            <div class="grid md:grid-cols-2 gap-4">
-              <label class="block">
-                <span class="text-sm text-ink/60">Prénom *</span>
-                <input type="text" name="firstname" required class="mt-2 w-full bg-transparent border-b border-ink/20 py-3 text-lg focus:outline-none focus:border-ink transition-colors" />
-              </label>
-              <label class="block">
-                <span class="text-sm text-ink/60">Nom *</span>
-                <input type="text" name="lastname" required class="mt-2 w-full bg-transparent border-b border-ink/20 py-3 text-lg focus:outline-none focus:border-ink transition-colors" />
-              </label>
-            </div>
-
-            <label class="block">
-              <span class="text-sm text-ink/60">Entreprise *</span>
-              <input type="text" name="company" required class="mt-2 w-full bg-transparent border-b border-ink/20 py-3 text-lg focus:outline-none focus:border-ink transition-colors" />
-            </label>
-
-            <div>
-              <label class="block">
-                <span class="text-sm text-ink/60">Email *</span>
-                <input type="email" name="email" required class="mt-2 w-full bg-transparent border-b border-ink/20 py-3 text-lg focus:outline-none focus:border-ink transition-colors" />
-              </label>
-            </div>
-
-            <label class="block">
-              <span class="text-sm text-ink/60">Un mot sur le projet (optionnel)</span>
-              <textarea name="message" rows="3" placeholder="Contexte, objectif principal, contraintes…" class="mt-2 w-full bg-transparent border-b border-ink/20 py-3 text-base focus:outline-none focus:border-ink transition-colors resize-none"></textarea>
-            </label>
-
-            <p class="text-xs text-ink/45 leading-relaxed mt-2">
-              Données utilisées uniquement pour vous répondre.
-            </p>
-          </div>
-        </fieldset>
-
-        <!-- NAVIGATION -->
-        <div class="mt-12 flex items-center justify-between">
-          <button type="button" id="qPrev" class="text-sm text-ink/55 hover:text-ink flex items-center gap-2 transition-colors disabled:opacity-30 disabled:pointer-events-none">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M19 12H5M11 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            Précédent
-          </button>
-          <button type="button" id="qNext" class="btn-accent text-sm px-7 py-3.5 disabled:opacity-40 disabled:pointer-events-none">
-            Continuer
-          </button>
-          <button type="submit" id="qSubmit" class="btn-accent text-sm px-7 py-3.5 hidden">
-            Envoyer
-          </button>
-        </div>
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <p class="text-xs text-ink/45">Données utilisées uniquement pour vous répondre.</p>
+        <button type="submit" class="btn-accent">Envoyer</button>
       </div>
     </form>
   </section>
 </Base>
-
-<script>
-  const TOTAL = 7;
-  let current = 1;
-
-  const form = document.getElementById('qForm') as HTMLFormElement;
-  const stepLabel = document.getElementById('qStepLabel');
-  const progress = document.getElementById('qProgress');
-  const prevBtn = document.getElementById('qPrev') as HTMLButtonElement;
-  const nextBtn = document.getElementById('qNext') as HTMLButtonElement;
-  const submitBtn = document.getElementById('qSubmit') as HTMLButtonElement;
-
-  const showStep = (n: number) => {
-    document.querySelectorAll<HTMLElement>('.qStep').forEach((el) => {
-      const step = Number(el.dataset.step);
-      if (step === n) {
-        el.classList.remove('hidden');
-      } else {
-        el.classList.add('hidden');
-      }
-    });
-
-    if (stepLabel) stepLabel.textContent = `Étape ${n} / ${TOTAL}`;
-    if (progress) progress.style.width = `${(n / TOTAL) * 100}%`;
-
-    prevBtn.disabled = n === 1;
-
-    if (n === TOTAL) {
-      nextBtn.classList.add('hidden');
-      submitBtn.classList.remove('hidden');
-    } else {
-      nextBtn.classList.remove('hidden');
-      submitBtn.classList.add('hidden');
-    }
-
-    // Focus sur le 1er champ visible (input radio ou text)
-    const visible = document.querySelector<HTMLElement>(`.qStep[data-step="${n}"] input, .qStep[data-step="${n}"] select`);
-    visible?.focus();
-  };
-
-  const validateStep = (n: number) => {
-    const fieldset = document.querySelector<HTMLElement>(`.qStep[data-step="${n}"]`);
-    if (!fieldset) return false;
-
-    const radios = fieldset.querySelectorAll<HTMLInputElement>('input[type="radio"]');
-    if (radios.length > 0) {
-      const checked = Array.from(radios).some((r) => r.checked);
-      return checked;
-    }
-
-    const requireds = fieldset.querySelectorAll<HTMLInputElement>('input[required], select[required]');
-    return Array.from(requireds).every((el) => el.checkValidity());
-  };
-
-  nextBtn?.addEventListener('click', () => {
-    if (!validateStep(current)) {
-      return;
-    }
-    if (current < TOTAL) {
-      current++;
-      showStep(current);
-      window.scrollTo({ top: 0 });
-    }
-  });
-
-  prevBtn?.addEventListener('click', () => {
-    if (current > 1) {
-      current--;
-      showStep(current);
-      window.scrollTo({ top: 0 });
-    }
-  });
-
-  // Passage automatique à la question suivante après un choix
-  document.querySelectorAll<HTMLInputElement>('.qStep input[type="radio"]').forEach((radio) => {
-    radio.addEventListener('change', () => {
-      if (current < TOTAL) {
-        setTimeout(() => {
-          current++;
-          showStep(current);
-          window.scrollTo({ top: 0 });
-        }, 350);
-      }
-    });
-  });
-
-  showStep(1);
-</script>
-

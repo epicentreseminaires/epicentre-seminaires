@@ -40,7 +40,7 @@
   }
   .btn-primary,
   .btn-accent {
-    @apply btn bg-forest text-bone hover:bg-forest-deep;
+    @apply btn bg-ink text-bone hover:bg-ink/80;
   }
   .btn-outline {
     @apply btn border border-ink/20 text-ink hover:border-ink;

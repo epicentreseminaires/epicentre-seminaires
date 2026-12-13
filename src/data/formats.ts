@@ -6,7 +6,19 @@
 //   public et SEO complémentaire : on capture les requêtes même quand on ne
 //   produit pas, en orientant honnêtement vers le bon interlocuteur.
 
-import type { IconKey } from './carnet';
+export type IconKey =
+  | 'lieu'
+  | 'traiteur'
+  | 'son-lumiere'
+  | 'photobooth'
+  | 'mobilier'
+  | 'animation'
+  | 'securite'
+  | 'hotesses'
+  | 'communication'
+  | 'logistique'
+  | 'captation'
+  | 'scene';
 
 export type FormatType = 'on-fait' | 'on-oriente';
 

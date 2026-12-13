@@ -57,7 +57,7 @@ Inaugurations industrielles ou tertiaires : discours officiels, presse, captatio
 
 ## Notre carnet d'adresses bressan
 
-Vous voulez organiser vous-même et chercher seulement le bon prestataire ? Notre [carnet d'adresses](/conseiller/) couvre 12 catégories : lieu, traiteur, son et lumière, scène et structure, captation, borne photo, mobilier, animation, sécurité, hôtesses, communication, logistique. Pour Bourg, nous orientons vers des prestataires du bassin ou de la Plaine de l'Ain, selon votre format. Les recommandations sont gratuites et sans contrepartie.
+Vous voulez organiser vous-même et chercher seulement le bon prestataire ? Pour Bourg, nous orientons vers des prestataires du bassin ou de la Plaine de l'Ain, selon votre format. Les recommandations sont gratuites et sans contrepartie.
 
 ## L'avantage de l'ancrage Ain
 

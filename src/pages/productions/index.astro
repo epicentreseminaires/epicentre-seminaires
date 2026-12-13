@@ -2,7 +2,7 @@
 import Base from '@/layouts/Base.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import ContactBlock from '@/components/ContactBlock.astro';
-import { formatsOnFait, formatsOnOriente } from '@/data/formats';
+import { formatsOnFait } from '@/data/formats';
 
 const title = "Ce qu'on produit · Plénières, galas, lancements | Epicentre";
 const description = "Productions événementielles d'entreprise : plénières, conventions, galas, lancements, inaugurations. Scène, son, lumière, vidéo, captation et régie.";
@@ -29,25 +29,6 @@ const description = "Productions événementielles d'entreprise : plénières, c
         </li>
       ))}
     </ul>
-  </section>
-
-  <section class="container-wide pb-20 md:pb-28 grid md:grid-cols-12 gap-10">
-    <h2 class="md:col-span-4 text-2xl font-medium">Hors périmètre</h2>
-    <div class="md:col-span-8">
-      <p class="max-w-xl text-lg text-ink/65 leading-relaxed">
-        Ces formats, nous ne les produisons pas. Nous vous orientons vers les bons interlocuteurs.
-      </p>
-      <ul class="mt-8 border-t border-ink/10">
-        {formatsOnOriente.map((f) => (
-          <li class="border-b border-ink/10">
-            <a href={`/orienter/${f.slug}/`} class="flex justify-between items-baseline py-5 text-lg hover:text-ink/60 transition-colors">
-              {f.cardLabel}
-              <span aria-hidden="true" class="text-ink/30">→</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
   </section>
 
   <ContactBlock />

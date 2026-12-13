@@ -66,7 +66,7 @@ Restaurants privatisables avec vue sur le lac, châteaux du bassin lémanique, l
 
 ## Le carnet d'adresses Genève-Léman
 
-Vous pouvez nous confier la production complète, ou nous demander un prestataire dans une catégorie précise. Notre [carnet d'adresses](/conseiller/) couvre 12 catégories. Pour le Léman, nous orientons vers des prestataires francophones qui connaissent les contraintes transfrontalières (douane, multilingue, fiscalité). Les recommandations sont gratuites et sans contrepartie.
+Vous pouvez nous confier la production complète, ou nous demander un prestataire dans une catégorie précise. Pour le Léman, nous orientons vers des prestataires francophones qui connaissent les contraintes transfrontalières (douane, multilingue, fiscalité). Les recommandations sont gratuites et sans contrepartie.
 
 ## Pourquoi une agence Plaine de l'Ain pour Genève
 

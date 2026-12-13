@@ -3,7 +3,6 @@ import Base from '@/layouts/Base.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import ContactBlock from '@/components/ContactBlock.astro';
 import { formatsOnFait, getFormatBySlug } from '@/data/formats';
-import { carnet } from '@/data/carnet';
 
 export async function getStaticPaths() {
   return formatsOnFait.map((f) => ({ params: { slug: f.slug } }));
@@ -12,10 +11,6 @@ export async function getStaticPaths() {
 const { slug } = Astro.params;
 const f = getFormatBySlug(slug!);
 if (!f || f.type !== 'on-fait') throw new Error(`Format introuvable : ${slug}`);
-
-const relatedCarnet = (f.relatedCarnet ?? [])
-  .map((s) => carnet.find((c) => c.slug === s)!)
-  .filter(Boolean);
 
 const title = `${f.title} | Epicentre Séminaires`;
 const description = f.metaDescription;
@@ -82,21 +77,6 @@ const h2 = 'md:col-span-4 text-2xl font-medium';
     </section>
   )}
 
-  {relatedCarnet.length > 0 && (
-    <section class={row}>
-      <h2 class={h2}>Carnet d'adresses</h2>
-      <ul class="md:col-span-8 border-t border-ink/10">
-        {relatedCarnet.map((r) => (
-          <li class="border-b border-ink/10">
-            <a href={`/conseiller/${r.slug}/`} class="flex justify-between items-baseline py-5 text-lg hover:text-ink/60 transition-colors">
-              {r.cardLabel}
-              <span aria-hidden="true" class="text-ink/30">→</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-  )}
 
   <ContactBlock />
 </Base>

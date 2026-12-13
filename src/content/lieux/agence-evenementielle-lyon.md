@@ -56,7 +56,7 @@ Lieux dédiés (Studio 24, Comoedia, Confluence) avec dispositif scénographique
 
 ## Le carnet d'adresses lyonnais
 
-Vous pouvez nous confier la production complète, ou nous demander un prestataire dans une catégorie précise. Notre [carnet d'adresses](/conseiller/) couvre 12 catégories : lieu, traiteur, son et lumière, scène et structure, captation, borne photo, mobilier, animation, sécurité ERP, hôtesses, communication, logistique. Les recommandations sont gratuites et sans contrepartie.
+Vous pouvez nous confier la production complète, ou nous demander un prestataire dans une catégorie précise. Les recommandations sont gratuites et sans contrepartie.
 
 ## Format type : convention dans la Plaine, soirée à Lyon
 
@@ -75,7 +75,7 @@ Nous ne sommes pas le bon interlocuteur pour :
 - les stands et salons : les standistes lyonnais (Eurexpo, Cité Internationale) sont mieux dimensionnés ;
 - les team buildings ludiques : des agences lyonnaises spécialisées le font mieux.
 
-Pour ces formats, nous vous orientons vers des confrères. [Voir le carnet d'adresses](/conseiller/).
+Pour ces formats, nous vous orientons vers des confrères.
 
 ## Échangeons sur votre projet à Lyon
 
