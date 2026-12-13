@@ -4,7 +4,6 @@ import CarnetIcon from '@/components/CarnetIcon.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import { carnet } from '@/data/carnet';
 import { formatsOnOriente } from '@/data/formats';
-import { CONTACT_EMAIL_HREF } from '@/config';
 
 const title = "Carnet d'adresses événementiel | Epicentre Séminaires";
 const description = "Carnet d'adresses curaté : 12 catégories de prestataires événementiels (lieu, traiteur, son, scène, captation). On vous conseille les bons interlocuteurs, y compris sur les formats qu'on ne produit pas.";
@@ -139,7 +138,7 @@ const description = "Carnet d'adresses curaté : 12 catégories de prestataires 
       </p>
       <div class="mt-10 flex flex-wrap justify-center gap-4">
         <a href="/contact/" class="btn-bone">Demander une recommandation</a>
-        <a href={CONTACT_EMAIL_HREF} class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">Nous écrire par mail</a>
+        <a href="/contact/" data-mail class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">Nous écrire par mail</a>
       </div>
     </div>
   </section>

@@ -69,4 +69,4 @@ Bourg-en-Bresse et la Plaine de l'Ain sont dans le même département, sur le m�
 
 ## Vos questions, nos réponses
 
-Pour les détails de tarification, de timing, de capacité par lieu, consultez la FAQ ci-dessous ou [parlez-nous directement](/contact/). Premier échange sans engagement, devis détaillé sous 72h.
+Pour les détails de tarification, de timing, de capacité par lieu, consultez la FAQ ci-dessous ou [parlez-nous directement](/contact/). Premier échange sans engagement.

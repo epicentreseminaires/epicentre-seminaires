@@ -1,7 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import CarnetIcon from './CarnetIcon.astro';
-import { CONTACT_EMAIL, CONTACT_EMAIL_HREF } from '@/config';
+import { MAIL_FALLBACK_TEXT } from '@/config';
 import { carnet } from '@/data/carnet';
 
 export interface Props {
@@ -24,8 +24,6 @@ const ctaHref = '/contact/';
 const ctaLabel = 'Poser ma question';
 const zoneTag = zone === 'plaine' ? "Plaine de l'Ain" : null;
 
-const mail = CONTACT_EMAIL;
-const mailHref = CONTACT_EMAIL_HREF;
 
 // Theme adaptable : light pour fond clair (home premium), dark pour heros sombres
 const isLight = theme === 'light';
@@ -187,7 +185,7 @@ const mobileTextColor = isLight ? 'text-ink/80' : 'text-bone/80';
 
     <!-- Footer drawer : mail + CTA -->
     <div class="px-6 py-6 border-t border-bone/10 bg-forest-deep/30 space-y-4">
-      <a href={mailHref} class="flex items-center gap-3 text-bone hover:text-bone/85 transition-colors">
+      <a href="/contact/" data-mail class="flex items-center gap-3 text-bone hover:text-bone/85 transition-colors">
         <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-bone/10">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
@@ -196,7 +194,7 @@ const mobileTextColor = isLight ? 'text-ink/80' : 'text-bone/80';
         </span>
         <span class="min-w-0">
           <p class="text-[0.65rem] uppercase tracking-[0.18em] text-bone/55 font-medium">Par mail</p>
-          <p class="text-sm font-semibold break-all">{mail}</p>
+          <p class="text-sm font-semibold break-all" data-mail-text>{MAIL_FALLBACK_TEXT}</p>
         </span>
       </a>
       <a href={ctaHref} class="btn-bone w-full justify-center text-sm py-3.5">

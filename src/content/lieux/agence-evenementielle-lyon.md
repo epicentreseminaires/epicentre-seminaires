@@ -84,4 +84,4 @@ Sur ces formats, nous orientons vers des confrères. [Voir le carnet d'adresses]
 
 ## Échangeons sur votre projet à Lyon
 
-Vous préparez un événement à Lyon ? [Décrivez votre projet en quelques minutes](/construire-mon-projet/) ou [contactez-nous directement](/contact/). Premier échange sans engagement, devis détaillé sous 72h après cadrage.
+Vous préparez un événement à Lyon ? [Décrivez votre projet en quelques minutes](/construire-mon-projet/) ou [contactez-nous directement](/contact/). Premier échange sans engagement.

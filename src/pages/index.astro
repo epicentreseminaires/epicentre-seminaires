@@ -3,7 +3,6 @@ import Base from '@/layouts/Base.astro';
 import TrustStrip from '@/components/TrustStrip.astro';
 import CarnetIcon from '@/components/CarnetIcon.astro';
 import { carnet } from '@/data/carnet';
-import { CONTACT_EMAIL_HREF } from '@/config';
 
 const title = "Agence événementielle Plaine de l'Ain | Epicentre Séminaires";
 const description = "Agence événementielle à Meximieux, Plaine de l'Ain. Un lieu, un traiteur, un décor, une scénographie : on vous oriente vers les bons prestataires. Production sur les projets qui le demandent.";
@@ -589,7 +588,7 @@ const heroImg = 'https://enjoylife.b-cdn.net/Epicentre/epicentre_hero.jpg';
         <a href="/construire-mon-projet/" class="btn-outline">
           Décrire un projet complet
         </a>
-        <a href={CONTACT_EMAIL_HREF} class="btn-outline">
+        <a href="/contact/" data-mail class="btn-outline">
           Nous écrire par mail
         </a>
       </div>

@@ -211,5 +211,19 @@ const ogImage = image.startsWith('http') ? image : `${siteUrl}${image}`;
     <FloatingCTA />
     <SearchDialog />
     <Footer />
+    <script>
+      // Reconstitue l'adresse de contact dans le navigateur (voir src/config.ts).
+      import { MAIL_USER, MAIL_DOMAIN, FORMSUBMIT_ID } from '@/config';
+      const address = [MAIL_USER, MAIL_DOMAIN].join('@');
+      document.querySelectorAll<HTMLAnchorElement>('a[data-mail]').forEach((a) => {
+        a.href = 'mailto:' + address;
+      });
+      document.querySelectorAll<HTMLElement>('[data-mail-text]').forEach((el) => {
+        el.textContent = address;
+      });
+      document.querySelectorAll<HTMLFormElement>('form[data-formsubmit]').forEach((form) => {
+        form.action = 'https://formsubmit.co/' + (FORMSUBMIT_ID || address);
+      });
+    </script>
   </body>
 </html>

@@ -87,4 +87,4 @@ Nous **ne produisons pas** : team building gadget, salons commerciaux, animation
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise d'Oyonnax ou du Haut-Bugey et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement, devis sous 72 h après cadrage.
+Vous êtes une entreprise d'Oyonnax ou du Haut-Bugey et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement.

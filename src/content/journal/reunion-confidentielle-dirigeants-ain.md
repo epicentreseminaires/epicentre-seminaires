@@ -73,6 +73,6 @@ Nous sommes basés à Meximieux, au coeur du bassin. Ce n'est pas de la familiar
 
 Ce type de demande ne se fait pas via un formulaire public.
 
-Décrivez votre besoin de manière générale via [notre formulaire de contact](/construire-mon-projet/). Nous répondons par mail, sous 24 heures ouvrées.
+Décrivez votre besoin de manière générale via [notre formulaire de contact](/construire-mon-projet/). Nous répondons par mail.
 
 Vos informations ne sont transmises à aucun tiers, conservées dans aucun CRM partagé, et ne servent à aucune communication.

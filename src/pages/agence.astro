@@ -1,6 +1,5 @@
 ---
 import Base from '@/layouts/Base.astro';
-import { CONTACT_EMAIL_HREF } from '@/config';
 
 const title = "L'agence : conseil et production événementielle | Epicentre Séminaires";
 const description = "Agence événementielle basée à Meximieux, Plaine de l'Ain. Conseil et orientation vers les bons prestataires, modélisation 3D et production scénique sur les projets qui le demandent.";
@@ -218,7 +217,7 @@ const cover = 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=24
         <a href="/construire-mon-projet/" class="btn-outline">
           Décrire un projet complet
         </a>
-        <a href={CONTACT_EMAIL_HREF} class="btn-outline">
+        <a href="/contact/" data-mail class="btn-outline">
           Nous écrire par mail
         </a>
       </div>

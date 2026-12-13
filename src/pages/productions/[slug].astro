@@ -4,7 +4,6 @@ import Breadcrumb from '@/components/Breadcrumb.astro';
 import CarnetIcon from '@/components/CarnetIcon.astro';
 import { formatsOnFait, getFormatBySlug } from '@/data/formats';
 import { carnet } from '@/data/carnet';
-import { CONTACT_EMAIL_HREF } from '@/config';
 
 export async function getStaticPaths() {
   return formatsOnFait.map((f) => ({ params: { slug: f.slug } }));
@@ -66,7 +65,7 @@ const description = f.metaDescription;
             Construire mon projet
             <span aria-hidden="true">→</span>
           </a>
-          <a href={CONTACT_EMAIL_HREF} class="text-bone/85 hover:text-bone text-sm font-semibold flex items-center gap-2 transition-colors">
+          <a href="/contact/" data-mail class="text-bone/85 hover:text-bone text-sm font-semibold flex items-center gap-2 transition-colors">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
             <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />
@@ -128,7 +127,7 @@ const description = f.metaDescription;
             Construire mon projet
             <span aria-hidden="true">→</span>
           </a>
-          <a href={CONTACT_EMAIL_HREF} class="text-ink/85 hover:text-ink text-sm font-semibold flex items-center gap-2 transition-colors">
+          <a href="/contact/" data-mail class="text-ink/85 hover:text-ink text-sm font-semibold flex items-center gap-2 transition-colors">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
             <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />

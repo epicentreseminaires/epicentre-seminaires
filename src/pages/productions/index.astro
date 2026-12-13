@@ -3,7 +3,6 @@ import Base from '@/layouts/Base.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import CarnetIcon from '@/components/CarnetIcon.astro';
 import { formatsOnFait, formatsOnOriente } from '@/data/formats';
-import { CONTACT_EMAIL_HREF } from '@/config';
 
 const title = "Ce qu'on produit · Plénières, galas, lancements | Epicentre";
 const description = "Productions événementielles d'entreprise : plénières, conventions, galas, lancements, inaugurations. Architecture événementielle, direction technique intégrale.";
@@ -144,7 +143,7 @@ const description = "Productions événementielles d'entreprise : plénières, c
       </p>
       <div class="mt-10 flex flex-wrap justify-center gap-4">
         <a href="/construire-mon-projet/" class="btn-bone">Construire mon projet</a>
-        <a href={CONTACT_EMAIL_HREF} class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">Nous écrire par mail</a>
+        <a href="/contact/" data-mail class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">Nous écrire par mail</a>
       </div>
     </div>
   </section>

@@ -1,6 +1,6 @@
 ---
 import Base from '@/layouts/Base.astro';
-import { FORMSUBMIT_ENDPOINT, SITE_URL } from '@/config';
+import { SITE_URL } from '@/config';
 
 const title = "Construire mon projet | Epicentre Séminaires";
 const description = "Cadrez votre événement d'entreprise en 7 questions. Format, jauge, lieu, besoins. Réponse personnalisée et orientation prestataire ou production complète.";
@@ -26,7 +26,7 @@ const description = "Cadrez votre événement d'entreprise en 7 questions. Forma
     </div>
 
     <form
-      action={FORMSUBMIT_ENDPOINT}
+      data-formsubmit
       method="POST"
       id="qForm"
       class="container-wide flex-1 flex items-center justify-center py-12 md:py-16"
@@ -34,7 +34,6 @@ const description = "Cadrez votre événement d'entreprise en 7 questions. Forma
       <input type="hidden" name="_subject" value="Nouveau projet - Construire mon projet" />
       <input type="hidden" name="_next" value={`${SITE_URL}/merci/`} />
       <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
       <input type="hidden" name="canal" value="construire-mon-projet" />
       <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
 

@@ -1,26 +1,23 @@
 // Configuration centralisée du site.
 // Modifie une fois ici, ça se propage partout.
 
-// Endpoint FormSubmit (https://formsubmit.co)
-// Aucune inscription requise. Le mail de réception est mis directement dans l'URL.
+// Adresse de contact : protégée contre la collecte par les robots.
 //
-// Première utilisation :
-// 1. Le formulaire est déjà configuré pour envoyer à CONTACT_EMAIL ci-dessous.
-// 2. À la 1ère soumission de formulaire (depuis le site en prod), FormSubmit envoie
-//    un mail "Confirm your email" sur contact@epicentre-seminaires.fr.
-// 3. Clique le lien dans ce mail pour activer la réception définitive.
-// 4. Toutes les soumissions suivantes arrivent directement par mail.
-//
-// Bonus sécurité (à faire après confirmation) : remplacer l'email par le hash
-// fourni par FormSubmit dans le mail de confirmation, pour éviter que des bots
-// scrapent ton email depuis le HTML source. Le hash ressemble à "al/abcdefgh".
-// Une fois obtenu, remplace `CONTACT_EMAIL` ci-dessous par cet identifiant
-// (ex. FORMSUBMIT_ENDPOINT_TOKEN = 'al/abcdefgh').
-export const CONTACT_EMAIL = 'contact@epicentre-seminaires.fr';
-export const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/${CONTACT_EMAIL}`;
+// L'adresse n'apparaît jamais en clair dans le HTML. Elle est stockée en deux
+// morceaux et reconstituée dans le navigateur par le script de Base.astro :
+// - un lien <a data-mail> reçoit le mailto au chargement ;
+// - un élément <… data-mail-text> reçoit l'adresse en texte ;
+// - un formulaire <form data-formsubmit> reçoit son action FormSubmit.
+// Sans JavaScript, le visiteur voit MAIL_FALLBACK_TEXT et les liens mènent à /contact/.
+export const MAIL_USER = 'contact';
+export const MAIL_DOMAIN = 'epicentre-seminaires.fr';
+export const MAIL_FALLBACK_TEXT = `${MAIL_USER} [at] ${MAIL_DOMAIN}`;
 
-// Lien mailto : canal de contact principal du site.
-export const CONTACT_EMAIL_HREF = `mailto:${CONTACT_EMAIL}`;
+// Formulaires : service FormSubmit (https://formsubmit.co).
+// Si vous retrouvez le mail d'activation FormSubmit, il contient un identifiant
+// aléatoire (une suite de lettres et chiffres) qui remplace l'adresse dans l'URL.
+// Collez-le ici : l'adresse ne sera même plus reconstituée pour les formulaires.
+export const FORMSUBMIT_ID = '';
 
 // Téléphone : NE PAS afficher sur les pages du site.
 // Conservé uniquement pour les mentions légales, où la LCEN impose des

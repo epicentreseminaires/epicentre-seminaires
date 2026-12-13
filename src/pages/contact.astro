@@ -1,6 +1,6 @@
 ---
 import Base from '@/layouts/Base.astro';
-import { FORMSUBMIT_ENDPOINT, SITE_URL, CONTACT_EMAIL, CONTACT_EMAIL_HREF } from '@/config';
+import { SITE_URL, MAIL_FALLBACK_TEXT } from '@/config';
 
 const title = "Contact direct : Agence événementielle Plaine de l'Ain | Epicentre";
 const description = "Écrire à Epicentre Séminaires : formulaire court ou mail direct. Tout se traite par écrit. Pour un brief complet, utilisez 'Construire mon projet'.";
@@ -26,7 +26,7 @@ const description = "Écrire à Epicentre Séminaires : formulaire court ou mail
 
           <!-- Contact direct -->
           <div class="mt-12 space-y-7">
-            <a href={CONTACT_EMAIL_HREF} class="flex items-start gap-4 group">
+            <a href="/contact/" data-mail class="flex items-start gap-4 group">
               <span class="shrink-0 inline-flex items-center justify-center w-12 h-12 rounded-full bg-bone/10 group-hover:bg-bone/15 transition-colors">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="text-bone">
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
@@ -35,8 +35,7 @@ const description = "Écrire à Epicentre Séminaires : formulaire court ou mail
               </span>
               <div>
                 <p class="text-[0.65rem] uppercase tracking-[0.22em] text-bone/55 font-medium">Mail, canal principal</p>
-                <p class="mt-1 text-base font-semibold text-bone group-hover:text-bone/80 transition-colors break-all">{CONTACT_EMAIL}</p>
-                <p class="mt-1 text-xs text-bone/50">Réponse sous 24h ouvrées</p>
+                <p class="mt-1 text-base font-semibold text-bone group-hover:text-bone/80 transition-colors break-all" data-mail-text>{MAIL_FALLBACK_TEXT}</p>
               </div>
             </a>
 
@@ -67,11 +66,10 @@ const description = "Écrire à Epicentre Séminaires : formulaire court ou mail
               Trois champs, c'est suffisant pour démarrer.
             </p>
 
-            <form action={FORMSUBMIT_ENDPOINT} method="POST" class="mt-8 space-y-5">
+            <form data-formsubmit method="POST" class="mt-8 space-y-5">
               <input type="hidden" name="_subject" value="Message rapide - Epicentre" />
               <input type="hidden" name="_next" value={`${SITE_URL}/merci/`} />
               <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_captcha" value="false" />
               <input type="hidden" name="zone" value="Plaine de l'Ain" />
               <input type="hidden" name="canal" value="Contact rapide" />
               <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
@@ -111,7 +109,7 @@ const description = "Écrire à Epicentre Séminaires : formulaire court ou mail
 
               <div class="pt-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                 <p class="text-xs text-bone/45 leading-relaxed">
-                  Réponse par mail sous 24h ouvrées. Données utilisées uniquement pour la prise de contact.
+                  Réponse par mail. Données utilisées uniquement pour la prise de contact.
                 </p>
                 <button type="submit" class="contact-submit shrink-0">
                   Envoyer
