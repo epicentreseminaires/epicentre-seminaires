@@ -1,7 +1,7 @@
 ---
 import Base from '@/layouts/Base.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
-import CarnetIcon from '@/components/CarnetIcon.astro';
+import ContactBlock from '@/components/ContactBlock.astro';
 import { formatsOnFait, getFormatBySlug } from '@/data/formats';
 import { carnet } from '@/data/carnet';
 
@@ -19,232 +19,84 @@ const relatedCarnet = (f.relatedCarnet ?? [])
 
 const title = `${f.title} | Epicentre Séminaires`;
 const description = f.metaDescription;
+const row = 'container-wide pb-20 md:pb-28 grid md:grid-cols-12 gap-10';
+const h2 = 'md:col-span-4 text-2xl font-medium';
 ---
-<Base title={title} description={description} zone="plaine" theme="dark" image={f.cover} transparentTop={!!f.cover}>
-  {f.cover && (
-    <section class="relative overflow-hidden bg-ink text-bone min-h-[78vh] flex items-end pt-32 md:pt-40 pb-12 md:pb-16">
-      <div class="absolute inset-0 pointer-events-none cinema-grade" aria-hidden="true">
-        <img
-          src={f.cover}
-          alt=""
-          class="absolute inset-0 w-full h-full object-cover"
-          loading="eager"
-          fetchpriority="high"
-        />
-        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/50 z-[3]"></div>
-        <div class="absolute inset-0 bg-gradient-to-r from-black/55 via-black/10 to-transparent z-[3]"></div>
-      </div>
-
-      <div class="container-wide relative z-10 max-w-4xl">
-        <div class="mb-6">
-          <Breadcrumb
-            items={[
-              { name: 'Accueil', url: '/' },
-              { name: 'Productions', url: '/productions/' },
-              { name: f.shortLabel },
-            ]}
-            variant="dark"
-          />
-        </div>
-
-        <div class="flex items-center gap-3 mb-7">
-          <span class="block w-10 h-px bg-bone/55"></span>
-          <p class="text-[0.7rem] uppercase tracking-[0.22em] text-bone/70 font-medium">
-            Production · {f.shortLabel}
-          </p>
-        </div>
-
-        <h1 class="!text-bone font-display font-semibold leading-[0.98] tracking-[-0.04em]" style="font-size: clamp(2.25rem, 5vw, 4rem);">
-          {f.title}
-        </h1>
-
-        <p class="mt-7 text-lg md:text-xl leading-relaxed text-bone/85 max-w-2xl">{f.intro}</p>
-
-        <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
-          <a href="/construire-mon-projet/" class="btn bg-bone text-forest-deep hover:bg-bone-soft text-sm px-7 py-4 font-semibold shadow-xl shadow-forest-deep/30">
-            Construire mon projet
-            <span aria-hidden="true">→</span>
-          </a>
-          <a href="/contact/" data-mail class="text-bone/85 hover:text-bone text-sm font-semibold flex items-center gap-2 transition-colors">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
-            <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            <span>Nous écrire</span>
-          </a>
-        </div>
-      </div>
-    </section>
-  )}
-
-  {f.cover && f.definition && (
-    <section class="bg-bone-soft py-14 md:py-16 border-b border-ink/10">
-      <div class="container-wide max-w-4xl">
-        <span class="eyebrow text-ink/55 block mb-3">Le format</span>
-        <p class="body-md text-ink/75">{f.definition}</p>
-      </div>
-    </section>
-  )}
-
-  {!f.cover && (
-    <div class="container-wide pt-28 md:pt-32 pb-2">
-      <Breadcrumb
-        items={[
-          { name: 'Accueil', url: '/' },
-          { name: 'Productions', url: '/productions/' },
-          { name: f.shortLabel },
-        ]}
-        variant="light"
-      />
-    </div>
-  )}
-
-  {!f.cover && (
-    <section class="bg-bone pt-6 md:pt-8 pb-16 md:pb-20">
-      <div class="container-wide max-w-4xl">
-        <div class="flex items-center gap-4 mb-8">
-          <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-bone-soft text-accent">
-            <CarnetIcon name={f.iconKey} size={26} />
-          </span>
-          <p class="eyebrow">Production · {f.shortLabel}</p>
-        </div>
-
-        <h1 class="h1-hero">
-          {f.title}
-        </h1>
-
-        <p class="mt-8 lead max-w-2xl">{f.intro}</p>
-
-        {f.definition && (
-          <div class="mt-6 pt-6 border-t border-ink/10 max-w-2xl">
-            <span class="eyebrow text-ink/55 block mb-3">Le format</span>
-            <p class="body-md text-ink/65">{f.definition}</p>
-          </div>
-        )}
-
-        <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
-          <a href="/construire-mon-projet/" class="btn-accent text-sm px-7 py-4">
-            Construire mon projet
-            <span aria-hidden="true">→</span>
-          </a>
-          <a href="/contact/" data-mail class="text-ink/85 hover:text-ink text-sm font-semibold flex items-center gap-2 transition-colors">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-linecap="round" stroke-linejoin="round" />
-            <polyline points="22,6 12,13 2,6" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            <span>Nous écrire</span>
-          </a>
-        </div>
-      </div>
-    </section>
-  )}
-
-  <!-- MÉTHODE -->
-  {f.method && f.method.length > 0 && (
-    <section class="bg-bone py-20 md:py-28 border-t border-ink/10">
-      <div class="container-wide">
-        <div class="max-w-3xl mb-12 md:mb-16">
-          <p class="eyebrow">Notre méthode</p>
-          <h2 class="h2-section mt-6">
-            Comment on aborde <span class="text-gradient">ce format.</span>
-          </h2>
-        </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-ink/10">
-          {f.method.map((m, i) => (
-            <div class="bg-bone p-7 md:p-8">
-              <p class="text-accent font-display text-xl">{String(i + 1).padStart(2, '0')}</p>
-              <h3 class="text-lg mt-4 leading-tight font-semibold text-ink">{m.title}</h3>
-              <p class="mt-3 text-sm text-ink/65 leading-relaxed">{m.desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )}
-
-  <!-- DISPOSITIF TYPE -->
-  {f.dispositif && f.dispositif.length > 0 && (
-    <section class="bg-bone-soft py-20 md:py-28 border-t border-ink/10">
-      <div class="container-wide">
-        <div class="max-w-3xl mb-12 md:mb-16">
-          <p class="eyebrow">Dispositif type</p>
-          <h2 class="h2-section mt-6">
-            Ce qu'on déploie <span class="text-gradient">en production.</span>
-          </h2>
-        </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-ink/10">
-          {f.dispositif.map((d) => (
-            <div class="bg-bone-soft p-7 md:p-8">
-              <h3 class="text-base md:text-lg leading-snug font-semibold text-ink">{d.label}</h3>
-              <p class="mt-3 text-sm text-ink/65 leading-relaxed">{d.desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )}
-
-  <!-- BUDGET -->
-  {f.budgetRange && (
-    <section class="bg-forest-gradient text-bone py-24 md:py-28">
-      <div class="container-wide max-w-4xl">
-        <p class="eyebrow text-bone/55">Ordres de grandeur</p>
-        <p class="mt-6 text-lg md:text-xl leading-relaxed text-bone/85">
-          {f.budgetRange}
-        </p>
-        <p class="mt-6 text-sm text-bone/45 leading-relaxed">
-          Fourchettes indicatives en production technique. Le devis réel dépend du format, de la jauge, du lieu et du timing. Voir <a href="/journal/combien-coute-pleniere-entreprise/" class="text-bone underline underline-offset-4 hover:text-bone/70">notre article sur les coûts d'une plénière</a> pour le détail des variables.
-        </p>
-      </div>
-    </section>
-  )}
-
-  <!-- CARNET LIÉ -->
-  {relatedCarnet.length > 0 && (
-    <section class="bg-bone-soft py-20 md:py-24 border-t border-ink/10">
-      <div class="container-wide max-w-5xl">
-        <p class="eyebrow">Carnet d'adresses lié</p>
-        <h2 class="h2-section-sm mt-6">
-          Si vous gérez vous-même : <span class="text-gradient">les bons critères.</span>
-        </h2>
-        <p class="mt-6 text-base text-ink/65 leading-relaxed max-w-3xl">
-          Vous voulez gérer ce format en direct sans nous confier la production ? Voici les fiches du carnet d'adresses correspondant aux postes clés de ce format.
-        </p>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-ink/10 mt-10">
-          {relatedCarnet.map((r) => (
-            <a href={`/conseiller/${r.slug}/`} class="group bg-bone-soft hover:bg-bone p-6 md:p-7 flex flex-col gap-4 transition-colors">
-              <CarnetIcon name={r.iconKey} class="text-accent" size={28} />
-              <p class="text-base font-semibold text-ink leading-tight">{r.cardLabel}</p>
-              <span class="mt-auto text-xs text-accent font-medium flex items-center gap-1.5">
-                Lire les critères
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
-                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-            </a>
-          ))}
-        </div>
-      </div>
-    </section>
-  )}
-
-  <!-- CTA FINAL -->
-  <section class="bg-forest-gradient text-bone py-24 md:py-28">
-    <div class="container-wide text-center max-w-3xl mx-auto">
-      <p class="eyebrow text-bone/55">Production intégrale</p>
-      <h2 class="h2-section mt-6 text-bone">
-        Un projet de {f.shortLabel.toLowerCase()} ?<br /><span class="text-gradient-bone">Enclenchez l'étude technique.</span>
-      </h2>
-      <p class="mt-8 text-lg text-bone/70 leading-relaxed">
-        Nous modélisons votre dispositif avant toute production. Devis ligne à ligne, équipement nommé, équipe identifiée par rôle.
-      </p>
-      <div class="mt-10 flex flex-wrap justify-center gap-4">
-        <a href="/construire-mon-projet/" class="btn-bone">Enclencher l'étude technique</a>
-        <a href="/contact/" class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">Poser une question</a>
-      </div>
-    </div>
+<Base title={title} description={description} zone="plaine" theme="light" image={f.cover}>
+  <section class="container-wide pt-36 md:pt-44 pb-16 md:pb-24">
+    <Breadcrumb items={[{ name: 'Accueil', url: '/' }, { name: 'Productions', url: '/productions/' }, { name: f.shortLabel }]} />
+    <h1 class="h1-hero mt-8 max-w-4xl">{f.title}</h1>
+    <p class="mt-8 max-w-2xl text-lg text-ink/65 leading-relaxed">{f.intro}</p>
   </section>
+
+  {f.cover && (
+    <div class="container-wide pb-20 md:pb-28">
+      <img src={f.cover} alt="" class="w-full aspect-[16/9] md:aspect-[21/9] object-cover" loading="eager" fetchpriority="high" />
+    </div>
+  )}
+
+  {f.definition && (
+    <section class={row}>
+      <h2 class={h2}>Le format</h2>
+      <p class="md:col-span-8 max-w-2xl text-lg text-ink/65 leading-relaxed">{f.definition}</p>
+    </section>
+  )}
+
+  {f.method && f.method.length > 0 && (
+    <section class={row}>
+      <h2 class={h2}>Méthode</h2>
+      <ol class="md:col-span-8 border-t border-ink/10">
+        {f.method.map((m) => (
+          <li class="border-b border-ink/10 py-6 grid sm:grid-cols-3 gap-2">
+            <h3 class="text-lg font-medium">{m.title}</h3>
+            <p class="sm:col-span-2 text-ink/65 leading-relaxed">{m.desc}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
+
+  {f.dispositif && f.dispositif.length > 0 && (
+    <section class={row}>
+      <h2 class={h2}>Dispositif</h2>
+      <dl class="md:col-span-8 border-t border-ink/10">
+        {f.dispositif.map((d) => (
+          <div class="border-b border-ink/10 py-6 grid sm:grid-cols-3 gap-2">
+            <dt class="text-lg font-medium">{d.label}</dt>
+            <dd class="sm:col-span-2 text-ink/65 leading-relaxed">{d.desc}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  )}
+
+  {f.budgetRange && (
+    <section class={row}>
+      <h2 class={h2}>Budget</h2>
+      <div class="md:col-span-8 max-w-2xl">
+        <p class="text-lg text-ink/65 leading-relaxed">{f.budgetRange}</p>
+        <p class="mt-4 text-sm text-ink/45 leading-relaxed">
+          Ordres de grandeur en production technique. Le devis dépend du format, de la jauge, du lieu et du calendrier. <a href="/journal/combien-coute-pleniere-entreprise/" class="underline underline-offset-4">Le détail des postes</a>.
+        </p>
+      </div>
+    </section>
+  )}
+
+  {relatedCarnet.length > 0 && (
+    <section class={row}>
+      <h2 class={h2}>Carnet d'adresses</h2>
+      <ul class="md:col-span-8 border-t border-ink/10">
+        {relatedCarnet.map((r) => (
+          <li class="border-b border-ink/10">
+            <a href={`/conseiller/${r.slug}/`} class="flex justify-between items-baseline py-5 text-lg hover:text-ink/60 transition-colors">
+              {r.cardLabel}
+              <span aria-hidden="true" class="text-ink/30">→</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <ContactBlock />
 </Base>

@@ -1,81 +1,60 @@
 ---
-import Logo from './Logo.astro';
 import LegalModals from './LegalModals.astro';
+import { MAIL_FALLBACK_TEXT } from '@/config';
 
 const year = new Date().getFullYear();
+
+const cols = [
+  {
+    title: 'Productions',
+    links: [
+      { label: 'Plénière et congrès', href: '/productions/pleniere-entreprise/' },
+      { label: 'Gala', href: '/productions/gala-entreprise/' },
+      { label: 'Lancement', href: '/productions/lancement-produit/' },
+      { label: 'Inauguration', href: '/productions/inauguration-site/' },
+      { label: 'Réunion de direction', href: '/productions/reunion-strategique/' },
+    ],
+  },
+  {
+    title: 'Agence',
+    links: [
+      { label: "L'agence", href: '/agence/' },
+      { label: 'Méthode', href: '/process/' },
+      { label: "Carnet d'adresses", href: '/conseiller/' },
+      { label: 'Journal', href: '/journal/' },
+      { label: 'Lexique', href: '/lexique/' },
+    ],
+  },
+];
 ---
 
-<footer class="bg-forest-gradient text-bone/75 relative">
-  <!-- Filet de marque : signature visuelle gradient brand en haut du footer -->
-  <div class="absolute top-0 left-0 right-0 h-px bg-forest-gradient"></div>
-
-  <div class="container-wide py-16 grid md:grid-cols-12 gap-10">
-    <div class="md:col-span-3">
-      <Logo variant="light" height={64} />
-      <p class="mt-6 max-w-md text-sm leading-relaxed">
-        Ingénierie de production événementielle. Meximieux, Plaine de l'Ain. De 5 à 5 000 personnes.
+<footer class="bg-bone border-t border-ink/10 text-sm text-ink/60">
+  <div class="container-wide py-16 grid gap-10 md:grid-cols-12">
+    <div class="md:col-span-6">
+      <p class="text-ink font-medium">Epicentre Séminaires</p>
+      <p class="mt-2">Agence événementielle. Meximieux, Plaine de l'Ain.</p>
+      <p class="mt-6">
+        <a href="/contact/" data-mail class="text-ink underline underline-offset-4 decoration-ink/30 hover:decoration-ink" data-mail-text>{MAIL_FALLBACK_TEXT}</a>
       </p>
-      <a href="/construire-mon-projet/" class="mt-6 inline-flex items-center gap-2 text-bone hover:text-accent transition-colors text-sm font-medium">
-        Construire mon projet
-        <span aria-hidden="true">→</span>
-      </a>
     </div>
 
-    <div class="md:col-span-2">
-      <p class="eyebrow text-bone/50 mb-4">Productions</p>
-      <ul class="space-y-2 text-sm">
-        <li><a href="/productions/" class="hover:text-bone">Vue d'ensemble</a></li>
-        <li><a href="/productions/pleniere-entreprise/" class="hover:text-bone">Plénière & congrès</a></li>
-        <li><a href="/productions/gala-entreprise/" class="hover:text-bone">Gala</a></li>
-        <li><a href="/productions/lancement-produit/" class="hover:text-bone">Lancement</a></li>
-        <li><a href="/productions/inauguration-site/" class="hover:text-bone">Inauguration</a></li>
-        <li><a href="/productions/reunion-strategique/" class="hover:text-bone">Réunion de direction</a></li>
-        <li><a href="/conseiller/" class="hover:text-bone text-bone/55">+ ce qu'on ne produit pas</a></li>
-      </ul>
-    </div>
-
-    <div class="md:col-span-3">
-      <p class="eyebrow text-bone/50 mb-4">Carnet d'adresses</p>
-      <ul class="space-y-2 text-sm">
-        <li><a href="/conseiller/" class="hover:text-bone">Vue d'ensemble</a></li>
-        <li><a href="/conseiller/lieu/" class="hover:text-bone">Lieu</a></li>
-        <li><a href="/conseiller/traiteur/" class="hover:text-bone">Traiteur</a></li>
-        <li><a href="/conseiller/son-lumiere/" class="hover:text-bone">Son & lumière</a></li>
-        <li><a href="/conseiller/scene/" class="hover:text-bone">Scène & structure</a></li>
-        <li><a href="/conseiller/captation/" class="hover:text-bone">Captation vidéo</a></li>
-        <li><a href="/conseiller/securite/" class="hover:text-bone">Sécurité ERP</a></li>
-      </ul>
-    </div>
-
-    <div class="md:col-span-2">
-      <p class="eyebrow text-bone/50 mb-4">L'agence</p>
-      <ul class="space-y-2 text-sm">
-        <li><a href="/agence/" class="hover:text-bone">L'agence</a></li>
-        <li><a href="/process/" class="hover:text-bone">Méthode et périmètre</a></li>
-        <li><a href="/realisations/" class="hover:text-bone">Réalisations</a></li>
-        <li><a href="/contact/" class="hover:text-bone">Contact</a></li>
-      </ul>
-    </div>
-
-    <div class="md:col-span-2">
-      <p class="eyebrow text-bone/50 mb-4">Ressources</p>
-      <ul class="space-y-2 text-sm">
-        <li><a href="/lexique/" class="hover:text-bone">Lexique FR / EN</a></li>
-        <li><a href="/journal/" class="hover:text-bone">Le journal</a></li>
-        <li><a href="/journal/combien-coute-pleniere-entreprise/" class="hover:text-bone">Combien coûte une plénière</a></li>
-        <li><a href="/journal/scenographie-3d-evenement-entreprise/" class="hover:text-bone">Scénographie 3D</a></li>
-      </ul>
-    </div>
+    {cols.map((col) => (
+      <div class="md:col-span-3">
+        <p class="text-ink mb-4">{col.title}</p>
+        <ul class="space-y-2">
+          {col.links.map((l) => (
+            <li><a href={l.href} class="hover:text-ink transition-colors">{l.label}</a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
   </div>
 
-  <div class="border-t border-bone/10">
-    <div class="container-wide py-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-bone/40">
-      <p>© {year} Epicentre Séminaires · Tous droits réservés</p>
-      <div class="flex gap-6">
-        <button type="button" data-open-dialog="dialog-legal" class="hover:text-bone underline-offset-2 hover:underline">Mentions légales</button>
-        <button type="button" data-open-dialog="dialog-privacy" class="hover:text-bone underline-offset-2 hover:underline">Confidentialité</button>
-        <a href="/contact/" class="hover:text-bone">Contact</a>
-      </div>
+  <div class="container-wide py-6 border-t border-ink/10 flex flex-col md:flex-row justify-between gap-3 text-xs text-ink/45">
+    <p>© {year} Epicentre Séminaires</p>
+    <div class="flex gap-6">
+      <button type="button" data-open-dialog="dialog-legal" class="hover:text-ink">Mentions légales</button>
+      <button type="button" data-open-dialog="dialog-privacy" class="hover:text-ink">Confidentialité</button>
     </div>
   </div>
 </footer>

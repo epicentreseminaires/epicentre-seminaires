@@ -7,76 +7,76 @@ tags: ["sécurité", "ERP", "CTS", "réglementation"]
 readingTime: "7 min"
 ---
 
-La **sécurité réglementaire** d'un événement d'entreprise est l'un des sujets les moins discutés en phase commerciale, alors qu'il porte une part majeure du risque opérationnel. Un événement mal cadré côté ERP ou CTS, c'est une fermeture administrative possible, une assurance qui ne suit pas, et la responsabilité du dirigeant ou du DRH engagée.
+La **sécurité réglementaire** d'un événement d'entreprise est rarement abordée en phase commerciale. Elle porte pourtant une grande part du risque opérationnel. Un événement mal cadré côté ERP ou CTS expose à une fermeture administrative, à un refus de l'assurance et à la responsabilité du dirigeant ou du DRH.
 
-Cet article résume le cadre, les bons réflexes, et les questions à poser à toute agence avant de signer.
+Voici le cadre, les bons réflexes et les questions à poser à une agence avant de signer.
 
 ## ERP, CTS : de quoi parle-t-on
 
 Deux cadres réglementaires français encadrent la sécurité d'un événement recevant du public :
 
-- **ERP** (Établissement Recevant du Public) : tout lieu fixe ouvert au public est classé selon sa nature et sa capacité. Un auditorium, une salle polyvalente, un hall industriel ouvert exceptionnellement à des invités : tout cela tombe dans le cadre ERP. La nature du classement détermine les obligations (sécurité incendie, accessibilité PMR, capacité maximale, sorties, signalisation).
+- **ERP** (Établissement Recevant du Public) : tout lieu fixe ouvert au public est classé selon sa nature et sa capacité. Un auditorium, une salle polyvalente, un hall industriel ouvert exceptionnellement à des invités relèvent du cadre ERP. Le classement détermine les obligations (sécurité incendie, accessibilité PMR, capacité maximale, sorties, signalisation).
 
-- **CTS** (Chapiteaux, Tentes et Structures) : tout dispositif scénique temporaire monté pour un événement, dès lors qu'il accueille du public, doit respecter le cadre CTS. Cela inclut les chapiteaux de réception, les structures scéniques aluminium, les gradins démontables, les tentes à usage commercial.
+- **CTS** (Chapiteaux, Tentes et Structures) : tout dispositif temporaire monté pour un événement et accueillant du public doit respecter le cadre CTS. Cela inclut les chapiteaux de réception, les structures scéniques aluminium, les gradins démontables, les tentes à usage commercial.
 
-Pour un événement d'entreprise complexe, ces deux cadres se combinent : on pose des structures CTS dans un site ERP, ou on transforme exceptionnellement un site en ERP par classement temporaire.
+Sur un événement complexe, les deux cadres se combinent : des structures CTS dans un site ERP, ou un site classé temporairement en ERP.
 
 ## Les obligations qui pèsent sur l'organisateur
 
 Pour un événement à enjeu, l'organisateur (le client ou son agence) doit :
 
-1. **Vérifier le classement ERP** du lieu et la capacité maximale autorisée. Recevoir 800 personnes dans une salle classée pour 500 est interdit, peu importe le contexte.
+1. **Vérifier le classement ERP** du lieu et sa capacité maximale autorisée. Recevoir 800 personnes dans une salle classée pour 500 est interdit, quel que soit le contexte.
 
-2. **Faire monter les structures CTS par des prestataires habilités** avec PV de conformité. Aucun chapiteau ou structure scénique ne se monte au feeling.
+2. **Faire monter les structures CTS par des prestataires habilités**, avec PV de conformité.
 
-3. **Établir un plan de prévention** quand l'événement implique plusieurs entreprises sur site (PPSPS pour les sites BTP/industriels). Document écrit, signé, à présenter en cas de contrôle.
+3. **Établir un plan de prévention** quand plusieurs entreprises interviennent sur site (PPSPS pour les sites BTP ou industriels). Document écrit et signé, à présenter en cas de contrôle.
 
-4. **Garantir l'accessibilité PMR** pour les invités à mobilité réduite : entrée, sanitaires, places en salle, signalétique.
+4. **Garantir l'accessibilité PMR** : entrée, sanitaires, places en salle, signalétique.
 
-5. **Désigner un commissaire de sécurité** pour les jauges qui le justifient (au-delà d'un seuil défini par le classement ERP).
+5. **Désigner un chargé de sécurité** pour les jauges qui le justifient (au-delà d'un seuil défini par le classement ERP).
 
 6. **Tenir un registre** des intervenants techniques (sociétés, qualifications, dates de présence).
 
 ## Les pièges typiques
 
-Trois situations classiques où la sécurité réglementaire dérape :
+Trois situations où la sécurité réglementaire dérape :
 
 ### Le site industriel transformé en lieu de réception
 
-Vous voulez accueillir 600 personnes dans votre hall de production pour une inauguration. Le hall n'est pas classé ERP. Pour un événement ponctuel, c'est possible mais cela demande **une demande d'autorisation de transformation temporaire**, un plan de prévention, et des aménagements (issues, signalisation, électrique sécurisé).
+Vous voulez accueillir 600 personnes dans votre hall de production pour une inauguration. Le hall n'est pas classé ERP. Pour un événement ponctuel, c'est possible, mais il faut **une demande d'autorisation de transformation temporaire**, un plan de prévention et des aménagements (issues, signalisation, électricité sécurisée).
 
-Si rien n'est fait, vous opérez en zone grise. En cas d'incident, vous êtes seul.
+Sans ces démarches, l'événement se tient hors cadre, et la responsabilité en cas d'incident repose sur l'organisateur.
 
-### Le chapiteau monté à l'arrache
+### Le chapiteau monté sans PV
 
-Une plénière sous chapiteau de 300 personnes, montée la veille par un prestataire qui ne fournit pas de PV CTS. C'est un classique. Le PV est non négociable : il doit être remis le jour du montage, contresigné, archivé.
+Une plénière de 300 personnes sous un chapiteau monté la veille par un prestataire qui ne fournit pas de PV CTS. Le PV n'est pas négociable : il est remis le jour du montage, contresigné, archivé.
 
-Sans PV, vous accueillez du public dans une structure non garantie. Votre assurance se retire en silence.
+Sans PV, vous accueillez du public dans une structure non validée, et votre assurance peut refuser de couvrir un sinistre.
 
 ### L'agence "tout-en-un" qui sous-traite la sécurité
 
-Une agence promet de tout gérer, sécurité comprise. Vous ne voyez jamais le PPSPS, le plan d'évacuation, le commissaire de sécurité. Six mois après l'événement, vous cherchez un document : il n'existe pas.
+L'agence annonce tout gérer, sécurité comprise. Vous ne voyez jamais le PPSPS, le plan d'évacuation ni le chargé de sécurité. Six mois plus tard, vous cherchez un document qui n'existe pas.
 
-Une agence sérieuse vous remet ces documents avant l'événement, pas après. Et vous les archivez, vous-même.
+Ces documents doivent vous être remis avant l'événement. Archivez-les vous-même.
 
 ## Les questions précises à poser
 
-Avant de signer une production événementielle à enjeu, demandez :
+Avant de signer une production à enjeu, demandez :
 
-1. **Quel est le classement ERP** du lieu retenu ? Combien de personnes la salle peut-elle accueillir au maximum, dans cette configuration ?
+1. **Quel est le classement ERP** du lieu retenu ? Quelle capacité maximale dans cette configuration ?
 2. **Les structures CTS** seront-elles montées par un prestataire habilité ? Recevrai-je les PV de conformité ?
 3. **Y a-t-il un plan de prévention** écrit pour cet événement ? Qui le rédige, qui le signe ?
 4. **L'accessibilité PMR** est-elle prévue dès la conception ?
-5. **Y a-t-il un commissaire de sécurité** mobilisé ? Est-il inclus dans le devis ?
-6. **Quelle est l'assurance** RC organisateur souscrite pour cet événement ?
+5. **Y a-t-il un chargé de sécurité** mobilisé ? Est-il inclus dans le devis ?
+6. **Quelle assurance** RC organisateur est souscrite pour cet événement ?
 
-Une agence qui répond clairement aux six points est probablement sérieuse. Une agence qui louvoie ou se réfugie dans le "on s'occupe de tout" expose son client.
+Une agence doit pouvoir répondre précisément aux six points.
 
 ## Pourquoi ce sujet pèse plus pour les sites industriels
 
-Dans la Plaine de l'Ain, beaucoup d'événements d'entreprise se déroulent sur des sites industriels (PIPA, plateformes énergétiques, halles de production). Ces sites ne sont pas conçus pour recevoir du public : alimentation électrique non publique, accès non sécurisés pour visiteurs, voirie de service plutôt qu'allées d'invités.
+Dans la Plaine de l'Ain, beaucoup d'événements d'entreprise se déroulent sur des sites industriels (PIPA, plateformes énergétiques, halles de production). Ces sites ne sont pas conçus pour recevoir du public : alimentation électrique non prévue pour l'événementiel, accès non sécurisés pour les visiteurs, voirie de service plutôt qu'allées d'invités.
 
-Y monter un événement de qualité demande un travail de cadrage en amont : autorisation interne, plan de prévention écrit, balisage temporaire, accueil sécurité des intermittents, alimentation électrique dédiée. C'est précisément ce que la culture des grandes scènes du sport et du spectacle apporte au monde industriel : une discipline réglementaire forte, transposable au cadre corporate.
+Y organiser un événement demande un cadrage en amont : autorisation interne, plan de prévention écrit, balisage temporaire, accueil sécurité des intermittents, alimentation électrique dédiée. C'est la discipline réglementaire des grandes salles de sport et de spectacle, appliquée au cadre de l'entreprise.
 
 ---
 

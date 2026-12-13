@@ -20,82 +20,70 @@ nearbyArticles:
   - securite-erp-cts-evenement-entreprise
 faq:
   - q: "Vous êtes une agence implantée à Lagnieu ?"
-    a: "Notre ancrage est la Plaine de l'Ain. Nous sommes basés dans le bassin et nous intervenons régulièrement à Lagnieu, à 15 minutes du PIPA, à 20 minutes d'Ambérieu. Nous connaissons les acteurs industriels locaux (verre, sous-traitance technique) et les contraintes de production sur site."
+    a: "Nous sommes basés dans la Plaine de l'Ain. Lagnieu est à 15 minutes du PIPA et à 20 minutes d'Ambérieu. Nous connaissons son tissu industriel (verre, sous-traitance technique) et les contraintes de production sur site."
   - q: "Mon entreprise est à Lagnieu mais je veux organiser à Lyon. Vous gérez ?"
-    a: "Oui. On vous accompagne là où votre projet a le plus de sens. Idéalement, nous poussons à produire localement (la Plaine a les moyens et les salles pour faire de très belles choses), mais si Lyon ou un autre lieu fait sens pour votre format, on suit votre logique."
+    a: "Oui. Nous vous accompagnons là où votre projet a le plus de sens. La Plaine a les salles et les moyens pour bien faire : nous vous le proposerons. Si Lyon ou un autre lieu convient mieux à votre format, nous suivons."
   - q: "Vous gérez les productions sur site industriel ?"
-    a: "Oui, c'est l'une de nos spécialités. PPSPS, plans de prévention, EPI, alimentation électrique tri-phasée, coordination avec la production en activité, montage de nuit. Notre culture technique vient des grandes scènes du sport et du spectacle, où ces contraintes sont équivalentes."
+    a: "Oui : PPSPS, plans de prévention, EPI, alimentation triphasée, coordination avec la production en activité, montage de nuit. Ces contraintes sont proches de celles d'un grand spectacle, et nous les traitons avec la même méthode."
   - q: "Quels lieux pouvez-vous me conseiller à Lagnieu ?"
-    a: "Selon votre format : votre site industriel directement (atrium, hall, parking aménagé), les hôtels-séminaire Lagnieu/Ambérieu pour les conventions à la journée, des salles polyvalentes municipales pour les grandes jauges, ou des lieux de prestige du Bugey (Cité médiévale de Pérouges, domaines viticoles) à 25-30 minutes pour des galas. Le sourcing est l'un de nos services, gratuit en amont du cadrage."
+    a: "Selon votre format : votre site directement (atrium, hall, parking aménagé), les hôtels-séminaire de Lagnieu et d'Ambérieu pour une convention à la journée, les salles polyvalentes municipales pour les grandes jauges, ou un lieu de prestige (Cité médiévale de Pérouges, domaines viticoles du Bugey) à 25-30 minutes pour un gala. Le conseil de lieu est gratuit en amont du cadrage."
   - q: "À partir de combien de personnes vous intervenez ?"
-    a: "À partir de 80 à 100 personnes. En dessous, le dispositif technique qu'on met en œuvre n'est pas dimensionné à votre besoin. On peut alors vous orienter vers d'autres prestataires locaux mieux calibrés."
+    a: "À partir de 80 à 100 personnes. En dessous, notre dispositif technique n'est pas dimensionné pour votre besoin, et nous vous orientons vers des prestataires locaux mieux adaptés."
   - q: "Vous proposez la captation vidéo seule, sans la production complète ?"
-    a: "Oui, prestation autonome possible. Captation multicam (2 à 6 caméras), régie, streaming live, livrables post-événement. Utile pour des AG, des conférences internes, ou des archives corporate sur des inaugurations."
+    a: "Oui. Captation multicam (2 à 6 caméras), régie, diffusion en direct, montage après l'événement. Utile pour une AG, une conférence interne ou l'archive d'une inauguration."
   - q: "Vous conseillez pour un repas d'affaires ou déjeuner de direction à Lagnieu ?"
-    a: "Oui, dans notre périmètre de conseil. Sélection du lieu selon le registre (traiteur industriel, restaurant privé, salle hôtelière), coordination de la mise en ambiance sobre, intégration dans un programme de journée. Si la réception inclut une prise de parole, une remise de prix ou un lancement, on bascule sur une production complète. Le conseil lieu est gratuit en amont du cadrage."
+    a: "Oui, dans le cadre du conseil. Nous choisissons le lieu selon le registre (traiteur, restaurant privatisé, salle d'hôtel), coordonnons une mise en ambiance sobre et l'intégrons au programme de la journée. Si la réception comprend une prise de parole, une remise de prix ou un lancement, elle devient une production complète. Le conseil de lieu est gratuit en amont du cadrage."
 ---
 
-Vous êtes une entreprise basée à **Lagnieu** : industrie du verre, sous-traitance technique, transformation, services. Vous préparez un événement (**inauguration de site, plénière, convention, AG**) et vous cherchez une **agence événementielle** capable de le prendre en charge sérieusement, avec une vraie connaissance du tissu industriel local.
+Vous êtes une entreprise de **Lagnieu** : industrie du verre, sous-traitance technique, transformation, services. Vous préparez une inauguration de site, une plénière, une convention ou une AG, et vous cherchez une **agence événementielle** qui connaît le tissu industriel local.
 
-C'est notre métier, et notre ancrage est la Plaine de l'Ain.
-
-Epicentre est une agence de production événementielle locale. Nous accompagnons les entreprises de Lagnieu et du bassin industriel pour la conception et la production de leurs événements. Sur votre site, dans la Plaine, à Lyon si nécessaire. Notre culture technique vient des grandes scènes du sport et du spectacle français.
+Nous concevons et produisons vos événements sur votre site, dans la Plaine, ou à Lyon si nécessaire.
 
 ## Trois façons de travailler avec nous
 
-Vous nous écrivez pour l'une de ces trois raisons, parfois les trois.
-
 ### 1. Renseignement
-Vous voulez parler de votre projet à quelqu'un qui connaît le sujet. Quel format pour quelle ambition ? Quel budget réaliste ? Quels prestataires fiables sur le bassin ? Quels lieux disponibles ? On répond, sans engagement.
+Un avis sur un format, un budget, un prestataire du bassin ou une date. Nous répondons, sans engagement.
 
-### 2. Organisation
-Vous nous confiez la production complète : scénographie, scène, son, lumière, vidéo, captation, régie, coordination des prestataires. On pilote tout, vous gérez votre métier.
+### 2. Conseil de lieu
+Votre site industriel, un hôtel-séminaire proche, une salle polyvalente, un lieu de prestige pour un gala : nous vous orientons selon votre format, votre budget et votre image. Ce conseil est gratuit en amont du cadrage.
 
-### 3. Conseil de lieu
-Vous avez besoin d'aide pour identifier le bon lieu : votre site industriel, un hôtel-séminaire à proximité, une salle polyvalente, un lieu de prestige pour un gala. On vous oriente selon votre format, votre budget et votre image. Sourcing gratuit en amont du cadrage.
+### 3. Organisation
+Vous nous confiez la production complète : scénographie, scène, son, lumière, vidéo, captation, régie et coordination des prestataires.
 
-## Spécialiste des productions sur site industriel
+## Productions sur site industriel
 
-Lagnieu est une terre d'**événements sur site industriel** : ateliers, halls de production, parkings aménagés. Ce format a des contraintes que peu d'agences savent gérer :
+Lagnieu se prête aux **événements sur site industriel** : ateliers, halls de production, parkings aménagés. Ce format impose des contraintes précises :
 
-- **Sécurité réglementaire** : PPSPS, plans de prévention, EPI, formation accueil pour intermittents.
-- **Logistique lourde** : alimentation électrique tri-phasée renforcée, accès poids lourds, parkings de manutention, coordination avec la production en activité.
-- **Planification serrée** : un site industriel ne s'arrête pas. Le montage et le démontage se font de nuit ou le week-end.
-- **Coordination HSE** : interface avec votre service Hygiène-Sécurité-Environnement en amont pour valider les implantations.
+- Sécurité réglementaire : PPSPS, plans de prévention, EPI, accueil sécurité des techniciens.
+- Logistique lourde : alimentation triphasée renforcée, accès poids lourds, aires de manutention, coexistence avec la production en activité.
+- Planning serré : un site industriel ne s'arrête pas. Montage et démontage se font de nuit ou le week-end.
+- Coordination HSE : validation des implantations en amont avec votre service Hygiène-Sécurité-Environnement.
 
-Notre culture technique vient des grandes scènes du spectacle live, où ces enjeux sont équivalents (gestion des flux, sécurité, fluides, plan d'évacuation). Le savoir-faire est directement transposable au cadre industriel de Verallia, des fonderies du bassin ou de toute autre activité productive.
+Ces enjeux sont proches de ceux d'un grand spectacle : flux, sécurité, fluides, plan d'évacuation. La méthode s'applique aux verreries et aux fonderies du bassin comme à toute autre activité productive.
 
-## Pourquoi (souvent) garder votre événement dans la Plaine
+## Pourquoi garder votre événement dans la Plaine
 
-Vous pourriez partir à Lyon. Honnêtement, ce n'est pas toujours pertinent :
+- **Vos équipes sont sur place** : pas de transport lourd ni d'hôtellerie à gérer.
+- **Votre territoire raconte votre histoire** : un événement sur votre site, ou tout près, reste ancré dans votre activité.
+- **Les coûts sont mieux maîtrisés** et les prestataires proches : traiteurs, transporteurs, techniciens, sécurité.
 
-- **Vos équipes sont sur le bassin.** Pas de transport lourd, pas d'hôtellerie compliquée.
-- **Votre événement raconte mieux votre histoire** quand il a lieu sur votre territoire (industriel, ancré, authentique).
-- **Les coûts sont mieux maîtrisés** localement.
-- **Notre réseau est local** : traiteurs, transporteurs, intermittents, sécurité. Vous bénéficiez d'un sourcing fiable et rapide.
-
-C'est pour ça qu'on pousse souvent à produire à Lagnieu ou dans le bassin proche. Pas par dogmatisme : parce qu'on sait faire de très belles choses ici, sans Lyon.
-
-## Mais on suit aussi vos déplacements
-
-Si Lyon, Genève, ou ailleurs fait sens pour votre format : on prend en charge. Notre métier est l'**agence**, pas le **lieu**.
+Si Lyon, Genève ou un autre lieu convient mieux à votre format, nous produisons là-bas. Notre métier est l'agence, pas le lieu.
 
 ## Ce que nous produisons pour les entreprises de Lagnieu
 
-- **Inaugurations de site industriel** : discours officiels, scénographie, presse régionale, captation, cocktail. Pour ouverture de bâtiment, livraison de ligne de production, mise en service.
-- **Plénières et conventions commerciales** internes, avec scénographie complète, jusqu'à 1 500 personnes selon le lieu choisi.
-- **Lancements de produits ou de gammes industrielles**.
-- **Galas internes**, soirées d'entreprise, remises de prix.
-- **Assemblées générales** d'actionnaires ou de coopératives, avec retransmission live et vote électronique.
-- **Captations vidéo** multicam avec streaming live et livrables post-événement.
+- Inaugurations de site industriel : ouverture de bâtiment, nouvelle ligne de production, mise en service. Discours officiels, scénographie, presse régionale, captation, cocktail.
+- Plénières et conventions commerciales internes, jusqu'à 1 500 personnes selon le lieu.
+- Lancements de produits ou de gammes industrielles.
+- Galas internes, soirées d'entreprise, remises de prix.
+- Assemblées générales d'actionnaires ou de coopératives, avec retransmission et vote électronique.
+- Captations vidéo multicam, diffusées en direct ou montées après l'événement.
 
 ## Notre méthode
 
-- **Direct** : vous parlez au pilote de production, sans intermédiaire commercial.
+- **Direct** : vous parlez à la personne qui pilote la production.
 - **Précis** : devis ligne à ligne, équipement nommé, équipe identifiée, rétroplanning détaillé.
-- **Local** : nous connaissons les acteurs du secteur (traiteurs, sécurité, intermittents, transporteurs).
-- **Exigeant** : la qualité technique des productions de spectacle, transposée à votre événement industriel.
+- **Local** : nous connaissons les traiteurs, la sécurité, les techniciens et les transporteurs du secteur.
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise de Lagnieu et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement.
+Vous préparez un événement à Lagnieu ? [Décrivez-nous votre projet](/contact/).

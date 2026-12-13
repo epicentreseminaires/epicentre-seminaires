@@ -19,61 +19,61 @@ nearbyArticles:
   - comment-choisir-agence-evenementielle-seminaire
 faq:
   - q: "Vous intervenez à Bellegarde-sur-Valserine depuis la Plaine de l'Ain ?"
-    a: "Oui. Bellegarde est à environ 90 km de notre base, par l'A40 ou la N84. Nous intervenons dans ce secteur pour des productions à fort enjeu : AG d'actionnaires, conventions de direction, inaugurations de site. Les frais de déplacement sont inclus dans le devis de façon transparente."
+    a: "Oui. Bellegarde est à environ 90 km de notre base, par l'A40 ou la N84. Nous y intervenons pour des AG d'actionnaires, des conventions de direction ou des inaugurations de site. Les frais de déplacement figurent dans le devis."
   - q: "Mon entreprise a des actionnaires ou des équipes en Suisse. Vous gérez ça ?"
-    a: "Oui. Nous avons l'habitude des événements avec une dimension transfrontalière : retransmission live vers des sites suisses, accueil bilingue, coordination logistique pour des invités venant de Genève, Lausanne ou Zurich. La question de la langue et de la logistique transfrontalière ne nous arrête pas."
+    a: "Oui : retransmission en direct vers des sites suisses, accueil bilingue, logistique pour des invités venant de Genève, Lausanne ou Zurich."
   - q: "Quels lieux pouvez-vous conseiller dans le secteur de Bellegarde ?"
-    a: "Plusieurs options : espaces privatisables à Bellegarde même, lieux de caractère dans la Valserine ou le Valromey, accès rapide à Divonne-les-Bains (40 min) pour des galas ou des événements avec hébergement, Genève à 50 min pour des formats internationaux. Nous connaissons l'offre du secteur et nous vous orientons selon votre format."
+    a: "Espaces privatisables à Bellegarde, lieux de caractère dans la Valserine ou le Valromey, Divonne-les-Bains à 40 minutes pour un gala ou un événement avec hébergement, Genève à 50 minutes pour un format international. Nous vous orientons selon votre format."
   - q: "Bellegarde-sur-Valserine est-elle accessible en train ?"
-    a: "Oui. Bellegarde est desservie par des trains TGV et Intercités depuis Paris et Lyon. Pour des événements avec invités venus de loin, c'est un argument fort : pas besoin de voiture depuis la gare, et les temps de trajet depuis Paris ou Lyon sont compétitifs. Nous pouvons coordonner les transferts gare depuis Bellegarde."
+    a: "Oui. Bellegarde est desservie par des TGV et des Intercités depuis Paris et Lyon. Vos invités venus de loin n'ont pas besoin de voiture : nous pouvons organiser les transferts depuis la gare."
   - q: "Vous gérez aussi les événements avec une composante internationale (entreprises franco-suisses) ?"
-    a: "Oui. Entreprises implantées des deux côtés de la frontière, conventions avec des filiales suisses, AG d'actionnaires avec participation genevoise : nous avons produit ce type d'événements. La logistique transfrontalière (matériel, prestataires, hébergement) fait partie de notre périmètre."
+    a: "Oui : entreprises implantées des deux côtés de la frontière, conventions avec des filiales suisses, AG avec des actionnaires genevois. La logistique transfrontalière (matériel, prestataires, hébergement) fait partie de notre périmètre."
   - q: "À partir de combien de personnes intervenez-vous ?"
-    a: "Nous produisons à partir d'environ 80 à 100 participants, là où l'infrastructure technique (scène, son, lumière, captation) est pertinente. Pour des formats plus petits (réunion de direction, cocktail de 30 personnes), nous pouvons vous orienter vers des prestataires locaux mieux dimensionnés."
+    a: "À partir d'environ 80 à 100 participants, là où l'infrastructure technique (scène, son, lumière, captation) se justifie. Pour un format plus petit (réunion de direction, cocktail de 30 personnes), nous vous orientons vers des prestataires locaux mieux dimensionnés."
 ---
 
-Vous êtes une entreprise basée à **Bellegarde-sur-Valserine** ou dans le secteur **Valserine, Valromey, haute vallée du Rhône** : industrie, chimie, services, entreprise à dimension transfrontalière avec des liens avec l'économie genevoise. Vous préparez une **convention de direction**, un **gala annuel**, une **assemblée générale** ou une **inauguration**, et vous cherchez une agence capable de le produire au niveau de ce que vous feriez à Genève ou à Paris, mais ancrée localement dans l'Ain.
+Vous êtes une entreprise de **Bellegarde-sur-Valserine** ou du secteur Valserine, Valromey, haute vallée du Rhône : industrie, chimie, services, souvent avec des liens dans l'économie genevoise. Vous préparez une convention de direction, un gala annuel, une **assemblée générale** ou une inauguration, et vous cherchez une agence ancrée dans l'Ain, capable de produire au niveau de Genève ou de Paris.
 
-Epicentre est une agence de production événementielle ancrée dans la **Plaine de l'Ain**. Nous intervenons dans tout le département et jusqu'à la frontière suisse pour des productions à forte exigence technique.
+Nous sommes une agence de production événementielle basée dans la **Plaine de l'Ain**. Nous intervenons dans tout le département, jusqu'à la frontière suisse.
 
 ## Trois façons de travailler avec nous
 
 ### 1. Renseignement
-Vous avez un projet et vous voulez en parler à quelqu'un qui connaît le sujet. Format adapté, budget réaliste, lieux disponibles dans le secteur, spécificités transfrontalières. On répond, on cadre. **Premier échange sans engagement.**
+Un avis sur un format, un budget, un lieu du secteur ou une contrainte transfrontalière. Nous répondons, sans engagement.
 
-### 2. Production complète
-Vous nous confiez la production de A à Z. Scénographie, scène, son, lumière, vidéo, captation, régie, coordination des prestataires, logistique transfrontalière si nécessaire. Un seul interlocuteur du brief au bilan.
+### 2. Conseil de lieu
+À Bellegarde, dans le Valromey, à Divonne, à Genève, ou dans la Plaine de l'Ain si sa position centrale le justifie : nous vous orientons. Ce conseil est gratuit en amont de toute décision.
 
-### 3. Conseil de lieu
-Vous cherchez le bon endroit : à Bellegarde, dans le Valromey, à Divonne, à Genève, ou dans la Plaine de l'Ain si la centralité géographique le justifie. Sourcing de lieu gratuit en amont de toute décision.
+### 3. Production complète
+Vous nous confiez la production de A à Z : scénographie, scène, son, lumière, vidéo, captation, régie, coordination des prestataires, logistique transfrontalière si nécessaire. Un seul interlocuteur, de la conception au bilan.
 
 ## Bellegarde : entre Ain et corridor genevois
 
-Bellegarde-sur-Valserine occupe une position géographique unique dans l'Ain : **porte entre la France et la Suisse romande**, sur l'axe qui relie Lyon à Genève. Beaucoup des entreprises de ce secteur ont une dimension transfrontalière, avec des équipes, des actionnaires ou des clients de part et d'autre de la frontière.
+Bellegarde-sur-Valserine est une porte entre la France et la Suisse romande, sur l'axe Lyon-Genève. Beaucoup d'entreprises du secteur ont des équipes, des actionnaires ou des clients des deux côtés de la frontière.
 
-Pour un événement d'entreprise, ce positionnement crée des enjeux spécifiques :
+Pour un événement, cela compte :
 
-- **Accès depuis Genève** : 50 km, 45 à 55 min par l'A40. Vos invités suisses ou internationaux arrivent facilement.
-- **Accès depuis Paris** : Bellegarde est desservie par des trains grandes lignes. Un événement à Bellegarde peut rassembler des dirigeants de tout le territoire français sans les obliger à aller à Lyon.
-- **Fuseau horaire et bilingue** : si votre événement implique des interlocuteurs en Suisse romande ou francophone, la logistique est simple et la langue n'est pas un obstacle.
-- **Lieux de prestige accessibles** : Divonne-les-Bains à 40 min (casinos, hôtels de prestige, golf), Genève à 50 min pour des formats internationaux, Annecy à 45 min pour des événements avec un cadre exceptionnel.
+- Genève est à 50 km, 45 à 55 minutes par l'A40.
+- Bellegarde est desservie par des trains grandes lignes : vos dirigeants venus de toute la France arrivent sans passer par Lyon.
+- Avec des interlocuteurs de Suisse romande, la langue n'est pas un obstacle.
+- Lieux de prestige proches : Divonne-les-Bains à 40 minutes (casino, hôtels, golf), Genève à 50 minutes, Annecy à 45 minutes.
 
 ## Ce que nous produisons pour les entreprises de Bellegarde
 
-- **Conventions de direction** : plénière stratégique, présentation de résultats, réunion de comité de direction élargi.
-- **Assemblées générales** : retransmission live pour actionnaires distants (suisses ou ailleurs), vote électronique, captation multicam.
-- **Galas et dîners annuels** : remises de prix, anniversaires d'entreprise, soirées de clôture.
-- **Inaugurations** : sites industriels, nouveaux bâtiments, mises en service.
-- **Captations vidéo** : pour diffuser le contenu de votre événement à vos équipes ou partenaires distants, ou pour archiver un moment corporate important.
+- Conventions de direction : plénière stratégique, présentation de résultats, comité de direction élargi.
+- Assemblées générales : retransmission pour les actionnaires distants, vote électronique, captation multicam.
+- Galas et dîners annuels : remises de prix, anniversaires d'entreprise, soirées de clôture.
+- Inaugurations : sites industriels, nouveaux bâtiments, mises en service.
+- Captations vidéo pour vos équipes et partenaires distants, ou pour vos archives.
 
-Nous **ne produisons pas** : team building gadget, salons, animations ludiques. Notre périmètre est la production technique exigeante.
+Nous ne produisons ni team building, ni salons, ni animations ludiques.
 
 ## Agence de la région, pas de Paris
 
-Pour les entreprises de Bellegarde, le réflexe est souvent de faire appel à une agence genevoise ou parisienne, par manque de connaissance de l'offre locale. Les conséquences : coûts de déplacement élevés, méconnaissance du terrain, prestataires sous-traitants sans ancrage dans l'Ain.
+Les entreprises de Bellegarde font souvent appel à une agence genevoise ou parisienne, faute de connaître l'offre locale. Cela se paie en frais de déplacement et en méconnaissance du terrain.
 
-Nous sommes basés dans l'Ain. Notre réseau de prestataires (traiteurs, transporteurs, intermittents, sécurité) couvre le département et la région Rhône-Alpes. Nous connaissons les lieux, les contraintes et les acteurs du secteur. C'est un avantage concret à chaque étape du projet.
+Nous sommes basés dans l'Ain. Les prestataires que nous mobilisons (traiteurs, transporteurs, techniciens, sécurité) couvrent le département et la région. Nous connaissons les lieux, les contraintes et les acteurs du secteur.
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise de Bellegarde ou du secteur frontalier Ain/Suisse et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement.
+Vous préparez un événement à Bellegarde ou dans le secteur frontalier ? [Décrivez-nous votre projet](/contact/).

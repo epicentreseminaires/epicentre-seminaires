@@ -20,61 +20,55 @@ nearbyArticles:
   - business-center-dirigeants-meximieux-plaine-de-lain
 faq:
   - q: "Vous êtes une agence implantée à Beynost ou Dagneux ?"
-    a: "Notre ancrage est la Plaine de l'Ain. Nous intervenons régulièrement sur la Côtière, de Beynost à Dagneux, à environ 15 km de Lyon par l'A42. Ce secteur concentre des PME industrielles, des sociétés de services et des entrepôts logistiques qui organisent séminaires, conventions et soirées sans forcément partir à Lyon. On connaît le tissu local, les lieux disponibles et les prestataires fiables du secteur."
+    a: "Nous sommes basés dans la Plaine de l'Ain. La Côtière, de Beynost à Dagneux, est à environ 15 km de Lyon par l'A42. Ses PME industrielles, sociétés de services et entrepôts logistiques organisent séminaires, conventions et soirées sans forcément partir à Lyon. Nous en connaissons les lieux et les prestataires."
   - q: "Quels lieux pouvez-vous conseiller sur la Côtière ?"
-    a: "Plusieurs typologies selon votre format : hôtels-séminaire de Beynost et Dagneux (jauges 40 à 200 personnes), salles privatisables pour formats sur mesure, espaces avec terrasse pour cocktails et dîners en extérieur. Si votre jauge dépasse 300 personnes, on oriente vers Meximieux, Montluel ou Lyon selon le format. Sourcing gratuit en amont du cadrage."
+    a: "Selon votre format : hôtels-séminaire de Beynost et Dagneux (40 à 200 personnes), salles privatisables, espaces avec terrasse pour les cocktails et dîners en extérieur. Au-delà de 300 personnes, nous orientons vers Meximieux, Montluel ou Lyon. Le conseil de lieu est gratuit en amont du cadrage."
   - q: "On est une PME de Dagneux, vous gérez aussi les petites jauges ?"
-    a: "Oui. Notre périmètre va de 30 à 1 500 personnes selon le lieu. Sur la Côtière, les formats les plus courants sont entre 50 et 250 personnes : séminaire de direction, convention commerciale, soirée d'entreprise. Même rigueur de production, même méthode d'anticipation, peu importe la jauge."
+    a: "Oui. Nous intervenons de 30 à 1 500 personnes selon le lieu. Sur la Côtière, les formats courants vont de 50 à 250 personnes : séminaire de direction, convention commerciale, soirée d'entreprise. La méthode est la même quelle que soit la jauge."
   - q: "Pourquoi ne pas aller directement à Lyon depuis Beynost ?"
-    a: "C'est une question légitime. Lyon a des lieux remarquables et on produit à Lyon si c'est là que ça fait sens. Mais pour une entreprise de Beynost ou Dagneux, organiser localement a trois avantages concrets : vos équipes ne font pas de trajet supplémentaire, les prestataires locaux sont plus réactifs et moins coûteux qu'un prestataire lyonnais qui facture le déplacement, et votre événement reste ancré dans votre territoire."
+    a: "Lyon a des lieux remarquables, et nous y produisons quand c'est pertinent. Pour une entreprise de Beynost ou Dagneux, rester sur place a trois avantages : pas de trajet pour vos équipes, des prestataires proches qui ne facturent pas de déplacement, un événement ancré dans votre territoire."
   - q: "Vous organisez des soirées d'entreprise et afterworks sur le secteur ?"
-    a: "Oui. Cocktail de fin d'année, soirée de remise de prix, afterwork commercial : formats courants pour les entreprises de la Côtière. On produit l'ambiance (éclairage, fond sonore, mise en scène) avec rigueur. L'enjeu est de marquer les esprits, pas d'aligner des animations."
+    a: "Oui : cocktail de fin d'année, remise de prix, soirée commerciale. Nous produisons l'éclairage, le son et la mise en scène, sans empiler les animations."
 ---
 
-Vous êtes une entreprise basée sur la **Côtière de l'Ain** : PME industrielle, société de services, entrepôt logistique, activité tertiaire. Vous préparez un **séminaire, une convention, une soirée d'entreprise** et vous cherchez une agence capable de le produire sérieusement, sans vous obliger à tout envoyer à Lyon.
+Vous êtes une entreprise de la **Côtière de l'Ain** : PME industrielle, société de services, entrepôt logistique, activité tertiaire. Vous préparez un séminaire, une convention ou une soirée d'entreprise, et vous cherchez une agence pour le produire sans tout envoyer à Lyon.
 
-C'est notre métier, et notre ancrage est la Plaine de l'Ain.
-
-Epicentre est une agence de production événementielle locale. Nous accompagnons les entreprises de **Beynost, Dagneux et de l'ensemble de la Côtière** pour la conception et la production de leurs événements. Sur votre secteur, dans la Plaine, ou à Lyon si le format le justifie. Notre culture technique vient des grandes scènes du sport et du spectacle français.
+Nous sommes une agence de production événementielle basée dans la Plaine de l'Ain. Nous accompagnons les entreprises de **Beynost, Dagneux et de la Côtière**, sur place, dans la Plaine, ou à Lyon si le format le justifie.
 
 ## Trois façons de travailler avec nous
 
-Vous nous contactez pour l'une de ces raisons, parfois les trois.
-
 ### 1. Renseignement
-Vous voulez parler à quelqu'un qui connaît le sujet. Quel format pour votre budget ? Quels lieux disponibles sur la Côtière ? Quels prestataires fiables localement ? On répond, sans engagement.
+Un avis sur un format, un budget, un lieu de la Côtière ou un prestataire local. Nous répondons, sans engagement.
 
-### 2. Organisation
-Vous nous confiez la production complète : scénographie, scène, son, lumière, vidéo, captation, régie, coordination des prestataires. On pilote tout, vous gérez votre métier.
+### 2. Conseil de lieu
+Nous identifions le bon lieu à Beynost, à Dagneux ou dans les communes proches, selon votre format, votre budget et votre image. Ce conseil est gratuit en amont du cadrage.
 
-### 3. Conseil de lieu
-Vous avez besoin d'aide pour identifier le bon lieu sur le secteur Beynost-Dagneux ou dans les communes proches. On vous oriente selon votre format, votre budget et votre image. Sourcing gratuit en amont du cadrage.
+### 3. Organisation
+Vous nous confiez la production complète : scénographie, scène, son, lumière, vidéo, captation, régie et coordination des prestataires.
 
-## Un positionnement stratégique entre Lyon et la Plaine de l'Ain
+## La Côtière, entre Lyon et la Plaine de l'Ain
 
-La Côtière de l'Ain bénéficie d'une position particulière : **à 15 km de Lyon par l'A42**, elle reste dans l'Ain, avec les tarifs et la disponibilité que la métropole ne peut plus offrir.
+La Côtière est **à 15 km de Lyon par l'A42**, dans l'Ain, avec des tarifs et des disponibilités que la métropole n'offre plus.
 
-Pour une entreprise de Beynost ou Dagneux, produire localement, c'est :
+Produire sur place, c'est :
 
-- **Des équipes qui restent proches.** Pas de trajet supplémentaire pour vos collaborateurs.
-- **Des prestataires de proximité.** Traiteurs, sécurité, intermittents : notre réseau est local, plus réactif et plus économique qu'un prestataire lyonnais facturant le déplacement.
-- **Un ancrage cohérent.** Un séminaire organisé là où votre entreprise opère raconte une histoire plus juste que la même chose dans un hôtel interchangeable de centre-ville.
+- Pas de trajet supplémentaire pour vos collaborateurs.
+- Des prestataires proches (traiteurs, sécurité, techniciens), sans frais de déplacement depuis Lyon.
+- Un événement ancré là où votre entreprise travaille, plutôt que dans un hôtel interchangeable du centre-ville.
 
-## Mais on suit aussi vos déplacements
-
-Si Lyon, Genève ou un lieu plus distant fait sens pour votre format : on prend en charge. Notre métier est l'**agence**, pas le **lieu**.
+Si Lyon, Genève ou un lieu plus éloigné convient mieux à votre format, nous produisons là-bas. Notre métier est l'agence, pas le lieu.
 
 ## Ce que nous produisons pour les entreprises de la Côtière
 
-- **Séminaires de direction et conventions commerciales** internes, avec scénographie, jusqu'à 400 personnes selon le lieu retenu.
-- **Soirées d'entreprise et remises de prix** : mise en scène, éclairage, ambiance sonore, gestion du programme.
-- **Lancements de produits ou de services**, avec captation, communication, diffusion.
-- **Assemblées générales** d'actionnaires ou de partenaires, avec retransmission et vote électronique si nécessaire.
-- **Captations vidéo** multicam avec streaming live et livrables post-événement.
-- **Journées d'étude et séminaires de cohésion** avec configuration salle et pilotage des temps forts.
+- Séminaires de direction et conventions commerciales, jusqu'à 400 personnes selon le lieu.
+- Soirées d'entreprise et remises de prix : mise en scène, éclairage, son, déroulé.
+- Lancements de produits ou de services, avec captation et diffusion.
+- Assemblées générales d'actionnaires ou de partenaires, avec retransmission et vote électronique si nécessaire.
+- Captations vidéo multicam, diffusées en direct ou montées après l'événement.
+- Journées d'étude et séminaires de cohésion : configuration de salle, pilotage des temps forts.
 
 ## Notre méthode
 
-- **Direct** : vous parlez au pilote de production, sans intermédiaire commercial.
+- **Direct** : vous parlez à la personne qui pilote la production.
 - **Précis** : devis ligne à ligne, équipement nommé, équipe identifiée, rétroplanning détaillé.
-- **Local** : nous connaissons les acteurs du secteur Côtière (traiteurs, sécurité, intermittents, transporteurs).
+- **Local** : nous connaissons les traiteurs, la sécurité, les techniciens et les transporteurs de la Côtière.

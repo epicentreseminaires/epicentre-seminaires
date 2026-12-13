@@ -21,83 +21,73 @@ nearbyArticles:
   - securite-erp-cts-evenement-entreprise
 faq:
   - q: "Vous êtes une agence implantée à Saint-Vulbas ?"
-    a: "Notre ancrage est la Plaine de l'Ain. Nous sommes basés dans le bassin et nous intervenons régulièrement sur le PIPA et alentours. Nous connaissons les contraintes industrielles spécifiques (énergie, aéronautique, sous-traitance technique) et le tissu de prestataires locaux fiables."
+    a: "Nous sommes basés dans la Plaine de l'Ain, et le PIPA est au cœur de notre secteur. Nous connaissons les contraintes des sites industriels (énergie, aéronautique, sous-traitance technique) et les prestataires du bassin."
   - q: "Mon entreprise est sur le PIPA mais je veux organiser à Lyon. Vous gérez ?"
-    a: "Oui. Notre métier est de prendre en charge votre projet, où qu'il se passe. Idéalement, nous poussons à produire localement (la Plaine a les moyens et les salles pour faire de très belles choses), mais si Lyon ou un autre lieu fait sens pour votre format, on suit votre logique."
+    a: "Oui. Nous prenons en charge votre projet où qu'il se tienne. La Plaine a les salles et les moyens pour bien faire : nous vous le proposerons. Si Lyon ou un autre lieu convient mieux à votre format, nous suivons."
   - q: "Vous gérez les contraintes de sécurité et de plan de prévention ?"
-    a: "Oui. Nous fournissons les PPSPS, les attestations d'EPI, les plans techniques (implantation, fluides, accès secours), et nous coordonnons avec votre HSE en amont. Pour des productions sur site industriel sensible (énergie, aéronautique, sous-traitance nucléaire), nous savons travailler dans des cadres réglementaires exigeants."
+    a: "Oui. Nous fournissons les PPSPS, les attestations d'EPI et les plans techniques (implantation, fluides, accès secours), et nous travaillons en amont avec votre service HSE. Nous savons intervenir dans les cadres réglementaires de l'énergie, de l'aéronautique ou de la sous-traitance nucléaire."
   - q: "Quels lieux pouvez-vous me conseiller à Saint-Vulbas / PIPA ?"
-    a: "Selon votre format : votre site industriel directement (atrium, hall, parking aménagé), les hôtels-séminaire de Saint-Vulbas / Lagnieu / Loyettes pour les conventions à la journée, des salles polyvalentes communales pour les grandes jauges, ou des lieux de prestige du Bugey à 30-45 minutes pour des galas. Sourcing gratuit en amont du cadrage."
+    a: "Selon votre format : votre site directement (atrium, hall, parking aménagé), les hôtels-séminaire de Saint-Vulbas, Lagnieu ou Loyettes pour une convention à la journée, les salles polyvalentes communales pour les grandes jauges, ou un lieu du Bugey à 30-45 minutes pour un gala. Le conseil de lieu est gratuit en amont du cadrage."
   - q: "La captation vidéo est-elle pertinente pour une AG ou un événement industriel ?"
-    a: "Très souvent oui. Pour une AG avec collaborateurs sur sites distants (le PIPA en compte beaucoup), une captation multicam avec streaming live permet à tout le monde de suivre en direct ou en replay. Pour une inauguration, la captation devient une archive corporate utilisée plusieurs années (rapport annuel, communication interne, presse)."
+    a: "Souvent, oui. Pour une AG avec des collaborateurs sur des sites distants, nombreux au PIPA, une captation multicam diffusée en direct permet à chacun de suivre, en direct ou en différé. Pour une inauguration, la captation devient une archive utile plusieurs années : rapport annuel, communication interne, presse."
   - q: "Combien de temps prévoir pour une inauguration au PIPA ?"
-    a: "Pour une inauguration de site industriel avec discours, scénographie, captation et cocktail : compter 8 à 12 semaines de préparation. Le délai est souvent contraint par la livraison du bâtiment lui-même. Nous nous adaptons à votre calendrier industriel, pas l'inverse."
+    a: "Comptez 8 à 12 semaines de préparation pour une inauguration avec discours, scénographie, captation et cocktail. Le calendrier dépend souvent de la livraison du bâtiment : nous nous calons sur le vôtre."
   - q: "Vous organisez des assemblées générales d'entreprise à Saint-Vulbas ?"
-    a: "Oui. Les AG d'entreprise au PIPA sont l'un de nos formats habituels : sonorisation adaptée à la jauge, mise en scène de la prise de parole, captation multicam, vote électronique si nécessaire, streaming pour les participants distants. On intègre les contraintes logistiques spécifiques au site (badging, accès véhicules, sécurité de zone industrielle) dès la phase de préparation."
+    a: "Oui : sonorisation adaptée à la jauge, mise en scène des prises de parole, captation multicam, vote électronique si nécessaire, diffusion pour les participants à distance. Les contraintes du site (badges, accès véhicules, sécurité de zone industrielle) sont intégrées dès la préparation."
   - q: "Vous gérez des séminaires résidentiels pour les entreprises du PIPA ?"
-    a: "Oui. Le PIPA n'a pas d'hôtellerie intégrée, mais nous coordonnons le bloc hôtel avec les établissements du bassin proche (Ambérieu, Meximieux, axe A42) pour vos séminaires résidentiels. La production événementielle se tient sur votre site industriel ou dans une salle partenaire du secteur. On gère la coordination complète : lieu, hébergement, transferts, production."
+    a: "Oui. Le PIPA n'a pas d'hôtellerie : nous réservons les chambres dans les établissements du bassin (Ambérieu, Meximieux, axe A42). L'événement se tient sur votre site ou dans une salle du secteur. Nous coordonnons le lieu, l'hébergement, les transferts et la production."
 ---
 
-Vous êtes une entreprise basée à **Saint-Vulbas** ou implantée sur le **Parc Industriel de la Plaine de l'Ain (PIPA)** : industrie lourde, énergie, sous-traitance technique, logistique, sécurité. Vous préparez un événement (**inauguration de site, mise en service, convention interne, AG, lancement de gamme**) et vous cherchez une **agence événementielle** capable de le prendre en charge dans un cadre technique exigeant.
+Vous êtes une entreprise de **Saint-Vulbas** ou du **Parc Industriel de la Plaine de l'Ain (PIPA)** : industrie lourde, énergie, sous-traitance technique, logistique, sécurité. Vous préparez une inauguration de site, une mise en service, une convention interne, une AG ou un lancement de gamme, et vous cherchez une **agence événementielle** à l'aise dans un cadre technique exigeant.
 
-C'est notre métier, et notre ancrage est la Plaine de l'Ain.
-
-Le **PIPA est l'un des plus grands parcs industriels de France** hors région parisienne, avec plus de 200 entreprises sur un même site. Il génère une demande événementielle forte et spécifique : événements sur sites industriels, contraintes de sécurité, logistique technique. Nous sommes l'agence qui parle le langage de cet écosystème.
+Le PIPA réunit plus de 200 entreprises sur un même site. Ses événements ont des contraintes propres : production sur site industriel, sécurité, logistique technique.
 
 ## Trois façons de travailler avec nous
 
 ### 1. Renseignement
-Vous voulez parler de votre projet à quelqu'un qui connaît le sujet. Quel format pour quelle ambition ? Quel budget réaliste ? Quels prestataires sur le PIPA ? Quels créneaux disponibles dans votre rétroplanning industriel ? On répond, sans engagement.
+Un avis sur un format, un budget, un prestataire du PIPA ou un créneau dans votre calendrier industriel. Nous répondons, sans engagement.
 
-### 2. Organisation
-Vous nous confiez la production complète : scénographie, scène, son, lumière, vidéo, captation, régie, plan de prévention, coordination HSE. On pilote tout, vous gérez votre métier industriel.
+### 2. Conseil de lieu
+Votre site, un hôtel-séminaire à Saint-Vulbas, Lagnieu ou Loyettes, une salle communale, un lieu du Bugey pour un gala : nous vous orientons. Ce conseil est gratuit en amont du cadrage.
 
-### 3. Conseil de lieu
-Vous avez besoin d'aide pour identifier le bon lieu : votre site directement, un hôtel-séminaire à Saint-Vulbas / Lagnieu / Loyettes, une salle communale, un lieu de prestige du Bugey pour un gala. On vous oriente. Sourcing gratuit en amont du cadrage.
+### 3. Organisation
+Vous nous confiez la production complète : scénographie, scène, son, lumière, vidéo, captation, régie, plan de prévention et coordination HSE.
 
-## Spécialiste des productions sur site industriel
+## Productions sur site industriel
 
-Les événements montés **directement sur site industriel** ont des contraintes que peu d'agences savent gérer :
+Un événement monté **directement sur site industriel** impose des contraintes précises :
 
-- **Sécurité réglementaire** : PPSPS, plans de prévention, EPI obligatoires, formation accueil pour les intermittents qui montent et démontent.
-- **Logistique lourde** : alimentation électrique tri-phasée renforcée, accès poids lourds, parkings de manutention, coordination avec la production en activité.
-- **Planification serrée** : un site industriel ne s'arrête pas. Montage et démontage de nuit ou le week-end.
-- **Coordination HSE** : interface avec votre service Hygiène-Sécurité-Environnement en amont pour valider les implantations.
-- **Cadres réglementaires sensibles** : énergie, aéronautique, sous-traitance nucléaire. Nous travaillons dans ces environnements régulièrement.
+- Sécurité réglementaire : PPSPS, plans de prévention, EPI, accueil sécurité des techniciens au montage et au démontage.
+- Logistique lourde : alimentation triphasée renforcée, accès poids lourds, aires de manutention, coexistence avec la production en activité.
+- Planning serré : un site industriel ne s'arrête pas. Montage et démontage se font de nuit ou le week-end.
+- Coordination HSE : validation des implantations en amont avec votre service Hygiène-Sécurité-Environnement.
+- Cadres réglementaires sensibles : énergie, aéronautique, sous-traitance nucléaire.
 
-Notre culture de production vient des grandes scènes du sport et du spectacle français, où ces contraintes sont équivalentes (gestion des flux, sécurité du public, alimentation et fluides, plan d'évacuation). Le transfert au cadre industriel du PIPA est direct.
+Ces contraintes sont proches de celles d'un grand spectacle : flux, sécurité du public, alimentation, plan d'évacuation. Nous les traitons avec la même méthode.
 
-## Pourquoi (souvent) garder votre événement dans la Plaine
+## Pourquoi garder votre événement dans la Plaine
 
-Vous pourriez partir à Lyon. Honnêtement, ce n'est pas toujours pertinent :
+- **Vos équipes sont sur place** : pas de transport lourd ni d'hôtellerie à gérer.
+- **Votre site raconte votre histoire** : un événement chez vous, ou tout près, reste ancré dans votre territoire industriel.
+- **Les coûts sont mieux maîtrisés** et les prestataires proches : traiteurs, transporteurs, techniciens, sécurité.
 
-- **Vos équipes sont sur le bassin.** Pas de transport lourd, pas d'hôtellerie compliquée.
-- **Votre événement raconte mieux votre histoire** quand il a lieu sur votre site, ou à proximité, ancré dans le territoire industriel.
-- **Les coûts sont mieux maîtrisés** localement.
-- **Notre réseau est local** : traiteurs, transporteurs, intermittents, sécurité. Sourcing fiable et rapide.
-
-C'est pour ça qu'on pousse souvent à produire sur le PIPA ou dans le bassin proche.
-
-## Mais on suit aussi vos déplacements
-
-Si Lyon, Genève, ou ailleurs fait sens pour votre format : on prend en charge. Notre métier est l'**agence**, pas le lieu. Nous couvrons tout le bassin Plaine de l'Ain (Ambérieu, Lagnieu, Meximieux, Pérouges, Loyettes), Lyon et son agglomération, et les bassins industriels limitrophes (Bugey, Bresse). Pour des événements en Bourgogne ou Suisse romande, nous étudions au cas par cas.
+Si Lyon, Genève ou un autre lieu convient mieux à votre format, nous produisons là-bas. Nous couvrons la Plaine de l'Ain (Ambérieu, Lagnieu, Meximieux, Pérouges, Loyettes), Lyon et son agglomération, le Bugey et la Bresse. Pour la Bourgogne ou la Suisse romande, nous étudions au cas par cas.
 
 ## Ce que nous produisons pour les entreprises du PIPA
 
-- **Inaugurations de site, livraisons de bâtiment, mises en service** : avec discours officiels, scénographie, gestion presse régionale et spécialisée, captation, cocktail.
-- **Conventions internes** d'entreprise (jusqu'à plusieurs centaines de personnes selon le lieu).
-- **Lancements de produits ou de gammes industrielles**, souvent en interne, parfois ouverts à des distributeurs ou journalistes spécialisés.
-- **Plénières d'équipe** avec captation pour diffusion vers les sites distants.
-- **Assemblées générales** d'actionnaires ou de coopératives, avec retransmission live et vote électronique.
-- **Soirées d'entreprise et galas** internes, pour les anniversaires d'entreprise ou cérémonies marquantes.
+- Inaugurations de site, livraisons de bâtiment, mises en service : discours officiels, scénographie, presse régionale et spécialisée, captation, cocktail.
+- Conventions internes, jusqu'à plusieurs centaines de personnes selon le lieu.
+- Lancements de produits ou de gammes, en interne ou devant distributeurs et journalistes spécialisés.
+- Plénières d'équipe avec captation pour les sites distants.
+- Assemblées générales d'actionnaires ou de coopératives, avec retransmission et vote électronique.
+- Soirées et galas internes : anniversaire d'entreprise, cérémonie.
 
 ## Notre méthode
 
-- **Direct** : vous parlez au pilote de production, sans intermédiaire commercial.
+- **Direct** : vous parlez à la personne qui pilote la production.
 - **Précis** : devis ligne à ligne, équipement nommé, équipe identifiée, rétroplanning détaillé.
-- **Local** : nous connaissons les acteurs (traiteurs, sécurité, intermittents, transporteurs).
-- **Exigeant** : la qualité technique des productions de spectacle, transposée à votre événement industriel.
+- **Local** : nous connaissons les traiteurs, la sécurité, les techniciens et les transporteurs du bassin.
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise du PIPA ou de Saint-Vulbas et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement.
+Vous préparez un événement au PIPA ou à Saint-Vulbas ? [Décrivez-nous votre projet](/contact/).

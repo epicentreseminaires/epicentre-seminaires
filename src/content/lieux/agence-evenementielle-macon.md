@@ -19,69 +19,61 @@ nearbyArticles:
   - combien-coute-pleniere-entreprise
 faq:
   - q: "Vous intervenez à Mâcon depuis la Plaine de l'Ain ?"
-    a: "Oui. Mâcon est à 1 heure de la Plaine de l'Ain par l'A6, et accessible TGV depuis Paris (1h40). Nous intervenons régulièrement sur Mâcon et son bassin viticole : conventions au Spot ou au Parc des Expositions, galas en domaine viticole, captation pour entreprises bourguignonnes."
+    a: "Oui. Mâcon est à une heure de la Plaine de l'Ain par l'A6, et à 1h40 de Paris en TGV. Nous y intervenons pour des conventions au Spot ou au Parc des Expositions, des galas en domaine viticole et des captations pour les entreprises bourguignonnes."
   - q: "Quels lieux conseillez-vous à Mâcon et alentours ?"
-    a: "Selon le format : Le Spot Mâcon et Parc des Expositions Mâcon-Sud pour les conventions 200 à 800 personnes, Hôtels Mercure et Châteaux mâconnais pour les séminaires institutionnels, Domaines viticoles privatisables (Roche de Solutré, châteaux du Mâconnais et de la Côte Chalonnaise) pour les galas avec dégustation. Sourcing gratuit en amont du cadrage."
+    a: "Selon le format : Le Spot et le Parc des Expositions de Mâcon-Sud pour les conventions de 200 à 800 personnes, hôtels Mercure et châteaux mâconnais pour les séminaires institutionnels, domaines viticoles privatisables (Roche de Solutré, châteaux du Mâconnais et de la Côte Chalonnaise) pour les galas avec dégustation. Le conseil de lieu est gratuit en amont du cadrage."
   - q: "Vous coordonnez les dégustations en domaine viticole ?"
-    a: "Oui. Pour un événement d'entreprise dans la région mâconnaise, intégrer une dégustation au programme est un classique apprécié. Nous orientons vers des domaines partenaires capables d'accueillir 50 à 300 personnes en privatisé, avec sommelier dédié et accord mets-vins. C'est un format mémorable qui valorise l'ancrage territorial."
+    a: "Oui. Dans le Mâconnais, une dégustation s'intègre naturellement au programme. Nous orientons vers des domaines capables d'accueillir 50 à 300 personnes en privatisation, avec sommelier et accord mets-vins."
   - q: "Vous gérez les invités venus de Paris en TGV ?"
-    a: "Oui. Mâcon-Loché TGV est à 1h40 de Paris-Gare de Lyon. Pour vos événements à Mâcon avec invités parisiens, nous coordonnons les transferts gare TGV → lieu (10 à 30 min selon le lieu), bloc hôtel négocié, accueil à l'arrivée. C'est l'un des intérêts majeurs de Mâcon comme ville d'accueil pour un événement national."
+    a: "Oui. Mâcon-Loché TGV est à 1h40 de Paris-Gare de Lyon. Nous organisons les transferts de la gare au lieu (10 à 30 minutes selon le lieu), les chambres négociées et l'accueil à l'arrivée. C'est un atout de Mâcon pour un événement national."
   - q: "Pourquoi une agence Plaine de l'Ain pour Mâcon plutôt qu'une agence locale ?"
-    a: "Mâcon a un tissu de prestataires événementiels compétents. La différence avec un acteur 100% mâconnais : notre culture de production scénique forgée sur les grandes scènes lyonnaises, et un carnet d'adresses qui couvre Lyon, Genève, Bourg en plus du bassin mâconnais. Pour les conventions 500+ avec dispositif technique d'envergure, ça pèse."
+    a: "Mâcon a des prestataires événementiels compétents. Nous apportons une production scénique de niveau spectacle et un carnet d'adresses qui couvre Lyon, Genève et Bourg en plus du Mâconnais. Pour une convention de plus de 500 personnes avec un dispositif technique important, cela compte."
   - q: "Vous gérez les conventions agroalimentaires et viticoles ?"
-    a: "Oui. Le bassin mâconnais concentre un tissu agroalimentaire et viticole dense. Pour les conventions sectorielles, AG d'interprofessions, lancements produits agroalimentaires, le format dîner gala en domaine + plénière scénographiée fait partie de nos productions courantes."
+    a: "Oui. Le bassin mâconnais a un tissu agroalimentaire et viticole dense. Pour une convention sectorielle, une AG d'interprofession ou un lancement de produit, le format plénière scénographiée et dîner en domaine est adapté."
   - q: "Quel est votre périmètre exact entre Plaine de l'Ain et Mâcon ?"
-    a: "Nous couvrons l'axe Plaine de l'Ain → Mâcon par Bourg-en-Bresse (40 min) puis Mâcon (1h). Au-delà de Mâcon vers le nord (Beaune, Dijon), nous sortons de notre zone : écrivez-nous quand même, on vous oriente vers un confrère mieux placé."
+    a: "Nous couvrons l'axe Plaine de l'Ain, Bourg-en-Bresse (40 minutes), Mâcon (1 heure). Au nord de Mâcon (Beaune, Dijon), nous sortons de notre zone : écrivez-nous quand même, nous vous orienterons vers un confrère mieux placé."
 ---
 
-Vous cherchez une **agence événementielle pour un événement à Mâcon** ou dans le bassin mâconnais. Vous êtes une entreprise du secteur viticole, agroalimentaire, industriel ou de services, et vous préparez une convention, un gala ou un lancement.
+Vous cherchez une **agence événementielle pour un événement à Mâcon** ou dans le Mâconnais. Entreprise viticole, agroalimentaire, industrielle ou de services, vous préparez une convention, un gala ou un lancement.
 
-Notre ancrage : **la Plaine de l'Ain**, à 1 heure de Mâcon par l'A6 ou la N79. Mâcon est aussi accessible en TGV depuis Paris (Mâcon-Loché TGV, 1h40 de Paris). Nous intervenons régulièrement sur ce territoire avec une logique double : production technique d'envergure et coordination logistique TGV.
+Nous sommes basés dans la **Plaine de l'Ain**, à une heure de Mâcon par l'A6 ou la N79. Mâcon est aussi à 1h40 de Paris en TGV (Mâcon-Loché).
 
 ## Mâcon : trois atouts spécifiques
 
-**L'accès TGV direct depuis Paris**. Mâcon-Loché TGV est l'une des gares stratégiques pour les événements d'entreprise nationaux. Une convention organisée à Mâcon permet d'attirer des invités parisiens en allers-retours dans la journée, ce qui n'est pas possible depuis Bourg ou la Plaine.
+**L'accès TGV depuis Paris.** Mâcon-Loché TGV permet à des invités parisiens de faire l'aller-retour dans la journée, ce que Bourg ou la Plaine n'offrent pas.
 
-**Le tissu viticole**. Le Mâconnais et la Côte Chalonnaise concentrent des domaines viticoles privatisables qui transforment un dîner d'entreprise en moment territorialisé. Dégustation accordée, sommelier dédié, cadre patrimonial : un format qui marque les esprits.
+**Le vignoble.** Le Mâconnais et la Côte Chalonnaise comptent des domaines privatisables : dégustation, sommelier, cadre patrimonial pour un dîner d'entreprise.
 
-**Le pôle Le Spot et Parc des Expositions Mâcon-Sud**. Pour les conventions et plénières grandes jauges (300 à 800 personnes), Mâcon dispose d'infrastructures dimensionnées avec parking, accessibilité, possibilité de privatisation.
+**Le Spot et le Parc des Expositions de Mâcon-Sud.** Pour les conventions de 300 à 800 personnes, Mâcon dispose de lieux dimensionnés, avec parking et privatisation possible.
 
 ## Trois formats que nous produisons à Mâcon
 
-### 1. Conventions Le Spot ou Parc des Expositions
-Plénière scénographiée avec captation, ateliers parallèles, déjeuner sur place ou en proche périphérie, dispositif sécurité ERP. Pour 250 à 800 personnes typiquement. [Voir notre fiche convention](/productions/convention-entreprise/).
+### 1. Conventions au Spot ou au Parc des Expositions
+Plénière scénographiée avec captation, ateliers en parallèle, déjeuner sur place ou à proximité, dispositif de sécurité ERP. Typiquement pour 250 à 800 personnes. [Voir notre fiche convention](/productions/convention-entreprise/).
 
 ### 2. Galas en domaine viticole
-Dîner gala dans un château ou domaine du Mâconnais, dégustation accordée, animation scénique, captation photo. Pour 80 à 250 couverts dans un cadre patrimonial. [Voir notre fiche gala](/productions/gala-entreprise/).
+Dîner de gala dans un château ou un domaine du Mâconnais, dégustation, animation scénique, photographe. Pour 80 à 250 couverts. [Voir notre fiche gala](/productions/gala-entreprise/).
 
 ### 3. Lancements de produits avec dispositif presse régional
-Mâcon est à équidistance de Lyon, Dijon et Paris (TGV). Format pertinent pour un lancement à audience interrégionale, avec dispositif presse pro, captation pour diffusion réseaux. [Voir notre fiche lancement](/productions/lancement-produit/).
+La gare de Mâcon-Loché TGV relie Paris directement. Adapté à un lancement à audience interrégionale : accueil presse, captation pour une diffusion sur les réseaux. [Voir notre fiche lancement](/productions/lancement-produit/).
 
-## Format type : convention Mâcon + soirée domaine viticole
+## Format type : convention à Mâcon et soirée en domaine viticole
 
-Un format que nous produisons régulièrement pour des entreprises bourguignonnes ou nationales :
+1. 9h : café d'accueil au Spot, accueil multilingue si nécessaire.
+2. 9h30 à 12h30 : plénière scénographiée, captation multicam, IMAG, prises de parole.
+3. 12h30 à 14h : déjeuner sur place ou dans un restaurant privatisé.
+4. 14h à 17h : ateliers en sous-groupes.
+5. 17h : transfert vers un domaine viticole (15 à 30 minutes).
+6. 17h30 : visite du domaine et dégustation avec un sommelier.
+7. 19h30 : dîner de gala au domaine.
+8. 22h30 : retour à Mâcon en navette, vers l'hôtel ou le TGV.
 
-1. **Arrivée 9h** : café d'accueil au Spot Mâcon, accueil multilingue selon le contexte.
-2. **9h30 à 12h30** : plénière scénographiée avec captation multicam, IMAG, prises de parole structurées.
-3. **12h30 à 14h** : déjeuner sur place ou transfert vers un restaurant local privatisé.
-4. **14h à 17h** : ateliers en sous-groupes sur le site convention.
-5. **17h** : transfert vers un domaine viticole (15 à 30 min selon le domaine).
-6. **17h30** : visite du domaine et dégustation accordée par un sommelier.
-7. **19h30** : dîner gala dans le cadre patrimonial du domaine.
-8. **22h30** : retour Mâcon en navette pour bloc hôtel ou retour TGV pour les invités parisiens.
-
-C'est un cadre. Adapté à votre format précis et à votre jauge réelle.
+Ce déroulé s'adapte à votre format et à votre jauge.
 
 ## Le carnet d'adresses mâconnais
 
-Notre [carnet d'adresses](/conseiller/) couvre 12 catégories de prestataires. Pour Mâcon, nous orientons vers des prestataires soit du bassin mâconnais directement, soit Plaine de l'Ain proches selon votre format. Recommandations gratuites, sans contrepartie : les noms de prestataires recommandés sont transmis par mail ou intégrés au devis après cadrage.
-
-## Au-delà de Mâcon : la coordination avec notre lieu d'Épinac
-
-Mâcon est notre limite nord d'intervention naturelle depuis la Plaine. Au-delà (Beaune, Dijon), nous opérons depuis notre lieu d'Épinac en Bourgogne (entre Autun et Beaune). Cette double implantation permet de couvrir tout l'axe Lyon ↔ Bourgogne avec une logique géographique cohérente.
-
-Pour un événement Mâcon stricto sensu, c'est l'agence Plaine de l'Ain qui prend la main. Plus au nord, nous préférons vous orienter que produire de loin.
+Notre [carnet d'adresses](/conseiller/) couvre 12 catégories de prestataires. Pour Mâcon, nous orientons vers des prestataires du Mâconnais ou de la Plaine de l'Ain, selon votre format. Les recommandations sont gratuites et sans contrepartie ; les noms sont transmis par mail ou intégrés au devis après cadrage.
 
 ## Échangeons sur votre projet à Mâcon
 
-Vous préparez un événement à Mâcon ou dans le bassin mâconnais ? [Décrivez votre projet en quelques minutes](/construire-mon-projet/) ou [contactez-nous directement](/contact/). Premier échange sans engagement.
+Vous préparez un événement à Mâcon ou dans le Mâconnais ? [Décrivez votre projet en quelques minutes](/construire-mon-projet/) ou [contactez-nous directement](/contact/).

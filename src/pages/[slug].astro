@@ -5,8 +5,7 @@ import Prose from '@/components/Prose.astro';
 import PageFaq from '@/components/PageFaq.astro';
 import NearbyLinks from '@/components/NearbyLinks.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
-import CarnetIcon from '@/components/CarnetIcon.astro';
-import { carnet } from '@/data/carnet';
+import ContactBlock from '@/components/ContactBlock.astro';
 
 export async function getStaticPaths() {
   const lieux = await getCollection('lieux', (l) => l.data.zone === 'plaine');
@@ -48,79 +47,34 @@ const localBusinessJsonLd = {
   url: pageUrl,
   image: lieu.data.cover,
   areaServed: { '@type': 'City', name: lieu.data.ville },
-  ...(lieu.data.geo && {
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: lieu.data.geo.lat,
-      longitude: lieu.data.geo.lng,
-    },
-  }),
   address: {
     '@type': 'PostalAddress',
-    addressLocality: lieu.data.ville,
+    addressLocality: 'Meximieux',
+    postalCode: '01800',
     addressRegion: 'Auvergne-Rhône-Alpes',
     addressCountry: 'FR',
   },
 };
 ---
 
-<Base title={`${lieu.data.title} | Epicentre Séminaires`} description={lieu.data.description} image={lieu.data.cover} zone="plaine">
+<Base title={`${lieu.data.title} | Epicentre Séminaires`} description={lieu.data.description} image={lieu.data.cover} zone="plaine" theme="light">
   <script type="application/ld+json" set:html={JSON.stringify(localBusinessJsonLd)} />
   {faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
 
   <article>
-    <section class="relative h-[55vh] min-h-[380px] overflow-hidden bg-forest-deep cinema-grade">
-      <img src={lieu.data.cover} alt={lieu.data.title} loading="eager" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-50" />
-      <div class="absolute inset-0 bg-gradient-to-b from-forest-deep/30 to-forest-deep z-[3]"></div>
-      <div class="relative z-10 h-full container-wide flex flex-col justify-end pb-16 text-bone">
-        <Breadcrumb items={breadcrumb} variant="dark" />
-        <h1 class="text-3xl md:text-5xl lg:text-6xl max-w-4xl leading-tight mt-6">
-          {lieu.data.title}
-        </h1>
-      </div>
-    </section>
+    <header class="container-wide pt-36 md:pt-44 pb-16 md:pb-24">
+      <Breadcrumb items={breadcrumb} />
+      <h1 class="h1-hero mt-8 max-w-4xl">{lieu.data.title}</h1>
+    </header>
 
-    <section class="py-20 md:py-28 bg-bone">
-      <div class="container-wide">
-        <Prose>
-          <Content />
-        </Prose>
-      </div>
-    </section>
-
-    <!-- ORIENTATION : entrée principale du site, présente sur chaque page lieu -->
-    <section class="bg-bone-soft py-16 md:py-20 border-t border-ink/10">
-      <div class="container-wide">
-        <div class="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
-          <div>
-            <p class="eyebrow">Le carnet d'adresses</p>
-            <h2 class="h2-section-sm mt-6">
-              Vous cherchez juste un contact à {lieu.data.ville} ?
-            </h2>
-            <p class="mt-6 text-base text-ink/65 leading-relaxed">
-              Un lieu, un traiteur, du son, un décor, un photobooth, du mobilier : vous n'avez pas besoin d'une agence pour ça, vous avez besoin du bon nom. Écrivez-nous, on vous l'envoie. Douze catégories couvertes, avec les critères et les questions à poser.
-            </p>
-            <a href="/conseiller/" class="mt-8 inline-flex items-center gap-2 text-sm text-accent font-medium hover:gap-3 transition-all">
-              Consulter le carnet d'adresses
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
-                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-          </div>
-          <div class="grid grid-cols-3 gap-2">
-            {carnet.slice(0, 6).map((cat) => (
-              <a href={`/conseiller/${cat.slug}/`} class="group bg-bone border border-ink/8 hover:border-ink/20 p-4 flex flex-col gap-2 transition-colors">
-                <CarnetIcon name={cat.iconKey} class="text-accent" size={22} />
-                <p class="text-xs font-medium text-ink/75 leading-snug group-hover:text-ink transition-colors">{cat.cardLabel}</p>
-              </a>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
+    <div class="container-wide pb-20 md:pb-28">
+      <Prose>
+        <Content />
+      </Prose>
+    </div>
 
     {lieu.data.faq && lieu.data.faq.length > 0 && (
-      <PageFaq items={lieu.data.faq} heading={`Vos questions sur un séminaire à ${lieu.data.ville}.`} />
+      <PageFaq items={lieu.data.faq} heading={`Questions sur ${lieu.data.ville}`} />
     )}
 
     <NearbyLinks
@@ -129,25 +83,7 @@ const localBusinessJsonLd = {
       villes={lieu.data.nearbyVilles}
       articles={lieu.data.nearbyArticles}
     />
-
-    <section class="bg-forest-gradient text-bone py-24 md:py-28">
-      <div class="container-wide text-center max-w-3xl mx-auto">
-        <h2 class="text-3xl md:text-5xl leading-tight">
-          Parlons de votre projet à {lieu.data.ville}.
-        </h2>
-        <p class="mt-6 text-bone/70">
-          Une question simple, un contact à trouver, ou une production complète à confier : décrivez en quelques lignes, on répond par écrit.
-        </p>
-        <div class="mt-10 flex flex-wrap justify-center gap-4">
-          <a href="/contact/" class="btn-bone inline-flex">
-            Poser ma question
-            <span aria-hidden="true">→</span>
-          </a>
-          <a href="/construire-mon-projet/" class="btn-outline border-bone/30 text-bone hover:bg-bone hover:text-ink">
-            Décrire un projet complet
-          </a>
-        </div>
-      </div>
-    </section>
   </article>
+
+  <ContactBlock />
 </Base>

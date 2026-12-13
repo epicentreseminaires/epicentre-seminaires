@@ -7,94 +7,87 @@ tags: ["captation vidéo", "production technique", "plénière"]
 readingTime: "8 min"
 ---
 
-La **captation vidéo** est devenue un standard pour la plupart des événements d'entreprise : plénière, convention, lancement, gala. Mais c'est aussi le poste où les écarts de qualité (et de devis) sont les plus impressionnants.
+La **captation vidéo** est devenue la norme pour la plupart des événements d'entreprise : plénière, convention, lancement, gala. C'est aussi le poste où les écarts de qualité et de prix sont les plus larges.
 
-Cet article vous donne les repères pour comprendre ce qu'on vous propose et arbitrer en connaissance de cause.
+Voici les repères pour comprendre ce qu'on vous propose.
 
 ## À quoi sert la captation vidéo de votre événement
 
-Les usages tombent dans trois grandes catégories :
+Trois usages :
 
-1. **Diffusion live** (streaming) : vos collaborateurs distants suivent en direct la plénière depuis chez eux, vos sites distants, ou des salles relais.
-2. **Archive corporate** : vous gardez une trace structurée de l'événement (discours du dirigeant, intervention experte, lancement officiel) pour la communication interne et les usages ultérieurs.
-3. **Communication externe** : extraits vidéo pour vos réseaux sociaux, votre site, vos relations presse, votre communication client.
+1. **Diffusion en direct** : vos collaborateurs suivent la plénière à distance, depuis chez eux, depuis un autre site ou depuis une salle relais.
+2. **Archive interne** : une trace de l'événement (discours du dirigeant, interventions, lancement) pour la communication interne.
+3. **Communication externe** : extraits pour vos réseaux sociaux, votre site, la presse, vos clients.
 
-Selon votre usage prioritaire, le dispositif technique change radicalement. Une bonne agence vous pose la question avant de chiffrer.
+Le dispositif technique dépend de l'usage prioritaire. Une bonne agence pose la question avant de chiffrer.
 
-## Multicam : combien de caméras vous faut-il vraiment
+## Multicam : combien de caméras vous faut-il
 
-Le mot "multicam" est utilisé à toutes les sauces. Voici les configurations classiques :
+- **1 caméra fixe** (plan large sur la scène) : suffisant pour une archive, peu agréable à regarder. Coût modeste.
+- **2 caméras** (plan large et plan serré sur l'orateur) : le minimum pour un montage regardable. Convient à la plupart des plénières internes.
+- **3 caméras** (large, serré, plan sur le public) : un produit fini, nécessaire pour une diffusion externe.
+- **4 à 6 caméras** : un dispositif de spectacle, pour les grandes conventions et les lancements presse.
 
-- **1 caméra fixe** (plan large sur la scène) : suffisant pour une simple archive, peu engageant à regarder. Coût modeste.
-- **2 caméras** (plan large + plan serré sur l'orateur) : niveau minimum pour un montage regardable. Convient à la plupart des plénières internes.
-- **3 caméras** (large + serré + plan public ou contre-plan) : niveau "produit fini". Indispensable pour une diffusion externe ou un montage cinématographique.
-- **4 à 6 caméras** : niveau "production spectacle". Pour conventions XXL, lancements presse, événements à enjeu de communication majeur.
-
-**Au-delà de 4 caméras, la question n'est plus "le nombre" mais "le réalisateur"** : qui pilote la régie en direct, choisit les plans, donne le rythme. C'est un métier à part entière.
+**Au-delà de 4 caméras, la question devient celle du réalisateur** : la personne qui pilote la régie en direct, choisit les plans et donne le rythme. C'est un métier à part entière.
 
 ## 4K, HD : quelle résolution choisir
 
-- **HD (1080p)** : standard pour la diffusion web, suffisant à 95% des cas d'usage.
-- **4K** : pertinent si vous prévoyez de **réutiliser les rushes** pendant plusieurs années (la 4K vieillit mieux), ou si vous diffusez sur très grand écran (cinéma corporate, lancement avec écran LED géant).
+- **HD (1080p)** : la norme pour la diffusion web, suffisante dans la plupart des cas.
+- **4K** : utile si vous comptez **réutiliser les images** pendant plusieurs années, ou les diffuser sur très grand écran (écran LED géant).
 
-Le 4K **double approximativement** les coûts de stockage et de post-production. À ne demander que si l'usage le justifie.
+La 4K double à peu près les coûts de stockage et de post-production. À réserver aux usages qui la justifient.
 
 ## Streaming live : ce qui se cache derrière
 
-Diffuser en direct, c'est une opération technique délicate qui demande :
+Une diffusion en direct demande :
 
-- Une **bande passante upload** stable (idéalement fibre dédiée sur place).
-- Un **encodeur professionnel** (pas un OBS sur un MacBook).
-- Une **plateforme de diffusion** sécurisée (interne entreprise, restreinte par mot de passe ou SSO).
-- Un **plan B** : si la connexion lâche en plein discours du PDG, qu'est-ce qu'on fait ? Une agence sérieuse a la réponse écrite dans son devis.
+- une **connexion montante** stable, idéalement une fibre dédiée sur place ;
+- un **encodeur professionnel**, pas un logiciel gratuit sur un ordinateur portable ;
+- une **plateforme de diffusion** sécurisée, restreinte par mot de passe ou authentification d'entreprise ;
+- un **plan B** si la connexion tombe pendant le discours du PDG, écrit dans le devis.
 
-Comptez **2 000 à 5 000 € HT** pour un dispositif streaming professionnel correct, en plus de la captation. Si on vous propose moins, demandez quel est le matériel utilisé.
+Comptez **2 000 à 5 000 € HT** pour un dispositif de diffusion professionnel, en plus de la captation. En dessous, demandez quel matériel est utilisé.
 
 ## Les livrables : ce qui doit figurer noir sur blanc
 
-C'est le point qui se règle au moment du devis, **pas après l'événement**. Exigez de savoir :
+Les livrables se fixent au devis, pas après l'événement :
 
-- **Les rushes** sont-ils livrés ? Sur quel support ? Sous quelle durée ? **Vous appartiennent-ils** (cession de droits) ?
-- **Le montage final** est-il inclus ? À quelle longueur (5 min, 15 min, 1h) ? Combien de versions ?
-- **Le sous-titrage** est-il inclus ? En français ? En anglais ?
-- **L'habillage graphique** (logo, génériques, transitions) est-il prévu ?
-- **Les délais** de livraison post-événement : 1 semaine ? 1 mois ? 3 mois ?
+- **Les images brutes** : sont-elles livrées, sur quel support, et **vous appartiennent-elles** (cession de droits) ?
+- **Le montage final** : est-il inclus, de quelle durée (5 min, 15 min, 1 h), en combien de versions ?
+- **Le sous-titrage** : inclus, en français, en anglais ?
+- **L'habillage graphique** : logo, génériques, transitions ?
+- **Le délai de livraison** : une semaine, un mois, trois mois ?
 
-Un devis sérieux a une page entière sur les livrables. Sans ça, vous ne savez pas ce que vous achetez.
+Sans une page claire sur les livrables, vous ne savez pas ce que vous achetez.
 
-## Le piège du "low-cost streaming"
+## Le piège du « low-cost streaming »
 
-On voit fleurir des offres "plénière streamée à 1 500 €". Ce sont des dispositifs de visio-conférence enrichie, pas de la captation événementielle.
+Les offres de « plénière diffusée à 1 500 € » relèvent de la visioconférence améliorée, pas de la captation événementielle :
 
-Symptômes typiques :
-- Une seule caméra, souvent une webcam.
-- Pas d'éclairage spécifique (l'orateur est mal éclairé).
-- Son médiocre (micro de table, pas de prise directe table de mixage).
-- Aucun montage post-événement.
+- une seule caméra, souvent une webcam ;
+- pas d'éclairage dédié ;
+- un son médiocre, micro de table plutôt que prise directe sur la console ;
+- aucun montage.
 
-Pour une réunion d'équipe interne, ça peut suffire. Pour une convention où votre PDG annonce la stratégie 5 ans, c'est un sabotage.
+Pour une réunion d'équipe, cela peut suffire. Pour une convention où le PDG présente la stratégie à cinq ans, non.
 
 ## Quel budget réaliste pour une captation sérieuse
 
-À titre de repère :
+À titre de repère, matériel, équipe et post-production compris :
 
 - **Plénière interne, 100 personnes, 2 caméras, archive simple** : 2 500 à 4 000 € HT.
-- **Convention, 300 personnes, 3 caméras, montage 10 min** : 6 000 à 12 000 € HT.
-- **Convention 800 personnes, 4 caméras, streaming live, montage complet** : 15 000 à 30 000 € HT.
-- **Lancement presse, 6 caméras, plateau type TV** : 30 000 à 60 000 € HT.
-
-Ces fourchettes incluent matériel + équipe + post-production.
+- **Convention, 300 personnes, 3 caméras, montage de 10 min** : 6 000 à 12 000 € HT.
+- **Convention, 800 personnes, 4 caméras, diffusion en direct, montage complet** : 15 000 à 30 000 € HT.
+- **Lancement presse, 6 caméras, plateau de type télévision** : 30 000 à 60 000 € HT.
 
 ## En résumé : 5 questions à poser à toute agence
 
-1. **Combien de caméras** et quelle résolution ?
-2. **Qui réalise** en direct ? Quelle est son expérience ?
-3. **Quel matériel précis** est utilisé (marques, modèles) ?
-4. **Quels livrables** post-événement, sous quel délai ?
-5. **Quel plan B** en cas de panne (caméra, connexion, son) ?
-
-Si l'agence répond avec précision aux cinq, vous êtes en bonnes mains. Si elle louvoie, changez d'interlocuteur.
+1. Combien de caméras, et quelle résolution ?
+2. Qui réalise en direct, avec quelle expérience ?
+3. Quel matériel précis (marques, modèles) ?
+4. Quels livrables, sous quel délai ?
+5. Quel plan B en cas de panne de caméra, de connexion ou de son ?
 
 ---
 
-*Vous travaillez sur un projet de plénière, convention ou lancement avec captation vidéo ? [Enclenchez l'étude technique](/construire-mon-projet/) : format, jauge, date.*
+*Vous préparez une plénière, une convention ou un lancement avec captation vidéo ? [Décrivez votre projet](/construire-mon-projet/) : format, jauge, date.*

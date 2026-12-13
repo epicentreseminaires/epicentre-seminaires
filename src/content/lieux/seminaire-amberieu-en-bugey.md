@@ -21,79 +21,65 @@ nearbyArticles:
   - lieux-seminaire-evenement-plaine-de-lain
 faq:
   - q: "Vous êtes une agence basée à Ambérieu-en-Bugey ?"
-    a: "Oui. Notre ancrage est la Plaine de l'Ain : nous sommes votre agence événementielle locale pour les entreprises basées à Ambérieu, et nous connaissons les acteurs, les lieux et les prestataires du bassin. Pas une agence parisienne ou lyonnaise qui passe une fois."
+    a: "Nous sommes basés dans la Plaine de l'Ain, et Ambérieu est dans notre secteur. Nous en connaissons les acteurs, les lieux et les prestataires."
   - q: "Mon entreprise est à Ambérieu mais je veux organiser à Lyon. Vous gérez ?"
-    a: "Oui. Notre métier est de prendre en charge votre projet de séminaire, où qu'il se passe. Idéalement, on pousse à le produire dans la Plaine (on a les moyens, le réseau et les salles localement pour faire de très belles choses). Mais si Lyon ou ailleurs fait sens pour votre format, on suit votre logique."
+    a: "Oui. Nous prenons en charge votre séminaire où qu'il se tienne. La Plaine a les salles et les prestataires pour bien faire : nous vous le proposerons. Si Lyon ou un autre lieu convient mieux à votre format, nous suivons."
   - q: "Quels lieux pouvez-vous me conseiller pour mon séminaire dans la Plaine de l'Ain ?"
-    a: "Plusieurs typologies disponibles dans le secteur : espaces séminaire d'hôtels du Bugey (Mercure, Best Western, lieux indépendants), salles polyvalentes municipales pour les jauges importantes, lieux de prestige proches comme la Cité médiévale de Pérouges ou des domaines viticoles. Selon votre format, votre budget et votre image, on vous oriente vers les meilleurs. Le sourcing du lieu est l'un de nos trois services, gratuit en amont du cadrage."
+    a: "Plusieurs types dans le secteur : espaces séminaire des hôtels du Bugey (Mercure, Best Western, lieux indépendants), salles polyvalentes municipales pour les grandes jauges, lieux de prestige proches comme la Cité médiévale de Pérouges ou des domaines viticoles. Nous vous orientons selon votre format, votre budget et votre image. Le conseil de lieu est gratuit en amont du cadrage."
   - q: "Vous proposez juste du renseignement, sans engagement ?"
-    a: "Oui. Beaucoup de DRH ou directions générales nous appellent juste pour comprendre les formats, les budgets, les prestataires possibles. On répond, on conseille, on partage notre expérience. Si ensuite vous nous confiez la production, parfait. Sinon, on a au moins clarifié votre projet."
+    a: "Oui. Vous pouvez nous écrire pour comprendre les formats, les budgets ou les prestataires possibles. Nous répondons et vous conseillons. Si vous nous confiez ensuite la production, tant mieux ; sinon, votre projet sera plus clair."
   - q: "À partir de combien de personnes vous intervenez ?"
-    a: "Nous produisons à partir d'environ 80 à 100 personnes. En dessous, le dispositif technique (scène, son, lumière, captation) qu'on met en œuvre n'est pas pertinent : d'autres prestataires d'Ambérieu-en-Bugey sont mieux dimensionnés pour de plus petits formats, et nous pouvons vous en recommander."
+    a: "À partir d'environ 80 à 100 personnes. En dessous, notre dispositif technique (scène, son, lumière, captation) n'est pas adapté : d'autres prestataires d'Ambérieu-en-Bugey sont mieux dimensionnés, et nous pouvons vous en recommander."
   - q: "Combien de temps avant l'événement faut-il vous solliciter ?"
-    a: "Idéalement 3 à 6 mois pour une plénière de plus de 200 personnes avec scénographie complète. Nous gérons aussi des productions plus rapides (4 à 8 semaines) sur des formats plus contenus, notamment pour des AG ou des inaugurations institutionnelles."
+    a: "Idéalement 3 à 6 mois pour une plénière de plus de 200 personnes avec scénographie complète. Un format plus contenu, comme une AG ou une inauguration institutionnelle, peut se préparer en 4 à 8 semaines."
   - q: "Quel budget prévoir pour un séminaire ?"
-    a: "Chaque mission est sur-mesure. Le devis se construit après un échange de cadrage qui précise votre format, votre jauge, votre date et vos enjeux. Devis livré ligne à ligne, équipement nommé, équipe identifiée, rétroplanning détaillé."
+    a: "Le devis se construit après un échange de cadrage sur votre format, votre jauge, votre date et vos enjeux. Il est détaillé ligne à ligne, avec l'équipement nommé, l'équipe identifiée et un rétroplanning."
   - q: "Vous intervenez près de la gare d'Ambérieu-en-Bugey pour des séminaires ?"
-    a: "Oui. La gare d'Ambérieu-en-Bugey est sur l'axe Lyon-Genève (TER direct, environ 40 min de Lyon Part-Dieu). Pour vos invités venus de Lyon ou de Genève en train, c'est un point d'entrée logistique réel. On coordonne les transferts gare vers le lieu de votre événement. Un séminaire sur Ambérieu est accessible sans voiture depuis les deux métropoles voisines."
+    a: "Oui. La gare d'Ambérieu-en-Bugey est sur l'axe Lyon-Genève, à environ 40 minutes de Lyon Part-Dieu en TER direct. Vos invités venus de Lyon ou de Genève peuvent arriver sans voiture : nous organisons les transferts de la gare au lieu."
   - q: "Vous assurez la sono et la lumière pour des événements à Ambérieu-en-Bugey ?"
-    a: "Oui. Sonorisation de salle, éclairage scénique, vidéo-projection et IMAG : on déploie le dispositif technique adapté à votre jauge et à votre lieu. Sur Ambérieu et le bassin du Bugey, on intervient régulièrement. Si vous cherchez un prestataire son et lumière pour un événement sur Ambérieu, c'est notre périmètre technique."
+    a: "Oui. Sonorisation, éclairage scénique, vidéoprojection et retransmission sur écran (IMAG) : nous dimensionnons le dispositif selon votre jauge et votre lieu, à Ambérieu comme dans tout le Bugey."
 ---
 
-Vous êtes une entreprise basée à **Ambérieu-en-Bugey** : aéronautique, défense, énergie, sous-traitance industrielle, services. Vous préparez un **séminaire d'entreprise**, une **plénière**, un **gala interne** ou un **lancement de produit**, et vous cherchez une **agence événementielle** capable de le prendre en charge sérieusement.
+Vous êtes une entreprise d'**Ambérieu-en-Bugey** : aéronautique, défense, énergie, sous-traitance industrielle, services. Vous préparez un **séminaire d'entreprise**, une plénière, un gala interne ou un lancement de produit, et vous cherchez une **agence événementielle** pour le prendre en charge.
 
-C'est notre métier, et c'est à 5 minutes de chez vous.
-
-Epicentre est une agence de production événementielle ancrée dans la **Plaine de l'Ain**. Nous accompagnons les entreprises locales dans la conception et la production de leurs événements : sur le bassin si vous voulez rester proche de vos équipes, à Lyon ou ailleurs si votre format le demande. Notre culture technique vient des grandes scènes du sport et du spectacle français.
+Nous sommes basés dans la Plaine de l'Ain. Nous produisons vos événements sur le bassin si vous voulez rester près de vos équipes, à Lyon ou ailleurs si votre format le demande.
 
 ## Trois façons de travailler avec nous
 
-Vous nous écrivez pour l'une de ces trois raisons, parfois les trois en même temps.
-
 ### 1. Renseignement
-Vous vous posez des questions sur votre projet et vous voulez en parler à quelqu'un qui connaît le sujet. Quel format pour quelle ambition ? Quel budget réaliste ? Quels prestataires fiables ? Quels lieux disponibles à votre date ? On répond, on partage notre expérience, on cadre votre vision. **Sans engagement.**
+Un avis sur un format, un budget, un prestataire ou une date. Nous répondons, sans engagement.
 
-### 2. Organisation
-Vous savez ce que vous voulez (ou pas), et vous nous confiez la production complète. Scénographie, scène, son, lumière, vidéo, captation, régie, coordination des prestataires. On pilote tout, vous gérez votre métier.
+### 2. Conseil de lieu
+À Ambérieu-en-Bugey, dans la Plaine ou ailleurs : hôtels-séminaire du Bugey, salles polyvalentes, lieux de prestige (Pérouges, domaines viticoles), sites privatisables. Nous vous orientons selon votre format, votre budget et votre image.
 
-### 3. Conseil de lieu
-Vous avez besoin d'aide pour trouver le bon lieu : à Ambérieu-en-Bugey, dans la Plaine, ou ailleurs. On connaît les hôtels-séminaire du Bugey, les salles polyvalentes, les lieux de prestige (Pérouges, domaines viticoles), les sites privatisables. On vous oriente vers ce qui colle à votre format, votre budget et votre image de marque.
+### 3. Organisation
+Vous nous confiez la production complète : scénographie, scène, son, lumière, vidéo, captation, régie et coordination des prestataires.
 
-## Pourquoi (souvent) garder votre séminaire dans la Plaine
+## Pourquoi garder votre séminaire dans la Plaine
 
-Vous pourriez partir à Lyon. Beaucoup d'entreprises le font par réflexe. Honnêtement, ce n'est pas toujours la bonne idée :
+- **Vos équipes sont déjà sur place** : pas de transport ni d'hôtellerie à organiser.
+- **Les coûts sont mieux maîtrisés** qu'au cœur de Lyon.
+- **Les lieux locaux sont sous-estimés** : hôtels-séminaire, salles polyvalentes municipales jusqu'à 500-800 personnes, Cité médiévale de Pérouges à 15 minutes pour un dîner de gala, domaines viticoles du Bugey à 30 minutes.
 
-- **Vos équipes sont déjà sur le bassin.** Pas de transport, pas de fatigue logistique, pas d'hôtellerie complexe.
-- **Les coûts sont mieux maîtrisés** dans la Plaine qu'au cœur de Lyon.
-- **Les lieux locaux sont sous-estimés.** Hôtels-séminaire, salles polyvalentes municipales jusqu'à 500-800 personnes, Cité médiévale de Pérouges à 15 minutes pour un dîner gala mémorable, domaines viticoles du Bugey à 30 minutes. Avec une production technique digne d'une grande scène, vous obtenez un événement plus fort qu'à Lyon, à coût égal ou inférieur.
-- **Notre réseau est local.** Traiteurs, transporteurs, intermittents, sécurité : nous connaissons les meilleurs acteurs du secteur. C'est un avantage concret en cas d'aléa.
-
-C'est pour ça qu'**on pousse souvent à produire localement**. Pas par dogmatisme : parce qu'on sait faire de très belles choses dans la Plaine, et qu'on a les moyens et les salles pour ça.
-
-## Mais on suit aussi vos déplacements
-
-Si votre format demande Lyon, Genève, Annecy, Mâcon ou ailleurs : on prend en charge. Notre métier est l'**agence**, pas le **lieu**. On vous accompagne là où votre événement a le plus de sens, sans vous obliger à rester dans la Plaine si ce n'est pas pertinent.
+Les prestataires sont proches : traiteurs, transporteurs, techniciens, sécurité. C'est utile en cas d'aléa. Si votre format demande Lyon, Genève, Annecy, Mâcon ou un autre lieu, nous produisons là-bas. Notre métier est l'agence, pas le lieu.
 
 ## Ce que nous produisons pour les entreprises d'Ambérieu
 
-- **Plénières et conventions** internes (commerciales, intégration, séminaires d'équipe). Jusqu'à 1 500 personnes selon le lieu choisi.
-- **Galas et remises de prix** internes. Dîner assis, scène, mise en lumière, intervention show.
-- **Lancements de produits** scénographiés, avec gestion presse régionale.
-- **Inaugurations** de site industriel, ouvertures de bâtiment, mises en service.
-- **Assemblées générales** d'actionnaires ou de coopératives, avec retransmission live et vote électronique.
-- **Captations vidéo** d'événements (multicam, streaming live, livrables post-événement).
+- Plénières et conventions internes : réunions commerciales, intégration, séminaires d'équipe. Jusqu'à 1 500 personnes selon le lieu.
+- Galas et remises de prix internes : dîner assis, scène, lumière, spectacle.
+- Lancements de produits scénographiés, avec presse régionale.
+- Inaugurations de site industriel, ouvertures de bâtiment, mises en service.
+- Assemblées générales d'actionnaires ou de coopératives, avec retransmission et vote électronique.
+- Captations vidéo : multicam, diffusion en direct, montage après l'événement.
 
-Nous **ne produisons pas** : team building gadget, salons commerciaux, animations ludiques. Notre périmètre est volontairement resserré pour rester crédibles sur ce qui est vraiment exigeant.
+Nous ne produisons ni team building, ni salons, ni animations ludiques.
 
 ## Pourquoi choisir une agence locale plutôt que parisienne ou lyonnaise
 
-Quatre arguments concrets :
-
-- **Local, vraiment** : nous sommes basés dans la Plaine de l'Ain. Pas une agence d'une grande ville qui passe en visioconférence et envoie un sous-traitant le jour J. La connaissance des lieux, des prestataires et des contraintes du Bugey est intégrée à notre travail.
-- **Direct** : vous parlez à celui qui pilote la production. Aucun intermédiaire commercial entre vous et l'opérationnel.
-- **Précis** : devis ligne à ligne, équipement nommé, équipe identifiée, rétroplanning détaillé. Pas de poste vague à 30 % du budget.
-- **Exigeant** : la culture technique des grandes scènes du sport et du spectacle français, transposée à votre événement d'Ambérieu, qu'il fasse 100 personnes ou 1 500.
+- **Local** : nous sommes basés dans la Plaine de l'Ain et connaissons les lieux, les prestataires et les contraintes du Bugey.
+- **Direct** : vous parlez à la personne qui pilote la production.
+- **Précis** : devis ligne à ligne, équipement nommé, équipe identifiée, rétroplanning détaillé.
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise d'Ambérieu-en-Bugey et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement.
+Vous préparez un événement à Ambérieu-en-Bugey ? [Décrivez-nous votre projet](/contact/).

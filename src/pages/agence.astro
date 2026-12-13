@@ -1,227 +1,57 @@
 ---
 import Base from '@/layouts/Base.astro';
+import ContactBlock from '@/components/ContactBlock.astro';
 
 const title = "L'agence : conseil et production événementielle | Epicentre Séminaires";
-const description = "Agence événementielle basée à Meximieux, Plaine de l'Ain. Conseil et orientation vers les bons prestataires, modélisation 3D et production scénique sur les projets qui le demandent.";
+const description = "Agence événementielle basée à Meximieux, Plaine de l'Ain. Production d'événements d'entreprise et conseil sur les lieux et prestataires du territoire.";
 
-const cover = 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=2400&q=85&auto=format&fit=crop';
+const sections = [
+  {
+    h: 'Ce que nous faisons',
+    p: [
+      "Nous produisons les événements d'entreprise : plénières, conventions, galas, lancements, inaugurations, réunions de direction. Scène, son, lumière, vidéo, captation, accueil et régie le jour J.",
+      "Quand un projet n'a pas besoin d'une production complète, nous orientons vers les bons interlocuteurs : un lieu, un traiteur, une équipe technique.",
+    ],
+  },
+  {
+    h: 'Comment',
+    p: [
+      "Chaque production est modélisée en 3D dans son espace réel avant d'engager un prestataire. Vous validez sur plan. Chaque équipe technique reçoit ensuite le même plan d'implantation.",
+      "Vous avez un seul interlocuteur, du cadrage à la régie.",
+    ],
+    link: { href: '/process/', label: 'La méthode' },
+  },
+  {
+    h: 'Pourquoi',
+    p: [
+      "Beaucoup d'entreprises de la Plaine de l'Ain confient leurs événements à des agences extérieures au territoire. Epicentre est un acteur local, capable de produire votre événement au niveau des plus grandes scènes.",
+    ],
+  },
+  {
+    h: 'Où',
+    p: [
+      "Basés à Meximieux, entre Lyon et Genève. Nous travaillons pour les entreprises de la Plaine de l'Ain, où que se tienne leur événement.",
+    ],
+  },
+];
 ---
 
-<Base title={title} description={description} zone="plaine">
-
-  <!-- HERO -->
-  <section class="relative h-[60vh] min-h-[420px] overflow-hidden bg-forest-deep cinema-grade">
-    <img src={cover} alt="Ingénierie de production événementielle Plaine de l'Ain" loading="eager" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-55" />
-    <div class="absolute inset-0 bg-gradient-to-b from-forest-deep/25 to-forest-deep z-[3]"></div>
-    <div class="relative z-10 h-full container-wide flex flex-col justify-end pb-20 text-bone">
-      <p class="eyebrow text-bone/65 mb-5">L'agence</p>
-      <h1 class="h1-hero-lg max-w-4xl text-bone leading-[0.98]">
-        On conseille d'abord.<br />On produit ensuite.
-      </h1>
-      <p class="mt-6 text-bone/70 text-lg max-w-xl leading-relaxed">
-        Basés à Meximieux, Plaine de l'Ain. La plupart des demandes se règlent par un bon contact. Les autres demandent une production, et c'est aussi notre métier.
-      </p>
-    </div>
+<Base title={title} description={description} zone="plaine" theme="light">
+  <section class="container-wide pt-40 md:pt-48 pb-16 md:pb-24">
+    <h1 class="h1-hero-lg max-w-4xl">L'agence</h1>
   </section>
 
-  <!-- CE QU'ON FAIT : conseil d'abord, production ensuite -->
-  <section class="py-24 md:py-32 bg-bone border-b border-ink/10">
-    <div class="container-wide grid md:grid-cols-12 gap-10 md:gap-16">
-      <div class="md:col-span-5">
-        <p class="eyebrow">Ce qu'on fait</p>
-        <h2 class="h2-section-sm mt-6">
-          Répondre vite.<br />Produire quand il faut.
-        </h2>
+  {sections.map((s) => (
+    <section class="container-wide pb-20 md:pb-28 grid md:grid-cols-12 gap-10">
+      <h2 class="md:col-span-4 text-2xl font-medium">{s.h}</h2>
+      <div class="md:col-span-8 max-w-xl space-y-5 text-lg text-ink/65 leading-relaxed">
+        {s.p.map((t) => <p>{t}</p>)}
+        {s.link && (
+          <p><a href={s.link.href} class="text-ink underline underline-offset-4 decoration-ink/30 hover:decoration-ink">{s.link.label}</a></p>
+        )}
       </div>
-      <div class="md:col-span-7 md:col-start-6 space-y-6 text-lg leading-relaxed text-ink/80">
-        <p>
-          La plupart des demandes qui nous arrivent se règlent par un mail : un nom de traiteur, un avis sur un devis illisible, une jauge à vérifier, un lieu à challenger. <strong>On répond, sans vous engager à quoi que ce soit.</strong> C'est le cœur de notre utilité au quotidien.
-        </p>
-        <p>
-          Quand le projet dépasse ça, on le produit. La scène, le son, la lumière, la captation, les flux. <strong>Chaque dispositif technique est piloté directement</strong>, jamais sous-traité à un inconnu le jour J.
-        </p>
-        <p>
-          Entre les deux, vous savez toujours où vous en êtes : on vous dit si c'est pour nous, si c'est pour quelqu'un d'autre, ou si vous n'avez besoin de personne.
-        </p>
-      </div>
-    </div>
-  </section>
+    </section>
+  ))}
 
-  <!-- ORIGINE : récit fondateur factuel (absorbé de l'ancienne page /a-propos/) -->
-  <section class="bg-bone-soft py-24 md:py-32 border-b border-ink/10">
-    <div class="container-wide grid md:grid-cols-12 gap-10">
-      <div class="md:col-span-5">
-        <p class="eyebrow">L'origine</p>
-        <h2 class="h2-section-sm mt-6">
-          Des grandes scènes lyonnaises à votre événement local.
-        </h2>
-      </div>
-      <div class="md:col-span-7 md:col-start-6 space-y-6 text-lg leading-relaxed text-ink/80">
-        <p>
-          Epicentre est née d'un constat de terrain : beaucoup d'entreprises de la Plaine de l'Ain et de l'est lyonnais font produire leurs événements par des agences extérieures, qui ne connaissent ni le bassin ni ses contraintes.
-        </p>
-        <p>
-          L'idée : être l'acteur local capable de tenir le niveau technique pratiqué sur les grandes scènes du sport et du spectacle de l'agglomération lyonnaise, tout en restant sur le territoire. Basés à Meximieux, avec une connaissance réelle des contraintes HSE et logistiques de la Plaine de l'Ain.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- MÉTHODE : renvoi vers /process/, qui la détaille. Pas de doublon ici. -->
-  <section class="bg-bone py-20 md:py-24 border-b border-ink/10">
-    <div class="container-wide">
-      <div class="max-w-3xl">
-        <p class="eyebrow">Notre méthode</p>
-        <h2 class="h2-section-sm mt-6">
-          Vous visitez votre événement avant qu'il existe.
-        </h2>
-        <p class="mt-8 text-base md:text-lg leading-relaxed text-ink/70">
-          Sur les projets qu'on produit, l'événement est modélisé à l'échelle dans son espace réel avant d'engager un euro ou un prestataire : position de scène, implantation son, mapping lumière, flux d'accueil et d'évacuation. Vous validez sur du concret, pas sur une description. Le sondier, l'éclairagiste et le traiteur reçoivent ensuite le même plan d'implantation. Le jour J, personne ne découvre.
-        </p>
-        <a href="/process/" class="mt-8 inline-flex items-center gap-2 text-sm text-accent font-medium hover:gap-3 transition-all">
-          Voir les six étapes en détail
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
-            <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- SCALABILITÉ -->
-  <section class="bg-bone py-24 md:py-32 border-b border-ink/10">
-    <div class="container-wide">
-      <div class="max-w-3xl mb-14">
-        <p class="eyebrow">Les échelles</p>
-        <h2 class="h2-section-sm mt-6">
-          Du comité de direction de 5<br />à la convention de 5 000.
-        </h2>
-        <p class="mt-8 text-base md:text-lg leading-relaxed text-ink/70">
-          Ce ne sont pas les mêmes moyens, c'est le même niveau d'exigence : cadrage avant proposition, direction technique intégrée, régie le jour J. Sur chacune de ces échelles, vous pouvez nous écrire simplement pour savoir ce qui est réaliste.
-        </p>
-      </div>
-      <div class="grid md:grid-cols-3 gap-px bg-ink/10">
-        {[
-          {
-            jauge: '5 à 20',
-            label: 'Confidentiel',
-            desc: 'Comité de direction, session de négociation, réunion sensible. Sourcing de lieu hors circuits référencés, ingénierie logistique discrète, aucune trace publique de notre intervention.',
-          },
-          {
-            jauge: '80 à 500',
-            label: 'Plénière et convention',
-            desc: 'Scène, sonorisation HF, IMAG, éclairage de mise en valeur, captation. L\'Espace Vaugelas, le CIR de Saint-Vulbas, l\'Espace 1500 d\'Ambérieu : on connaît ces salles de l\'intérieur.',
-          },
-          {
-            jauge: '500 à 5 000+',
-            label: 'Grand format',
-            desc: 'Inauguration industrielle, convention nationale, gala de prestige. Ekinox à Bourg-en-Bresse, Valexpo à Oyonnax : des salles de grande jauge que nous connaissons de l\'intérieur, avec les contraintes techniques qui vont avec.',
-          },
-        ].map((f) => (
-          <div class="bg-bone p-8 md:p-10 flex flex-col gap-4">
-            <div>
-              <p class="font-display text-4xl font-semibold text-ink leading-none">{f.jauge}</p>
-              <p class="text-[0.6rem] uppercase tracking-[0.22em] text-ink/45 font-medium mt-1">personnes</p>
-            </div>
-            <p class="text-base font-semibold text-accent">{f.label}</p>
-            <p class="text-sm text-ink/65 leading-relaxed">{f.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- ANCRAGE INSTITUTIONNEL -->
-  <section class="bg-forest-gradient text-bone py-24 md:py-28">
-    <div class="container-wide">
-      <div class="grid md:grid-cols-12 gap-10 md:gap-16 items-start">
-        <div class="md:col-span-5">
-          <p class="eyebrow text-bone/50">Territoire</p>
-          <h2 class="h2-section mt-6 max-w-2xl">
-            Ancrés dans le tissu économique de la Plaine de l'Ain.
-          </h2>
-          <p class="mt-8 text-bone/65 text-base leading-relaxed">
-            Nous travaillons avec les entreprises membres du PIPA, de la CEPA, d'Amblamex et de la CCPA. Ce n'est pas un argument marketing : c'est la réalité de notre ancrage.
-          </p>
-          <p class="mt-4 text-bone/65 text-base leading-relaxed">
-            Notre connaissance du bassin nous permet de proposer des lieux, des prestataires et des formats adaptés aux réalités industrielles du territoire : contraintes HSE sur site, protocole avec des élus, confidentialité pour des réunions sensibles.
-          </p>
-        </div>
-        <div class="md:col-span-6 md:col-start-7">
-          <div class="grid grid-cols-2 gap-3">
-            {[
-              { code: 'PIPA', name: 'Parc Industriel de la Plaine de l\'Ain', url: '/seminaire-saint-vulbas/' },
-              { code: 'CEPA', name: 'Club des Entreprises du PIPA', url: '/journal/inauguration-industrielle-pipa-plaine-de-lain/' },
-              { code: 'Amblamex', name: 'Club Ambérieu · Meximieux · Lagnieu', url: '/seminaire-amberieu-en-bugey/' },
-              { code: 'CCPA', name: 'Communauté de Communes de la Plaine de l\'Ain', url: '/seminaire-meximieux/' },
-              { code: 'Ekinox', name: 'Ainterexpo · Bourg-en-Bresse', url: '/journal/convention-ekinox-bourg-en-bresse/' },
-              { code: 'Valexpo', name: 'Plastics Valley · Oyonnax', url: '/journal/valexpo-oyonnax-convention-plastics-valley/' },
-            ].map((inst) => (
-              <a href={inst.url} class="group border border-bone/15 p-5 hover:border-bone/35 transition-colors">
-                <p class="text-base font-semibold text-bone leading-tight">{inst.code}</p>
-                <p class="text-xs text-bone/45 mt-1.5 leading-snug group-hover:text-bone/65 transition-colors">{inst.name}</p>
-              </a>
-            ))}
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3 PRINCIPES -->
-  <section class="bg-bone py-24 md:py-28 border-b border-ink/10">
-    <div class="container-wide">
-      <p class="eyebrow">Nos trois règles</p>
-      <div class="grid md:grid-cols-3 gap-px bg-ink/10 mt-12">
-        {[
-          {
-            n: '01',
-            t: 'Direct.',
-            d: 'Vous parlez au pilote de production, pas à un intermédiaire commercial. Ce qui est convenu au brief est ce qui est livré. Pas de marge sur sous-traitance opaque entre vous et l\'opérationnel.',
-          },
-          {
-            n: '02',
-            t: 'Chirurgical.',
-            d: 'Devis ligne à ligne, matériel nommé, équipe identifiée par rôle, rétroplanning d\'exécution. Le devis devient le contrat opérationnel. Pas de poste vague, pas de forfait avec marge cachée.',
-          },
-          {
-            n: '03',
-            t: 'Ancré.',
-            d: 'On travaille sur un territoire qu\'on pratique : les salles, les prestataires, les contraintes HSE des sites industriels, les délais réels de la Plaine de l\'Ain. C\'est ce qui permet de répondre vite et juste.',
-          },
-        ].map((p) => (
-          <div class="bg-bone p-8 md:p-10 flex flex-col gap-4">
-            <p class="text-accent font-display text-2xl">{p.n}</p>
-            <h3 class="font-display text-3xl font-semibold mt-2">{p.t}</h3>
-            <p class="mt-2 text-ink/65 text-sm leading-relaxed">{p.d}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="bg-bone py-24 md:py-28">
-    <div class="container-wide text-center max-w-3xl mx-auto">
-      <h2 class="h2-cta">
-        Commencez par<br /><span class="text-gradient">la question.</span>
-      </h2>
-      <p class="mt-8 text-lg text-ink/65 max-w-xl mx-auto leading-relaxed">
-        Un contact à trouver, un devis à relire, un format à cadrer : écrivez-nous, c'est souvent tout ce qu'il faut. Si le projet demande une étude technique et une production, on vous le dira.
-      </p>
-      <div class="mt-10 flex flex-wrap justify-center gap-4">
-        <a href="/contact/" class="btn-accent text-base px-8 py-4">
-          Poser ma question
-          <span aria-hidden="true">→</span>
-        </a>
-        <a href="/construire-mon-projet/" class="btn-outline">
-          Décrire un projet complet
-        </a>
-        <a href="/contact/" data-mail class="btn-outline">
-          Nous écrire par mail
-        </a>
-      </div>
-    </div>
-  </section>
-
+  <ContactBlock />
 </Base>

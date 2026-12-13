@@ -7,53 +7,45 @@ tags: ["ekinox", "bourg-en-bresse", "convention entreprise", "plénière ain", "
 readingTime: "5 min"
 ---
 
-L'**Ekinox** est la salle multifonctions du complexe **Ainterexpo** à Bourg-en-Bresse. Avec ses 5 000 places en configuration spectacle et sa modularité, c'est la principale infrastructure pour les événements de grande jauge dans le département de l'Ain. Elle accueille des concerts, des événements sportifs, des salons professionnels et des conventions d'entreprise.
+L'**Ekinox** est la salle multifonctions du complexe **Ainterexpo** à Bourg-en-Bresse. Avec 5 000 places en configuration spectacle et une forte modularité, c'est la principale infrastructure de grande jauge du département de l'Ain. Elle accueille concerts, événements sportifs, salons professionnels et conventions d'entreprise.
 
-Pour les entreprises de l'Ain, de la Plaine de l'Ain et du bassin bressant, c'est la réponse locale aux formats qui dépassent la capacité des salles communales.
-
----
+Pour les entreprises de l'Ain, de la Plaine de l'Ain et de la Bresse, c'est la solution locale quand le format dépasse la capacité des salles communales.
 
 ## Ce que l'Ekinox peut accueillir comme événement d'entreprise
 
 **Convention commerciale régionale ou nationale (300 à 3 000 personnes)**
-Configuration en mode théâtre ou cocktail debout selon la jauge. Plénière scénographiée, ateliers en salles annexes d'Ainterexpo, déjeuner sur site ou dans les restaurants de Bourg. Format courant pour les réseaux de distribution, les conventions de franchise ou les rassemblements annuels de force de vente.
+Configuration en théâtre ou en cocktail debout selon la jauge. Plénière scénographiée, ateliers dans les salles annexes d'Ainterexpo, déjeuner sur site ou dans les restaurants de Bourg. Un format adapté aux réseaux de distribution, aux conventions de franchise, aux rassemblements annuels de forces de vente.
 
 **Salon professionnel d'entreprise ou interprofessionnel**
-Stands, espaces de présentation, scène centrale pour les plénières d'ouverture et de clôture. L'Ekinox est dimensionnée pour ce type de format avec ses accès logistiques adaptés.
+Stands, espaces de présentation, scène centrale pour les plénières d'ouverture et de clôture. Les accès logistiques de l'Ekinox sont dimensionnés pour ce format.
 
 **Plénière grande jauge (500 à 5 000 personnes)**
-Pour les entreprises dont la jauge dépasse les capacités de l'Espace 1500 d'Ambérieu ou du CIR de Saint-Vulbas, l'Ekinox est l'étape suivante dans le bassin. Configuration scène frontale ou centrale selon l'enceinte choisie.
+Quand la jauge dépasse l'Espace 1500 d'Ambérieu ou le CIR de Saint-Vulbas, l'Ekinox est l'étape suivante dans le bassin. Scène frontale ou centrale selon la configuration.
 
 **Gala de fin d'année ou cérémonie de remise de prix**
-Dîner assis jusqu'à 1 500 couverts selon la configuration. Scénographie de salle, éclairage d'ambiance, animation scénique. L'espace permet des productions visuellement marquantes.
-
----
+Dîner assis jusqu'à 1 500 couverts selon la configuration. Scénographie de salle, éclairage d'ambiance, animation scénique.
 
 ## Ce que nous produisons à l'Ekinox
 
-Nous ne sommes pas des agents de réservation de salle. Nous sommes l'agence de production qui prend en charge l'événement une fois le lieu retenu.
+Nous ne réservons pas la salle à votre place. Nous produisons l'événement une fois le lieu retenu.
 
-**Avant l'événement :**
-[Modélisation 3D](/journal/modelisation-3d-evenement-entreprise/) de votre dispositif dans l'espace réel de l'Ekinox selon la configuration choisie. Vous validez le rendu avant de signer le moindre bon de commande.
+**Avant l'événement**
+[Modélisation 3D](/journal/modelisation-3d-evenement-entreprise/) de votre dispositif dans l'espace réel de l'Ekinox, selon la configuration choisie. Vous validez le rendu avant de signer le moindre bon de commande.
 
-**Le dispositif technique :**
-Son : ligne array adaptée à l'acoustique de l'Ekinox (salle réverbérante, traitement spécifique selon la configuration). Lumière : éclairage de scène, ambiance de salle, effets selon le format. Vidéo : écrans latéraux, IMAG, projection ou LED selon la jauge. Régie : techniciens dédiés son, lumière, vidéo.
+**Le dispositif technique**
+Son : line array adapté à l'acoustique de l'Ekinox, une salle réverbérante qui demande un traitement selon la configuration. Lumière : scène, ambiance de salle, effets selon le format. Vidéo : écrans latéraux, retransmission en direct de l'orateur, projection ou LED selon la jauge. Régie : techniciens son, lumière et vidéo dédiés.
 
-**La coordination :**
-Nous coordonnons avec les équipes techniques d'Ainterexpo, le traiteur, la sécurité, le transport des équipes depuis la Plaine de l'Ain ou ailleurs dans l'Ain.
-
----
+**La coordination**
+Nous coordonnons les équipes techniques d'Ainterexpo, le traiteur, la sécurité et le transport des équipes depuis la Plaine de l'Ain ou le reste de l'Ain.
 
 ## La Plaine de l'Ain et Bourg-en-Bresse : 35 minutes
 
-L'Ekinox est à 35 minutes de Meximieux par l'A40. Pour les entreprises de la Plaine de l'Ain qui organisent à Bourg (parce que leur jauge le demande ou parce que Bourg est le point de convergence géographique de leurs équipes), nous sommes l'agence ancrée dans leur bassin de départ.
+L'Ekinox est à 35 minutes de Meximieux par l'A40. Pour une entreprise de la Plaine de l'Ain qui organise à Bourg, parce que sa jauge l'impose ou parce que Bourg est le point de rencontre de ses équipes, nous sommes l'agence de son bassin de départ.
 
-Nos prestataires techniques du bassin interviennent à Bourg. Notre connaissance du territoire va de la Plaine à la Bresse. C'est un ancrage concret, pas un rayonnement théorique.
-
----
+Les prestataires techniques du bassin interviennent à Bourg. Notre connaissance du territoire va de la Plaine à la Bresse.
 
 ## Votre événement à l'Ekinox
 
-[Décrivez votre projet](/construire-mon-projet/) : jauge, format, date, point de départ de vos équipes. Nous vous revenons avec une recommandation de configuration et une modélisation 3D du dispositif.
+[Décrivez votre projet](/construire-mon-projet/) : jauge, format, date, point de départ de vos équipes. Nous vous répondons avec une recommandation de configuration et une modélisation 3D du dispositif.
 
 Pages connexes : [agence événementielle Bourg-en-Bresse](/agence-evenementielle-bourg-en-bresse/) · [plénière et convention Plaine de l'Ain](/journal/pleniere-gala-evenement-plaine-de-lain/) · [modélisation 3D](/journal/modelisation-3d-evenement-entreprise/)

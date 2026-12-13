@@ -1,6 +1,6 @@
 ---
 title: "Agence événementielle à Oyonnax"
-description: "Agence événementielle pour les entreprises d'Oyonnax et la Plastics Valley : inaugurations, AG, conventions, plénières. Production technique haut niveau."
+description: "Agence événementielle pour les entreprises d'Oyonnax et la Plastics Valley : inaugurations, AG, conventions, plénières. Production sur site industriel."
 ville: "Oyonnax"
 zone: "plaine"
 publishedAt: 2026-06-26
@@ -19,72 +19,72 @@ nearbyArticles:
   - captation-video-evenement-entreprise-guide
 faq:
   - q: "Vous intervenez à Oyonnax malgré la distance depuis la Plaine de l'Ain ?"
-    a: "Oui. Oyonnax est à 65 km de notre base de Meximieux, soit 1 h environ via la N84 ou l'A40. Nous intervenons régulièrement dans le Haut-Bugey et à Oyonnax pour des productions techniques. Notre équipement est mobile et nos équipes sont habituées aux déplacements en Ain."
+    a: "Oui. Oyonnax est à 65 km de notre base de Meximieux, soit environ une heure par la N84 ou l'A40. Notre équipement est mobile et nos équipes se déplacent dans tout l'Ain."
   - q: "Qu'est-ce que la Plastics Valley, et pourquoi c'est important pour un événement ?"
-    a: "La Plastics Valley est l'un des principaux clusters plasturgiques d'Europe, concentré autour d'Oyonnax. Plus de 200 entreprises industrielles, souvent familiales ou de groupe, avec des enjeux événementiels spécifiques : AG d'actionnaires, conventions direction, inaugurations de nouvelles lignes de production, galas d'anniversaire. Ces événements ont leurs propres codes, différents de ceux du monde tertiaire, et nous les comprenons."
+    a: "La Plastics Valley est l'un des principaux pôles de plasturgie d'Europe, concentré autour d'Oyonnax : plus de 200 entreprises industrielles, souvent familiales ou de groupe. Leurs événements (AG d'actionnaires, conventions de direction, inaugurations de lignes de production, anniversaires d'entreprise) suivent des codes propres au monde industriel."
   - q: "Vous gérez les inaugurations sur sites industriels à Oyonnax ?"
-    a: "Oui, c'est l'un de nos coeurs de métier. Inauguration d'une nouvelle ligne de production, mise en service d'un bâtiment, ouverture d'un atelier de recherche : nous gérons la scénographie, le son, la lumière, la captation, les discours, le cocktail, et toutes les contraintes techniques liées au site industriel (sécurité, alimentation électrique, accès)."
+    a: "Oui : nouvelle ligne de production, bâtiment, atelier de recherche. Nous gérons la scénographie, le son, la lumière, la captation, les discours, le cocktail, et les contraintes du site industriel : sécurité, alimentation électrique, accès."
   - q: "Quels lieux conseillez-vous pour un événement d'entreprise à Oyonnax ?"
-    a: "Plusieurs options : espaces privatisables à Oyonnax même (salles d'exposition, espaces industriels aménageables), hôtels-séminaire du secteur Haut-Bugey, lieux de caractère en Ain (sites viticoles, lieux de prestige) pour des galas ou dîners annuels. Nous connaissons l'offre du secteur et nous vous orientons selon votre format et votre budget."
+    a: "Espaces privatisables à Oyonnax (salles d'exposition, espaces industriels aménageables), hôtels-séminaire du Haut-Bugey, lieux de caractère dans l'Ain (domaines viticoles, lieux de prestige) pour un gala ou un dîner annuel. Nous vous orientons selon votre format et votre budget."
   - q: "Combien de temps de trajet depuis Oyonnax pour vos équipes ?"
-    a: "Environ 1 h depuis notre base, par l'A40 ou la N84. Pour les grosses productions, nos équipes arrivent la veille et s'installent sur site. Pour les productions légères ou les répérages, une journée aller-retour est tout à fait envisageable. Les frais de déplacement sont inclus dans le devis de manière transparente, sans surcoût caché."
+    a: "Environ une heure depuis notre base, par l'A40 ou la N84. Pour une production importante, nos équipes arrivent la veille. Pour une production légère ou un repérage, l'aller-retour se fait dans la journée. Les frais de déplacement figurent dans le devis."
   - q: "La captation vidéo d'un événement industriel à Oyonnax, comment ça fonctionne ?"
-    a: "Nous déployons un dispositif multicam adapté au lieu et à votre objectif : captation d'une inauguration pour archivage corporate, streaming live d'une AG vers des actionnaires distants, clip de lancement d'une nouvelle gamme pour votre communication. Les livrables sont livrés dans les jours qui suivent l'événement, montés et calibrés selon vos besoins."
+    a: "Nous adaptons le dispositif multicam au lieu et à l'objectif : archive d'une inauguration, diffusion en direct d'une AG pour des actionnaires distants, film de lancement d'une gamme. Les vidéos sont montées après l'événement, selon vos besoins."
 ---
 
-Vous êtes une entreprise basée à **Oyonnax**, dans la **Plastics Valley** ou dans le **Haut-Bugey** : plasturgiste, sous-traitant industriel, équipementier, entreprise de services industriels. Vous préparez une **assemblée générale**, une **inauguration de site**, une **convention de direction** ou un **gala d'anniversaire**, et vous cherchez une agence capable de le produire sérieusement, avec une infrastructure technique à la hauteur.
+Vous êtes une entreprise d'**Oyonnax**, de la **Plastics Valley** ou du Haut-Bugey : plasturgie, sous-traitance industrielle, équipement, services industriels. Vous préparez une assemblée générale, une inauguration de site, une convention de direction ou un anniversaire d'entreprise, et vous cherchez une agence avec l'infrastructure technique adaptée.
 
-Epicentre est une agence de production événementielle ancrée dans la **Plaine de l'Ain**. Nous intervenons à Oyonnax et dans tout le Haut-Bugey. Notre culture technique vient des grandes scènes du sport et du spectacle lyonnais, transposée aux événements d'entreprise industrielle : inauguration de site, convention de direction, AG d'actionnaires, gala interne.
+Nous sommes une agence de production événementielle basée dans la **Plaine de l'Ain**. Nous intervenons à Oyonnax et dans tout le Haut-Bugey.
 
 ## Trois façons de travailler avec nous
 
 ### 1. Renseignement
-Vous avez un projet en tête et vous voulez en parler à quelqu'un qui connaît le sujet. Format adapté à votre ambition, budget réaliste, lieux disponibles à Oyonnax et dans le Haut-Bugey, rétroplanning. On répond, on cadre, on partage notre expérience. **Premier échange sans engagement.**
+Un avis sur un format, un budget, un lieu à Oyonnax ou dans le Haut-Bugey, un rétroplanning. Nous répondons, sans engagement.
 
-### 2. Production complète
-Vous nous confiez la production de A à Z. Scénographie, scène, son, lumière, vidéo, captation, régie, coordination des prestataires, gestion des contraintes techniques et réglementaires. Un seul interlocuteur.
+### 2. Conseil de lieu
+À Oyonnax, dans le Haut-Bugey, à Bourg-en-Bresse, à Lyon ou ailleurs : nous vous orientons selon votre format, votre jauge et votre image. Ce conseil est gratuit en amont de toute décision.
 
-### 3. Conseil de lieu
-Vous cherchez le bon endroit : à Oyonnax, dans le Haut-Bugey, à Bourg-en-Bresse, à Lyon ou ailleurs. On vous oriente selon votre format, votre jauge et votre image. Sourcing de lieu gratuit en amont de toute décision.
+### 3. Production complète
+Vous nous confiez la production de A à Z : scénographie, scène, son, lumière, vidéo, captation, régie, coordination des prestataires, contraintes techniques et réglementaires. Un seul interlocuteur.
 
 ## La Plastics Valley et ses événements spécifiques
 
-La **Plastics Valley** est l'un des principaux clusters industriels d'Europe dans la plasturgie, concentré autour d'Oyonnax. Ce tissu de plus de 200 entreprises génère une demande événementielle spécifique, avec ses propres codes :
+La **Plastics Valley**, autour d'Oyonnax, réunit plus de 200 entreprises de plasturgie. Leurs événements ont leurs codes :
 
-- **Assemblées générales** d'actionnaires ou de coopératives, avec retransmission live et vote électronique pour les actionnaires distants.
-- **Inaugurations de nouvelles lignes de production** : discours dirigeants, scénographie technique, captation pour archives et communication.
-- **Conventions de direction** : plénière interne avec présentation des résultats, orientations stratégiques, moments de cohésion.
-- **Galas d'anniversaire d'entreprise** : célébrer 30, 50, 75 ans d'existence avec un événement à la hauteur de l'histoire de la maison.
-- **Lancements de nouvelles gammes** : présentation à un réseau de clients, distributeurs ou prescripteurs.
+- Assemblées générales d'actionnaires ou de coopératives, avec retransmission et vote électronique.
+- Inaugurations de lignes de production : discours des dirigeants, scénographie, captation.
+- Conventions de direction : résultats, orientations stratégiques, temps de cohésion.
+- Anniversaires d'entreprise : 30, 50 ou 75 ans d'existence.
+- Lancements de gammes devant clients, distributeurs ou prescripteurs.
 
-Ce ne sont pas des événements courants. Ils demandent une capacité à comprendre la culture industrielle, à produire dans des environnements exigeants, et à traiter le fond (discours, contenu, sens) autant que la forme (technique, scénographie).
+Ces événements demandent de comprendre la culture industrielle et de traiter le fond (discours, contenu) autant que la forme (technique, scénographie).
 
-## Productions sur site industriel : nos capacités
+## Productions sur site industriel
 
-Beaucoup des événements que nous produisons à Oyonnax ont lieu **directement sur les sites industriels** : hall de production, atelier de recherche, espace d'exposition dédié. Ces environnements ont des contraintes que peu d'agences savent gérer :
+À Oyonnax, l'événement se tient souvent **directement sur le site** : hall de production, atelier de recherche, espace d'exposition. Ce que nous y mettons en œuvre :
 
-- **Alimentation électrique** : nous apportons le matériel nécessaire (groupes électrogènes, répartiteurs de charge, protections différentielles) pour alimenter la scénographie sans compromettre les installations du site.
-- **Sécurité réglementaire** : PPSPS, EPI obligatoires pour les équipes techniques qui montent et démontent, coordination avec votre HSE.
-- **Acoustique industrielle** : traitements acoustiques temporaires, choix de système son adapté aux volumes et aux réverbérations des halls.
-- **Scénographie modulaire** : systèmes de structure autonomes qui ne s'accrochent pas aux structures du bâtiment.
-- **Logistique de montage/démontage** : coordination avec vos équipes de production pour s'insérer dans le planning industriel sans perturber l'activité.
+- Alimentation électrique : groupes électrogènes, répartiteurs, protections différentielles, sans solliciter les installations du site.
+- Sécurité réglementaire : PPSPS, EPI pour les équipes de montage, coordination avec votre service HSE.
+- Acoustique : traitement temporaire et système son adapté aux volumes et à la réverbération des halls.
+- Scénographie modulaire : structures autonomes, sans accroche au bâtiment.
+- Montage et démontage calés sur votre planning de production.
 
 ## Pourquoi choisir une agence ancrée dans la région
 
-Oyonnax est loin des grandes métropoles événementielles. Paris et Lyon envoient leurs équipes avec des coûts de déplacement conséquents et une connaissance superficielle du terrain. Nous venons de la région, nous connaissons les prestataires locaux fiables (traiteurs, transporteurs, intermittents, sécurité), et nous intervenons sans surcoût lié à l'éloignement parisien.
+Oyonnax est loin des grandes métropoles événementielles. Les agences parisiennes et lyonnaises facturent leurs déplacements et connaissent peu le terrain. Nous sommes de la région : nous connaissons les traiteurs, les transporteurs, les techniciens et les sociétés de sécurité locales, sans surcoût lié à l'éloignement.
 
-Nos prestataires sont dans l'Ain, en Savoie, dans l'Isère et en région lyonnaise. Pas à Paris.
+Nos prestataires sont dans l'Ain, en Savoie, en Isère et dans la région lyonnaise.
 
 ## Ce que nous produisons pour les entreprises du Haut-Bugey
 
-- **Plénières et conventions internes** : présentation stratégique, commerciale, intégration.
-- **Galas et dîners d'entreprise** : anniversaires, remises de prix, soirées annuelles.
-- **Inaugurations** : nouvelles lignes de production, nouveaux bâtiments, mises en service.
-- **Assemblées générales** : retransmission live, vote électronique, captation multicam.
-- **Captations vidéo** : clips de lancement, archives corporate, communication interne ou externe.
+- Plénières et conventions internes : stratégie, commerce, intégration.
+- Galas et dîners d'entreprise : anniversaires, remises de prix, soirées annuelles.
+- Inaugurations : lignes de production, bâtiments, mises en service.
+- Assemblées générales : retransmission, vote électronique, captation multicam.
+- Captations vidéo : films de lancement, archives, communication interne ou externe.
 
-Nous **ne produisons pas** : team building gadget, salons commerciaux, animations ludiques. Notre périmètre est la production technique à haute valeur.
+Nous ne produisons ni team building, ni salons, ni animations ludiques.
 
 ## Échangeons sur votre projet
 
-Vous êtes une entreprise d'Oyonnax ou du Haut-Bugey et vous préparez un événement ? [Décrivez-nous votre projet](/contact/). Premier échange sans engagement.
+Vous préparez un événement à Oyonnax ou dans le Haut-Bugey ? [Décrivez-nous votre projet](/contact/).
